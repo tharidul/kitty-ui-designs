@@ -1,0 +1,5 @@
+interface:
+  display_name: "kitty-components"
+  short_description: "Choose controls, navigation, overlays and feedback patterns"
+policy:
+  allow_implicit_invocation: false

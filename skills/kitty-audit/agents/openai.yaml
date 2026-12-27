@@ -1,0 +1,5 @@
+interface:
+  display_name: "kitty-audit"
+  short_description: "Review a web interface and report findings without edits"
+policy:
+  allow_implicit_invocation: false

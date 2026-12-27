@@ -1,0 +1,5 @@
+interface:
+  display_name: "kitty-redesign"
+  short_description: "Redesign a target web screen or flow within a chosen scope"
+policy:
+  allow_implicit_invocation: false

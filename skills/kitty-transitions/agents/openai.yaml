@@ -1,0 +1,5 @@
+interface:
+  display_name: "kitty-transitions"
+  short_description: "Refine state changes and feedback inside web components"
+policy:
+  allow_implicit_invocation: false

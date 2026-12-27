@@ -1,0 +1,5 @@
+interface:
+  display_name: "kitty-help"
+  short_description: "Show Kitty commands, scope levels and examples"
+policy:
+  allow_implicit_invocation: false

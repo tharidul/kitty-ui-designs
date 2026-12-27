@@ -1,0 +1,5 @@
+interface:
+  display_name: "kitty-mobile"
+  short_description: "Improve mobile web keyboards, touch behavior and scrolling"
+policy:
+  allow_implicit_invocation: false

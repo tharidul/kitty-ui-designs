@@ -1,0 +1,5 @@
+interface:
+  display_name: "kitty-motion"
+  short_description: "Choose page, hero, scrolling and data visualization effects"
+policy:
+  allow_implicit_invocation: false

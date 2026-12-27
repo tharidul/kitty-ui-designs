@@ -1,0 +1,5 @@
+interface:
+  display_name: "kitty-polish"
+  short_description: "Refine web typography, alignment, focus and visual consistency"
+policy:
+  allow_implicit_invocation: false

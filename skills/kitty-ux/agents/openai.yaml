@@ -1,0 +1,5 @@
+interface:
+  display_name: "kitty-ux"
+  short_description: "Review web flows, hierarchy, defaults and form friction"
+policy:
+  allow_implicit_invocation: false

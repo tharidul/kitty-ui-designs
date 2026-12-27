@@ -1,0 +1,5 @@
+interface:
+  display_name: "kitty-animations"
+  short_description: "Design modal exits, reorder previews and media animations"
+policy:
+  allow_implicit_invocation: false
