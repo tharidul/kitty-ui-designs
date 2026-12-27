@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kitty UI Designs"
+  short_description: "Design, improve and verify web interfaces"
+  default_prompt: "Use $kitty to review this interface and recommend improvements."

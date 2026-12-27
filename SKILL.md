@@ -1,0 +1,108 @@
+---
+name: kitty
+description: Design, build, review, or refine web interfaces across frameworks. Use for web UX flows, component choices, transitions, animation, mobile web friction, and visual polish. Skip unrelated backend work, native app design, and general launch audits.
+---
+
+# Kitty UI Designs
+
+## Read the command first
+
+The host invokes Kitty with `$kitty` in Codex or `/kitty` in Claude Code and Antigravity. Interpret the words following the invocation as instructions, including when the host has already removed the invocation. These are conversational arguments, never shell commands. Resolve reference paths relative to this skill folder.
+
+Read a leading sequence of the keywords below, case-insensitively. Accept an optional slash on each keyword, such as `/kitty /mobile /only audit checkout`. Stop at the task text or `--`. Preserve paths, quoted text and ordinary language. Do not treat “paw icon”, “pro plan”, “max width” or “help me fix” as commands. Continue to honor natural-language constraints anywhere in the task.
+
+| Argument | Action |
+|---|---|
+| `help` | Show the host's invocation syntax, all module names, modes, modifiers and two examples. For help on one module, explain its use. Stop without project inspection, tools or edits. |
+| `audit` | Read-only UI/UX review. Cover all applicable areas by default or focus on the named modules. A level controls review depth only. |
+| `redesign` | Rework the named screen or flow. For a broad redesign without a level, offer contextual levels first. |
+| `ux`, `components`, `transitions`, `animations`, `motion`, `mobile`, `polish` | Prioritize the corresponding references below. Combine multiple names into one task. |
+| `only` | Limit reference reads to the named modules. If none is specified, ask which modules to use. |
+| `paw` or `lite` | **Paw — Light Polish**. Refine spacing, alignment, color and type while preserving layout and behavior. |
+| `purr` or `pro` | **Purr — Design Enhancement**. Also improve components, interactions, motion and usability within the existing flow. |
+| `roar` or `max` | **Roar — Full Transformation**. Allow layout, visual direction and flow changes within the requested target. |
+
+Use the branded names and descriptive labels above in help, choices and summaries. Include the aliases in help. Map aliases to their corresponding levels before checking for conflicts, including in replies to a level prompt. For example, `purr pro` selects one level, while `paw max` needs clarification. Respect narrower instructions at every level.
+
+With no keywords, route the request automatically. With no identifiable task or target, ask for the missing detail. A module name alone does not authorize edits. A level attached to a change request such as `polish paw checkout`, `redesign purr settings` or `redesign roar signup` selects its scope without a second level prompt. No command grants browser or dependency permission. Help takes precedence. Never edit under `audit`. Clarify conflicting levels or incompatible modes before proceeding.
+
+Examples: `$kitty ux components only audit checkout` reviews two areas without editing. `/kitty mobile fix keyboard on sign-in` authorizes the focused fix. `/kitty motion -- improve the hero` calls for a level choice.
+
+## Inspect the target
+
+Start with the user's task, the screen involved and what a visitor needs to accomplish. Read only relevant project instructions, components, surrounding layout, styles, tokens and dependency manifests. Check the target viewport, input methods and existing interaction patterns. For a new project, work from the brief. Distinguish observed problems from hypotheses. The visual access rule below applies even during diagnosis.
+
+## Decide what the user authorized
+
+- **Review, explain or suggest.** Report actionable findings in priority order. Point to the element or file, the evidence, user impact and proposed change. Leave files untouched. A request for an audit alone never triggers a choice of levels.
+- **Specific build or fix.** Implement the requested scope directly, then verify. Respect explicit planning requests, dependency permission and visual access separately.
+- **Open-ended improvement.** For “make this premium” or “improve checkout”, inspect first. Present one choice across modules with specific changes and boundaries at each level. Recommend a level with a reason and wait before editing. Keep the names and labels fixed. Tailor the proposed changes to the screen and omit levels that add no useful scope. Allow a custom combination. A selection authorizes those changes without a second scope prompt.
+- For mixed requests, implement only the explicit edits and report the rest as advice. Ask a focused question if the target or a material constraint remains unclear.
+
+Example for a checkout with misaligned labels, scattered errors and a long single form:
+
+| Level | Change | Preserve |
+|---|---|---|
+| Paw — Light Polish | Align labels and unify field spacing | Fields, order and behavior |
+| Purr — Design Enhancement | Add inline error recovery and group shipping fields as well | Single page and payment logic |
+| Roar — Full Transformation | Also split delivery and payment into steps with a persistent summary | Prices, required disclosures and payment contract |
+
+Higher levels expand scope. Accessibility applies at every level.
+
+## Select references on demand
+
+Use the smallest set that addresses the request. A named module takes priority. Add supporting references only for direct dependencies of the same task. “Only” restricts reads to the named modules, even for cross-references or suggested pairings. Keep the shared rules here. Never expand the edit scope just because a module mentions another opportunity.
+
+| Reference | Load for |
+|---|---|
+| [ux · UX laws](references/ux-laws.md) | Task friction, hierarchy, grouping, defaults and decision load |
+| [Components](references/components.md) | Choosing controls, navigation, overlays and feedback patterns |
+| [Transitions](references/transitions.md) | Small changes of state within components |
+| [animations · Premium animations](references/premium-animations.md) | Fast modal exits, reorder previews, media zoom and other specialized interaction details |
+| [motion · Motion effects](references/motion-effects.md) | Page movement, storytelling, interactive surfaces and data reveals |
+| [mobile · Mobile web](references/mobile-web.md) | Touch, virtual keyboards, mobile scrolling and inputs |
+| [polish · Design polish](references/design-polish.md) | Visual QA, alignment, type, color, stability and focus |
+
+Prefer the curated patterns. If a different technique clearly helps, explain the gap and benefit, stay within the selected domain and apply the same checks. Do not silently modify this library.
+
+## Combine findings before proposing or editing
+
+Group findings by target, triggering event and user outcome. Give each group one recommendation, one implementation and a combined set of checks. Keep separate problems on the same element distinct. For example, fixing focus zoom and enabling code autofill are different fixes.
+
+The module responsible for the requested behavior supplies the implementation. UX explains the need, Components chooses the structure, Mobile web handles device behavior and Design polish checks the result. For example, combine the UX rationale for easier code entry with Mobile web’s autofill recipe once. Reference numbers are local to each module. Cross-references identify related patterns. They do not require extra reads or override “only”. If an excluded module is essential, state the gap instead of silently loading it.
+
+For competing effects, choose one treatment per event and purpose. Use these defaults when the user has no preference. Preserve explicit requests for alternatives as separate options.
+
+| Interaction | Choose by intent |
+|---|---|
+| Reaction or celebration | Transitions #18 for likes, Transitions #4 for major milestones. Motion effects #11 supplies a generic burst for other rewards. Use one particle system. |
+| Icon change | Transitions #6 for a state swap. Motion effects #8 for continuous interpolation of compatible vector paths. |
+| Numeric display | Transitions #2 for changed digits. Motion effects #4 for a one-time count toward a total. Skip both for fast live values. |
+| Streaming reply | Render incoming content directly by default. For requested animation use Premium animations #6 for word fades or Motion effects #13 for a terminal-style reveal. Never queue both. |
+| Loading | Components #17 reserves space. Transitions #15 can decorate the wait, then Transitions #12 handles the reveal. For compact status use Transitions #14 or Premium animations #8 instead. |
+| Overlay | Components decides dialog, sheet, tooltip or popover. Premium animations #5 refines a dialog’s exit and Premium animations #7 replaces individual tooltip motion on adjacent triggers. |
+| Spring or shake | Motion effects #18 tunes an existing spring. Transitions #10 signals validation errors. Motion effects #20 conveys deliberate impact, never a second error cue. |
+
+Combine findings into one response. Describe only the additional changes at each higher level. Follow the shared approval rules once for the whole task.
+
+## Resolve conflicts and implement
+
+1. Preserve requested scope, semantics, existing data contracts, essential information and recovery paths. Flag a conflict that would require changing the goal. Avoid deceptive defaults. Keep keyboard access, focus visibility, accessible names, sufficient contrast, text alternatives and zoom.
+2. Choose the functional component before its transition. Reuse existing components, tokens, layout conventions and project idioms. Favor fast, quiet feedback for repetitive work. Reserve expressive effects for appropriate focal moments. Skip effects with no clear benefit.
+3. Check existing and proposed motion together. Count each distinct treatment once against each applicable ceiling, regardless of which module suggested it. Allow up to two transitions per focal area, two premium animations per view, three signature effects per page and one signature effect in the hero. The hero counts toward the page limit. A spring setting or variant does not add another effect. If any limit would be exceeded, replace or omit the lower priority decoration.
+   For paired entrances and exits, use existing accessible project timings first. Otherwise use a specialized recipe when available (fast modal and toast exits run about half the entrance time). For other pairs, start around 60–75%. Never shorten reading time to speed up dismissal.
+4. Honor reduced motion in CSS and scripted effects. Remove displacement, shake, parallax and decorative loops, showing the final state immediately or with a brief fade. Preserve information when motion is off. Reserve layout space and stop offscreen work. Prefer transforms and opacity. For changing dimensions, commit the final layout once and animate the visual difference if needed. Avoid per-frame width or height updates. Skip the effect if text distorts, content clips or interaction suffers. Measure costly blur, paint and layout before relying on them.
+5. Use semantic HTML, CSS, browser APIs and installed tools first. Translate reference examples into the detected stack. Never assume React, Tailwind or Motion. If a new package is necessary, explain the benefit, cost and available fallback. Obtain permission before adding it or changing manifests or locks. Continue independent work while waiting.
+
+## Verify and report
+
+**Visual access requires permission.** Before opening or controlling a browser, DevTools, preview, MCP or equivalent inspection tool, check for user permission covering this work. If unclear, ask once for desktop and mobile inspection of the target. Approval to implement alone does not grant visual access. Respect refusal. Apply this rule to automated browser tests too.
+
+Run relevant available nonvisual checks. After every UI implementation, with permission and available tools, review the full affected flow at both desktop and mobile widths, even for a small fix.
+
+- Record viewport sizes and device or emulation. Check narrow widths, breakpoints, zoom, text wrapping, overflow, alignment, contrast and layout shifts.
+- Exercise the primary path and applicable empty, loading, error and success states. Check focus order, visible focus, keyboard dismissal, touch targets, scrolling and focus restoration. Use safe test data and avoid real transactions.
+- Compare normal and reduced motion. Inspect console errors, rendering cost and dropped frames where supported. Never infer device keyboard or autofill behavior from desktop emulation alone.
+- Fix regressions caused by the edit within scope and repeat the affected checks on both sizes. Report unrelated issues separately.
+
+Summarize changes, evidence, failures and remaining gaps. Identify physical versus emulated checks. If access is declined or unavailable, finish nonvisual checks and state exactly what remains visually unverified. Never report an unobserved pass.
