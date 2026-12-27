@@ -1,6 +1,7 @@
 from contextlib import redirect_stdout
 from io import StringIO
 from pathlib import Path
+import json
 import re
 import tempfile
 import unittest
@@ -23,6 +24,20 @@ class PackTest(unittest.TestCase):
         self.assertEqual({p.stem for p in refs.glob("*.md")}, set(release.REFERENCES))
         self.assertEqual(sum(len(re.findall(r"^\| [0-9]+ \|", p.read_text(encoding="utf8"), re.M))
                              for p in refs.glob("*.md")), 117)
+
+    def test_pattern_prompts(self):
+        html = (release.ROOT / "index.html").read_text(encoding="utf8")
+        records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
+        self.assertEqual(len(records), 117)
+        self.assertEqual(len({record["key"] for record in records}), len(records))
+        prompts = [record["prompt"].strip() for record in records]
+        for record in records:
+            with self.subTest(pattern=record["key"]):
+                title, instructions = record["prompt"].split("\n\n", 1)
+                self.assertTrue(title.strip())
+                self.assertTrue(instructions.strip())
+                self.assertNotIn("</script", instructions.lower())
+        self.assertEqual(len(set(prompts)), len(records))
 
     def test_local_setup(self):
         for name in ["README.md", "INSTALL.md", "index.html", "SECURITY.md"]:
