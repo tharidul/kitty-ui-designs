@@ -15,6 +15,7 @@ def package(version, output):
         raise ValueError("Expected a version such as 1.0.0 or 1.0.0-rc.1")
     files = [Path(name) for name in (
         "README.md", "INSTALL.md", "SECURITY.md", "index.html",
+        "assets/kitty.png", "assets/paw.svg", "assets/purr.svg", "assets/roar.svg",
         "scripts/install.py", "scripts/package_release.py", "tests/test_install.py",
     )]
     for name in NAMES:
