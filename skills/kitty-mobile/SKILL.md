@@ -1,6 +1,6 @@
 ---
 name: kitty-mobile
-description: Improve mobile web keyboards, touch behavior and scrolling. Use when explicitly invoking kitty-mobile with Kitty UI Designs.
+description: Fixes mobile web keyboards, touch targets, autofill and scrolling on small screens. Use only when kitty-mobile is requested. Example — /kitty-mobile fix checkout scrolling.
 ---
 
 # Kitty Mobile

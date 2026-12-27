@@ -6,13 +6,15 @@
 
 ## Install
 
-From a reviewed local copy, copy the 11 folders inside `skills/` into your project’s `.agents/skills/` for Codex and Antigravity, or `.claude/skills/` for Claude Code. Keep them together so every shortcut can find Kitty. [See setup and update instructions](INSTALL.md).
+Copy all 11 folders inside `skills/` from a reviewed copy into the project folder below. Keep them together. The ten shortcuts use the same seven guides in `kitty/references/`.
 
-Start a new chat. Try a read-only review in **Codex** with `$kitty-audit` or use `/kitty-audit` in **Claude Code** and **Antigravity**.
+| Agent | Project folder | Try a review | Compatibility checks |
+| --- | --- | --- | --- |
+| [Codex](https://learn.chatgpt.com/docs/build-skills) | `.agents/skills/` | `$kitty-audit checkout` | Codex discovered all 11 commands and loaded the icon, pink accent and starter prompts. |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/` | `/kitty-audit checkout` | All 11 command files and optional hints checked. Live autocomplete still needs a client test. |
+| [Antigravity](https://antigravity.google/docs/skills/) | `.agents/skills/` | `/kitty-audit checkout` | All 11 passed Antigravity’s strict plugin validator in a test package. |
 
-```text
-$kitty-audit Where could someone get stuck on mobile checkout?
-```
+Start a new chat and type `$kitty` or `/kitty`. For Claude Code, you can also [enable argument hints](INSTALL.md#claude-code-argument-hints) to see what to type after a command. [Personal installs and updates](INSTALL.md).
 
 ## How much should change?
 

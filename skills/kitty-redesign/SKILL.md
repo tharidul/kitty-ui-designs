@@ -1,6 +1,6 @@
 ---
 name: kitty-redesign
-description: Redesign a target web screen or flow within a chosen scope. Use when explicitly invoking kitty-redesign with Kitty UI Designs.
+description: Redesigns the layout or flow of a web screen within the requested scope. Use only when kitty-redesign is requested. Example — /kitty-redesign purr checkout.
 ---
 
 # Kitty Redesign

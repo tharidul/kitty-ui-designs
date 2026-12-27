@@ -1,4 +1,7 @@
 interface:
   display_name: "Kitty UI Designs"
   short_description: "Design, improve and verify web interfaces"
-  default_prompt: "Use $kitty to review this interface and recommend improvements."
+  icon_small: "./assets/kitty.svg"
+  icon_large: "./assets/kitty.svg"
+  brand_color: "#F66491"
+  default_prompt: "$kitty Review this interface and suggest improvements."

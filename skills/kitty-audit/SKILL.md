@@ -1,6 +1,6 @@
 ---
 name: kitty-audit
-description: Review a web interface and report findings without edits. Use when explicitly invoking kitty-audit with Kitty UI Designs.
+description: Reviews a web screen or flow and reports prioritized usability and accessibility issues without edits. Use only when kitty-audit is requested. Example — /kitty-audit mobile checkout.
 ---
 
 # Kitty Audit

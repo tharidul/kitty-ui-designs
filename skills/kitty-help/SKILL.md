@@ -1,6 +1,6 @@
 ---
 name: kitty-help
-description: Show Kitty commands, scope levels and examples. Use when explicitly invoking kitty-help with Kitty UI Designs.
+description: Explains Kitty commands, modules and improvement levels without inspecting the project. Use only when kitty-help is requested. Example — /kitty-help mobile.
 ---
 
 # Kitty Help

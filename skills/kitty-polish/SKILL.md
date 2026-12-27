@@ -1,6 +1,6 @@
 ---
 name: kitty-polish
-description: Refine web typography, alignment, focus and visual consistency. Use when explicitly invoking kitty-polish with Kitty UI Designs.
+description: Refines spacing, type, color contrast, alignment and focus rings in existing layouts. Use only when kitty-polish is requested. Example — /kitty-polish paw settings.
 ---
 
 # Kitty Polish

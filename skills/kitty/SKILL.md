@@ -1,6 +1,6 @@
 ---
 name: kitty
-description: Design, build, review, or refine web interfaces across frameworks. Use for web UX flows, component choices, transitions, animation, mobile web friction, and visual polish. Skip unrelated backend work, native app design, and general launch audits.
+description: Designs, builds and reviews web interfaces. Use for forms, navigation, responsive layouts, design systems, accessibility, animation or visual polish. Routes general web UI requests to the relevant Kitty guides. Skip backend-only work, native apps and launch audits. Example — /kitty audit checkout.
 ---
 
 # Kitty UI Designs

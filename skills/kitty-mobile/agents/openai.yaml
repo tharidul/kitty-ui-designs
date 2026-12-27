@@ -1,5 +1,9 @@
 interface:
   display_name: "kitty-mobile"
   short_description: "Improve mobile web keyboards, touch behavior and scrolling"
+  icon_small: "./assets/kitty.svg"
+  icon_large: "./assets/kitty.svg"
+  brand_color: "#F66491"
+  default_prompt: "$kitty-mobile Fix the scrolling issue on mobile checkout."
 policy:
   allow_implicit_invocation: false

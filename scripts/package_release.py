@@ -1,6 +1,7 @@
 """Build a versioned offline Kitty archive from an explicit file list."""
 import argparse
 import hashlib
+import json
 from pathlib import Path
 import re
 import stat
@@ -10,6 +11,20 @@ SOURCE = Path(__file__).resolve().parents[1] / "skills"
 COMMANDS = "ux components transitions animations motion mobile polish audit redesign help".split()
 NAMES = ["kitty"] + ["kitty-" + command for command in COMMANDS]
 
+# Claude Code accepts this extra field. Keep the shared SKILL.md files portable.
+HINTS = {
+    "kitty": "[module] [audit|redesign] [paw|purr|roar] [task]",
+    "kitty-ux": "[flow or form]",
+    "kitty-components": "[component and task]",
+    "kitty-transitions": "[control and state change]",
+    "kitty-animations": "[interaction to animate]",
+    "kitty-motion": "[page or effect]",
+    "kitty-mobile": "[screen and mobile issue]",
+    "kitty-polish": "[paw|purr|roar] [screen]",
+    "kitty-audit": "[module] [screen or flow]",
+    "kitty-redesign": "[paw|purr|roar] [screen or flow]",
+    "kitty-help": "[module]",
+}
 
 REFERENCES = (
     "components", "design-polish", "mobile-web", "motion-effects",
@@ -32,13 +47,13 @@ ROOT = SOURCE.parent
 
 
 def skill_files(name):
-    files = [Path("SKILL.md"), Path("agents/openai.yaml")]
+    files = [Path("SKILL.md"), Path("agents/openai.yaml"), Path("assets/kitty.svg")]
     if name == "kitty":
         files.extend(Path("references") / (ref + ".md") for ref in REFERENCES)
     return files
 
 
-def package(version, output):
+def package(version, output, *, claude_code=False):
     if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+(?:-[a-z0-9.]+)?", version):
         raise ValueError("Expected a version such as 1.0.0 or 1.0.0-rc.1")
     files = [Path(name) for name in (
@@ -52,7 +67,7 @@ def package(version, output):
     for path in files:
         if any(redirected(ROOT / part) for part in (path, *path.parents)):
             raise ValueError(f"Unexpected link in {path}")
-    stem = "kitty-ui-designs-" + version
+    stem = "kitty-ui-designs-" + version + ("-claude-code" if claude_code else "")
     output.mkdir(parents=True, exist_ok=True)
     archive = output / (stem + ".zip")
     with ZipFile(archive, "x") as bundle:
@@ -60,7 +75,14 @@ def package(version, output):
             entry = ZipInfo(stem + "/" + path.as_posix())
             entry.create_system = 3
             entry.external_attr = 0o100644 << 16
-            bundle.writestr(entry, (ROOT / path).read_bytes())
+            content = (ROOT / path).read_bytes()
+            if claude_code and path.name == "SKILL.md":
+                header, marker, body = content.partition(b"\n---\n")
+                if not marker or b"\nargument-hint:" in header:
+                    raise ValueError(f"Unexpected frontmatter in {path}")
+                hint = json.dumps(HINTS[path.parent.name]).encode("ascii")
+                content = header + b"\nargument-hint: " + hint + marker + body
+            bundle.writestr(entry, content)
     digest = hashlib.sha256(archive.read_bytes()).hexdigest()
     with archive.with_suffix(".zip.sha256").open("x", encoding="ascii") as checksum:
         checksum.write(f"{digest}  {archive.name}\n")
@@ -71,5 +93,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("version")
     parser.add_argument("output", type=Path)
+    parser.add_argument("--claude-code", action="store_true",
+                        help="Include native argument hints for Claude Code")
     args = parser.parse_args()
-    package(args.version, args.output)
+    package(args.version, args.output, claude_code=args.claude_code)

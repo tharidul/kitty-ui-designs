@@ -1,6 +1,6 @@
 ---
 name: kitty-components
-description: Choose controls, navigation, overlays and feedback patterns. Use when explicitly invoking kitty-components with Kitty UI Designs.
+description: Chooses and builds accessible controls, dialogs, menus and feedback for web apps. Use only when kitty-components is requested. Example — /kitty-components build a size picker.
 ---
 
 # Kitty Components

@@ -1,6 +1,6 @@
 ---
 name: kitty-ux
-description: Review web flows, hierarchy, defaults and form friction. Use when explicitly invoking kitty-ux with Kitty UI Designs.
+description: Reviews web flows, form steps, defaults and confusing choices. Use only when kitty-ux is requested. Example — /kitty-ux audit sign-up.
 ---
 
 # Kitty UX

@@ -5,6 +5,7 @@ import json
 import re
 import tempfile
 import unittest
+from xml.etree import ElementTree
 from zipfile import ZipFile
 
 from scripts import package_release as release
@@ -13,11 +14,48 @@ from scripts import package_release as release
 class PackTest(unittest.TestCase):
     def test_commands(self):
         self.assertEqual(len(set(release.NAMES)), 11)
+        self.assertEqual({p.parent.name for p in release.SOURCE.glob("*/SKILL.md")},
+                         set(release.NAMES))
+        readme = (release.ROOT / "README.md").read_text(encoding="utf8")
         for name in release.NAMES:
             text = (release.SOURCE / name / "SKILL.md").read_text(encoding="utf8")
-            self.assertIn("name: " + name + "\n", text)
+            header, body = text.split("\n---\n", 1)
+            self.assertTrue(header.startswith(f"---\nname: {name}\ndescription: "))
+            description = header.split("description: ", 1)[1].splitlines()[0]
+            self.assertTrue(0 < len(description) <= 1024)
+            self.assertIn(f"/{name} ", description)
+            self.assertLessEqual(len(body.encode()), 24000)
+            self.assertIn(f"| `${name}` | `/{name}` |", readme)
             if name != "kitty":
-                self.assertIn("../kitty/SKILL.md", text)
+                self.assertIn("../kitty/SKILL.md", body)
+                self.assertIn(f"`{name[6:]}` prepended", body)
+                self.assertFalse((release.SOURCE / name / "references").exists())
+
+    def test_codex_metadata(self):
+        icon = (release.SOURCE / "kitty/assets/kitty.svg").read_bytes()
+        self.assertEqual(ElementTree.fromstring(icon).tag, "{http://www.w3.org/2000/svg}svg")
+        for name in release.NAMES:
+            root = release.SOURCE / name
+            meta = (root / "agents/openai.yaml").read_text(encoding="utf8")
+            self.assertIn(f'default_prompt: "${name} ', meta)
+            self.assertIn('brand_color: "#F66491"', meta)
+            self.assertEqual("allow_implicit_invocation: false" in meta, name != "kitty")
+            for field in ("icon_small", "icon_large"):
+                self.assertIn(f'{field}: "./assets/kitty.svg"', meta)
+            self.assertEqual((root / "assets/kitty.svg").read_bytes(), icon)
+
+    def test_claude_hints(self):
+        self.assertEqual(set(release.HINTS), set(release.NAMES))
+        with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()):
+            release.package("1.0.0", Path(tmp), claude_code=True)
+            with ZipFile(next(Path(tmp).glob("*-claude-code.zip"))) as archive:
+                for name, hint in release.HINTS.items():
+                    source = (release.SOURCE / name / "SKILL.md").read_text(encoding="utf8")
+                    path = f"kitty-ui-designs-1.0.0-claude-code/skills/{name}/SKILL.md"
+                    content = archive.read(path).decode()
+                    field = "argument-hint: " + json.dumps(hint) + "\n"
+                    self.assertEqual(content.count(field), 1)
+                    self.assertEqual(content.replace(field, ""), source)
 
     def test_references(self):
         refs = release.SOURCE / "kitty/references"
@@ -53,7 +91,7 @@ class PackTest(unittest.TestCase):
                 names = {p.split("/", 1)[1] for p in archive.namelist()}
                 expected = {(Path("skills") / name / f).as_posix()
                             for name in release.NAMES for f in release.skill_files(name)}
-                self.assertEqual(len(expected), 29)
+                self.assertEqual(len(expected), 40)
                 self.assertEqual({p for p in names if p.startswith("skills/")}, expected)
                 self.assertNotIn("scripts/install.py", names)
                 self.assertIsNone(archive.testzip())

@@ -1,6 +1,6 @@
 ---
 name: kitty-animations
-description: Design modal exits, reorder previews and media animations. Use when explicitly invoking kitty-animations with Kitty UI Designs.
+description: Designs fast modal exits, image zoom, drag reordering and other detailed interactions. Use only when kitty-animations is requested. Example — /kitty-animations animate the photo viewer.
 ---
 
 # Kitty Animations

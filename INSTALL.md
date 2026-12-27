@@ -24,6 +24,18 @@ Copy the 11 folders **inside** `skills/` into the destination for your agent. Us
 
 Create the destination if needed. The result should include `kitty/SKILL.md` and `kitty-help/SKILL.md` side by side under that destination. Copy the other nine shortcuts too. Keep `references/` inside `kitty/`. Agents using the same destination share one copy. Skip the repository’s docs, scripts and demo.
 
+## Claude Code argument hints
+
+The shared folders work directly in Claude Code. For native suggestions such as `/kitty-redesign [paw|purr|roar] [screen or flow]`, run this from the repository root with Python 3. Choose a fresh output directory and replace the example version with your release version.
+
+```sh
+python3 -B scripts/package_release.py 1.0.0 ../kitty-releases --claude-code
+```
+
+Extract the resulting `kitty-ui-designs-1.0.0-claude-code.zip`. Copy its 11 folders from `skills/` into the Claude Code destination above. Use this copy in place of the standard Claude Code install. If your existing install uses links shared with other agents, keep those links intact and use the standard descriptions instead.
+
+The script adds [Claude Code’s argument-hint field](https://code.claude.com/docs/en/skills) to the archived skills only. It leaves the source files and agent settings alone. For updates, rebuild from the latest shared source. Use the standard folders for Codex, Antigravity and tools that require portable skill metadata.
+
 ## Update an existing copy
 
 If a package manager installed Kitty, use its update workflow after reviewing the new revision. For a manual install, back up only the Kitty folders outside the discovery directory, then replace them together. If an earlier setup used links, locate and update the shared source once. Leave other skills and existing links intact. Restart the agent and check the command list.

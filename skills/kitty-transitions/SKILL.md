@@ -1,6 +1,6 @@
 ---
 name: kitty-transitions
-description: Refine state changes and feedback inside web components. Use when explicitly invoking kitty-transitions with Kitty UI Designs.
+description: Refines how buttons, fields and notifications change between states. Use only when kitty-transitions is requested. Example — /kitty-transitions smooth the save button.
 ---
 
 # Kitty Transitions
