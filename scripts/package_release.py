@@ -3,11 +3,39 @@ import argparse
 import hashlib
 from pathlib import Path
 import re
+import stat
 from zipfile import ZipFile, ZipInfo
 
-from install import NAMES, SOURCE, redirected, skill_files
+SOURCE = Path(__file__).resolve().parents[1] / "skills"
+COMMANDS = "ux components transitions animations motion mobile polish audit redesign help".split()
+NAMES = ["kitty"] + ["kitty-" + command for command in COMMANDS]
+
+
+REFERENCES = (
+    "components", "design-polish", "mobile-web", "motion-effects",
+    "premium-animations", "transitions", "ux-laws",
+)
+
+
+def redirected(path):
+    # Windows junctions can redirect writes without being symbolic links.
+    try:
+        info = path.lstat()
+    except FileNotFoundError:
+        return False
+    return stat.S_ISLNK(info.st_mode) or bool(
+        getattr(info, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT
+    )
+
 
 ROOT = SOURCE.parent
+
+
+def skill_files(name):
+    files = [Path("SKILL.md"), Path("agents/openai.yaml")]
+    if name == "kitty":
+        files.extend(Path("references") / (ref + ".md") for ref in REFERENCES)
+    return files
 
 
 def package(version, output):
@@ -16,7 +44,7 @@ def package(version, output):
     files = [Path(name) for name in (
         "README.md", "INSTALL.md", "SECURITY.md", "index.html",
         "assets/kitty.png", "assets/paw.svg", "assets/purr.svg", "assets/roar.svg",
-        "scripts/install.py", "scripts/package_release.py", "tests/test_install.py",
+        "scripts/package_release.py", "tests/test_pack.py",
     )]
     for name in NAMES:
         files.extend(Path("skills") / name / path for path in skill_files(name))

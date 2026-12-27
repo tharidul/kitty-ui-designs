@@ -1,6 +1,6 @@
-# Install Kitty UI Designs
+# Set up Kitty UI Designs
 
-Kitty has one core and ten shortcuts. All eleven folders under [skills](skills) must sit beside each other for the full menu. Only [kitty](skills/kitty) contains the design library. Use one installation method and one scope per project.
+Use a reviewed local copy of the pack. Kitty ships no installer.
 
 ## Verify an offline release
 
@@ -12,43 +12,21 @@ sha256sum kitty-ui-designs-VERSION.zip
 
 On macOS use `shasum -a 256` and on Windows use `Get-FileHash -Algorithm SHA256`. Stop if the digest differs. A checksum included alongside an untrusted archive cannot establish who published it. See [Security](SECURITY.md).
 
-## Install from a local checkout or ZIP
+## Choose a scope
 
-Extract the entire archive and open the folder containing this guide. Use Python 3.9+ with directory symlink support. On Windows, use `py -3` and enable Developer Mode if required. The installer needs no network.
+Copy the 11 folders **inside** `skills/` into the destination for your agent. Use a project folder for one workspace or a personal folder for all projects. The tilde represents your home directory.
 
-**All local projects**, including compatible existing installations
-
-```sh
-python3 scripts/install.py --user --dry-run
-python3 scripts/install.py --user
-```
-
-**One project** instead, using an existing project directory
-
-```sh
-python3 scripts/install.py --project "/path/to/project" --dry-run
-python3 scripts/install.py --project "/path/to/project"
-```
-
-The preview lists destinations and counts. The installer reuses identical skill files, adds missing shortcuts and links, and stops before writing if it finds conflicting files. For a changed version, move conflicting Kitty folders and their associated links to a backup outside agent discovery paths before rerunning the preview. Preserve other skills. Rerunning the same installation is safe.
-
-| Scope | Installed files | Directory links |
+| Agent | Project | Personal |
 |---|---|---|
-| Project | `.agents/skills/` for Codex and Antigravity | `.claude/skills/` |
-| Personal | `~/.agents/skills/` for Codex | `~/.claude/skills/` and `~/.gemini/config/skills/` |
-| Earlier Python personal install | Existing `~/.gemini/config/skills/` copy | `~/.agents/skills/` and `~/.claude/skills/` |
+| Codex | `.agents/skills/` | `~/.agents/skills/` |
+| Claude Code | `.claude/skills/` | `~/.claude/skills/` |
+| Antigravity | `.agents/skills/` | `~/.gemini/config/skills/` |
 
-The Python installer copies skill files from the checkout. Changes in the checkout do not automatically change the installed files. For a shared repository, commit the project skill folders and relative links together. Local installations do not configure remote sessions.
+Create the destination if needed. The result should include `kitty/SKILL.md` and `kitty-help/SKILL.md` side by side under that destination. Copy the other nine shortcuts too. Keep `references/` inside `kitty/`. Agents using the same destination share one copy. Skip the repository’s docs, scripts and demo.
 
-## Install from GitHub
+## Update an existing copy
 
-This option trusts the Skills CLI and the current GitHub repository contents. It can download and execute CLI code. Review the source and selected commands before confirming. Run this in your project. To install globally, add `-g`. Select the symlink method when prompted.
-
-```sh
-npx skills add tharidul/kitty-ui-designs --skill '*' -a codex claude-code antigravity
-```
-
-To list the published skills without installing them, run `npx skills add tharidul/kitty-ui-designs --list`. If it lists only Kitty, use a current local checkout or release ZIP below. Installing just a shortcut leaves it without the core. Selecting only `--skill kitty` still supports the original keyword commands.
+If a package manager installed Kitty, use its update workflow after reviewing the new revision. For a manual install, back up only the Kitty folders outside the discovery directory, then replace them together. If an earlier setup used links, locate and update the shared source once. Leave other skills and existing links intact. Restart the agent and check the command list.
 
 ## Check autocomplete
 

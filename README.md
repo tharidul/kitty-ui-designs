@@ -6,11 +6,7 @@
 
 ## Install
 
-Run this in your project to install all 11 commands for Codex, Claude Code, and Antigravity.
-
-```sh
-npx skills add tharidul/kitty-ui-designs --skill '*' -a codex claude-code antigravity
-```
+From a reviewed local copy, copy the 11 folders inside `skills/` into your project’s `.agents/skills/` for Codex and Antigravity, or `.claude/skills/` for Claude Code. Keep them together so every shortcut can find Kitty. [See setup and update instructions](INSTALL.md).
 
 Start a new chat. Try a read-only review in **Codex** with `$kitty-audit` or use `/kitty-audit` in **Claude Code** and **Antigravity**.
 
@@ -58,7 +54,7 @@ Use `$kitty` or `/kitty` to let Kitty choose the right modules.
 - `/kitty mobile only audit sign-in` limits the review to mobile issues.
 - `$kitty audit -- Pro plan` treats “Pro” as part of the name.
 
-`lite`, `pro`, and `max` are aliases for Paw, Purr, and Roar. Browser checks and new dependencies require your permission.
+`lite`, `pro`, and `max` are aliases for Paw, Purr, and Roar. With permission, Kitty can check isolated local previews using synthetic data. New dependencies require separate approval.
 
 </details>
 
