@@ -2,21 +2,21 @@
 
 Kitty has one core and ten shortcuts. All eleven folders under [skills](skills) must sit beside each other for the full menu. Only [kitty](skills/kitty) contains the design library. Use one installation method and one scope per project.
 
-## Install from GitHub
+## Verify an offline release
 
-Run this in your project after the multi-skill version is published. To install globally, add `-g`. Select the symlink method when prompted.
+Use a reviewed checkout at a trusted full commit ID or a versioned Kitty ZIP with a SHA-256 digest obtained from a trusted source. For a ZIP, compare the entire digest before extraction. Replace the filename below with the one you received.
 
 ```sh
-npx skills add tharidul/kitty-ui-designs --skill '*' -a codex claude-code antigravity
+sha256sum kitty-ui-designs-VERSION.zip
 ```
 
-To inspect the published version without installing it, run `npx skills add tharidul/kitty-ui-designs --list`. If it lists only Kitty, use a current local checkout or release ZIP below. Installing just a shortcut leaves it without the core. Selecting only `--skill kitty` still supports the original keyword commands.
+On macOS use `shasum -a 256` and on Windows use `Get-FileHash -Algorithm SHA256`. Stop if the digest differs. A checksum included alongside an untrusted archive cannot establish who published it. See [Security](SECURITY.md).
 
 ## Install from a local checkout or ZIP
 
 Extract the entire archive and open the folder containing this guide. Use Python 3.9+ with directory symlink support. On Windows, use `py -3` and enable Developer Mode if required. The installer needs no network.
 
-**All local projects**, including an upgrade from the original global Kitty installation
+**All local projects**, including compatible existing installations
 
 ```sh
 python3 scripts/install.py --user --dry-run
@@ -30,7 +30,7 @@ python3 scripts/install.py --project "/path/to/project" --dry-run
 python3 scripts/install.py --project "/path/to/project"
 ```
 
-The preview lists destinations and counts. The installer reuses identical skill files, adds missing shortcuts and links, and stops before writing if it finds conflicting files. Back up local changes before replacing a conflicting folder. Rerunning the same installation is safe.
+The preview lists destinations and counts. The installer reuses identical skill files, adds missing shortcuts and links, and stops before writing if it finds conflicting files. For a changed version, move conflicting Kitty folders and their associated links to a backup outside agent discovery paths before rerunning the preview. Preserve other skills. Rerunning the same installation is safe.
 
 | Scope | Installed files | Directory links |
 |---|---|---|
@@ -39,6 +39,16 @@ The preview lists destinations and counts. The installer reuses identical skill 
 | Earlier Python personal install | Existing `~/.gemini/config/skills/` copy | `~/.agents/skills/` and `~/.claude/skills/` |
 
 The Python installer copies skill files from the checkout. Changes in the checkout do not automatically change the installed files. For a shared repository, commit the project skill folders and relative links together. Local installations do not configure remote sessions.
+
+## Install from GitHub
+
+This option trusts the Skills CLI and the current GitHub repository contents. It can download and execute CLI code. Review the source and selected commands before confirming. Run this in your project. To install globally, add `-g`. Select the symlink method when prompted.
+
+```sh
+npx skills add tharidul/kitty-ui-designs --skill '*' -a codex claude-code antigravity
+```
+
+To list the published skills without installing them, run `npx skills add tharidul/kitty-ui-designs --list`. If it lists only Kitty, use a current local checkout or release ZIP below. Installing just a shortcut leaves it without the core. Selecting only `--skill kitty` still supports the original keyword commands.
 
 ## Check autocomplete
 

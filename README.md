@@ -16,13 +16,13 @@ Kitty points to the relevant files or controls, explains the impact and suggests
 
 ## Install
 
-For all 11 commands, run the [Skills CLI](https://skills.sh/docs/cli) from your web project. Keep the quotes around the wildcard so the shell passes it through.
+Choose a [verified offline installation or the Skills CLI](INSTALL.md). Install all 11 commands together to share one design library. For a project-only install from a reviewed local copy, preview the paths first.
 
 ```sh
-npx skills add tharidul/kitty-ui-designs --skill '*' -a codex claude-code antigravity
+python3 scripts/install.py --project "/path/to/project" --dry-run
 ```
 
-Choose project or global scope and select **Symlink** to share one copy. Already installed with `--skill kitty`? That selects just the main command. Run the full command above in the same scope, or use the [local upgrade instructions](INSTALL.md) from this checkout. Keep the core installed alongside any shortcuts.
+Remove `--dry-run` to install. For a personal installation, replace `--project "/path/to/project"` with `--user`. Setup is a separate user action. See [Security](SECURITY.md) for the browser boundaries, release checks and reporting process.
 
 Start a fresh session and type `$kitty` in Codex or `/kitty` in Claude Code or Antigravity to filter the menu. Try `$kitty-help` or `/kitty-help` first.
 

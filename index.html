@@ -2604,8 +2604,8 @@ dialog.onclose = () => {
 id("get").onclick = id("installFooter").onclick = () => {
   modal(
     "Install Kitty",
-    `<p>Choose an install scope. From a web project, use the Skills CLI once the full pack is published on GitHub.</p><div class="group" id="location"><button aria-pressed="true">This project</button><button aria-pressed="false">All projects</button></div>
- <div class="code row"><code id="install"></code><button data-copy="install">Copy</button></div><details><summary>Install from a local copy</summary><p>From the folder containing this page and the full pack, run the Python installer instead. For a project install, replace the path with your project folder.</p><div class="code row"><code id="localInstall"></code><button data-copy="localInstall">Copy</button></div></details><h3>Start a new chat</h3><p>Choose Symlink during setup to share the library. Try <b>$kitty-help</b> in Codex or <b>/kitty-help</b> in Claude Code and Antigravity.</p><p><a href="https://github.com/tharidul/kitty-ui-designs/blob/main/INSTALL.md">Installation guide ${icon("arrow-up-right")}</a></p>`,
+    `<p>Choose an install scope. The Skills CLI downloads the current pack from GitHub. Review the source before confirming.</p><div class="group" id="location"><button aria-pressed="true">This project</button><button aria-pressed="false">All projects</button></div>
+ <div class="code row"><code id="install"></code><button data-copy="install">Copy</button></div><details><summary>Install from a local copy</summary><p>Verify the ZIP checksum or review the checkout first. Run this from the full pack folder. Append --dry-run to preview changes. For a project install, replace the path with your project folder.</p><div class="code row"><code id="localInstall"></code><button data-copy="localInstall">Copy</button></div></details><h3>Start a new chat</h3><p>Choose Symlink during setup to share the library. Try <b>$kitty-help</b> in Codex or <b>/kitty-help</b> in Claude Code and Antigravity.</p><p><a href="https://github.com/tharidul/kitty-ui-designs/blob/main/INSTALL.md">Installation guide ${icon("arrow-up-right")}</a></p>`,
   );
   let opts = [...id("location").children];
   opts.forEach(
@@ -2616,7 +2616,7 @@ id("get").onclick = id("installFooter").onclick = () => {
           "python3 scripts/install.py " + (i ? "--user" : '--project "/path/to/project"');
         id("install").textContent =
           "npx skills add tharidul/kitty-ui-designs --skill '*' -a codex claude-code antigravity" +
-          (i ? " -g" : " -p");
+          (i ? " -g" : "");
       }),
   );
   opts[0].click();
