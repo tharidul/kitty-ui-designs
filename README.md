@@ -4,6 +4,14 @@
 
 [Try the live patterns](https://tharidul.github.io/kitty-ui-designs/#library) · [Install](#install) · [Commands](#commands) · [Offline setup](INSTALL.md)
 
+## Check accessibility
+
+[Try four accessibility checks](https://tharidul.github.io/kitty-ui-designs/accessibility.html) for text contrast, button names, keyboard navigation and help. Run `$kitty-audit accessibility checkout` in Codex or `/kitty-audit accessibility checkout` in Claude Code or Antigravity. Replace checkout with your page. This review leaves files unchanged.
+
+The [accessibility guide](skills/kitty/references/accessibility.md) keeps the original Pawlice Officer IDs. For example, try `$kitty-audit accessibility CHK-14 on checkout`.
+
+For security, privacy, SEO, speed and legal checks, use [Pawlice Officer](https://github.com/tharidul/pawlice-officer).
+
 ## Styles & Themes
 
 [Browse nine interactive themes](https://tharidul.github.io/kitty-ui-designs/?category=themes#library) or read the [theme guide](skills/kitty/references/themes.md). Each style uses the same Design sprint checklist. Open a theme, tick a task and switch styles without losing your selections. Copy the prompt for your chosen theme. Each prompt applies the palette, type and surface treatment to your own interface.
@@ -69,12 +77,12 @@ Ask Kitty to improve a screen and it’ll offer three options. Pick a level up f
 Use `$kitty` or `/kitty` to let Kitty choose the right modules.
 
 <details>
-<summary><strong>Browse all 11 commands and eight design guides</strong></summary>
+<summary><strong>Browse all 11 commands and eight design guides plus accessibility</strong></summary>
 
 | Codex | Claude Code & Antigravity | Use for |
 | --- | --- | --- |
 | `$kitty` | `/kitty` | Automatic module selection |
-| `$kitty-audit` | `/kitty-audit` | Read-only reviews |
+| `$kitty-audit` | `/kitty-audit` | Read-only reviews, including [accessibility](skills/kitty/references/accessibility.md) |
 | `$kitty-redesign` | `/kitty-redesign` | Screen and flow redesigns |
 | `$kitty-ux` | `/kitty-ux` | [Forms and user flows](skills/kitty/references/ux-laws.md) |
 | `$kitty-components` | `/kitty-components` | [Controls and navigation](skills/kitty/references/components.md) |

@@ -56,6 +56,8 @@ If a package manager installed Kitty, use its update workflow after reviewing th
 
 ## Check autocomplete
 
+For the four accessibility checks, make sure the updated `kitty/references/accessibility.md` is installed. Try `$kitty-audit accessibility checkout` in Codex or `/kitty-audit accessibility checkout` in Claude Code or Antigravity.
+
 Start a new session in the target project. Enter the prefix in chat and look for the main skill plus ten shortcuts. If the client limits results, type more of the name.
 
 | Client | Prefix | Read-only test |

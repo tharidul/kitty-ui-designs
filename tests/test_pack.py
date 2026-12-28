@@ -173,6 +173,15 @@ class PackTest(unittest.TestCase):
         self.assertEqual(re.sub(r"</?span>", "", preview), command)
         self.assertIn('data-copy="install-command"', html)
 
+    def test_accessibility(self):
+        page = (release.ROOT / "accessibility.html").read_text()
+        guide = (release.SOURCE / "kitty/references/accessibility.md").read_text()
+        ids = {"CHK-13", "CHK-14", "CHK-15", "GAP-02"}
+        self.assertEqual(set(re.findall(r"^### (\S+)", guide, re.M)), ids)
+        for key in ids:
+            self.assertIn(f'id="case-{key}"', page)
+            self.assertIn(f"$kitty-audit accessibility {key}", page)
+
     def test_archive(self):
         with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()):
             output = Path(tmp)
@@ -181,7 +190,8 @@ class PackTest(unittest.TestCase):
                 names = {p.split("/", 1)[1] for p in archive.namelist()}
                 expected = {(Path("skills") / name / f).as_posix()
                             for name in release.NAMES for f in release.skill_files(name)}
-                self.assertEqual(len(expected), 41)
+                self.assertIn("accessibility.html", names)
+                self.assertEqual(len(expected), 42)
                 self.assertEqual({p for p in names if p.startswith("skills/")}, expected)
                 self.assertNotIn("scripts/install.py", names)
                 self.assertIsNone(archive.testzip())

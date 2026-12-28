@@ -23,7 +23,7 @@ Read a leading sequence of the keywords below, case-insensitively. Accept an opt
 | `help` | Show the host's invocation syntax, all module names, modes, modifiers and two examples. For help on one module, explain its use. Stop without project inspection, tools or edits. |
 | `audit` | Read-only UI/UX review. Cover all applicable areas by default or focus on the named modules. A level controls review depth only. |
 | `redesign` | Rework the named screen or flow. For a broad redesign without a level, offer contextual levels first. |
-| `ux`, `components`, `transitions`, `animations`, `motion`, `mobile`, `polish`, `themes` | Prioritize the corresponding references below. Combine multiple names into one task. |
+| `ux`, `components`, `transitions`, `animations`, `motion`, `mobile`, `polish`, `themes`, `accessibility` | Prioritize the corresponding references below. Combine multiple names into one task. |
 | `only` | Limit reference reads to the named modules. If none is specified, ask which modules to use. |
 | `paw` or `lite` | **Paw — Light Polish**. Refine spacing, alignment, color and type while preserving layout and behavior. |
 | `purr` or `pro` | **Purr — Design Enhancement**. Also improve components, interactions, motion and usability within the existing flow. |
@@ -62,6 +62,7 @@ Use the smallest set that addresses the request. A named module takes priority. 
 
 | Reference | Load for |
 |---|---|
+| [Accessibility](references/accessibility.md) | Text contrast, names for controls, keyboard navigation and help. Include in general UI audits and for CHK-13, CHK-14, CHK-15 or GAP-02. |
 | [ux · UX laws](references/ux-laws.md) | Task friction, hierarchy, grouping, defaults and decision load |
 | [Components](references/components.md) | Choosing controls, navigation, overlays, form states, dashboards, profiles, stories, device controls and wallet interfaces |
 | [Transitions](references/transitions.md) | Component state changes and [named effects](references/transitions.md#named-effects), including drag physics, hue rotation, reasoning scroll, stacking banners, badge pops, resizing and image reveals |
@@ -70,6 +71,8 @@ Use the smallest set that addresses the request. A named module takes priority. 
 | [mobile · Mobile web](references/mobile-web.md) | Touch, virtual keyboards, mobile scrolling and inputs |
 | [themes · Styles & Themes](references/themes.md) | Named visual styles, palette, type, surfaces and styling an existing interface |
 | [polish · Design polish](references/design-polish.md) | Visual QA, alignment, type, color, stability and focus |
+
+Use `$kitty-audit accessibility checkout` for a read-only review. Include this example in help. Security, privacy, SEO, performance and legal launch reviews belong to Pawlice Officer. Do not run a separate launch review.
 
 The gallery has 148 patterns in eight guides. Match a copied prompt by its pattern title and use the corresponding implementation and checks. The gallery’s Animations, Motion, Mobile and Polish categories map to Premium animations, Motion effects, Mobile web and Design polish. Adapt sample names, amounts and replay controls to the actual task. A named variation is part of its parent pattern and counts once.
 
