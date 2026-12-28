@@ -1,6 +1,6 @@
 ---
 name: kitty
-description: Designs, builds and reviews web interfaces. Use for forms, navigation, responsive layouts, design systems, accessibility, animation or visual polish. Routes general web UI requests to the relevant Kitty guides. Skip backend-only work, native apps and launch audits. Example — /kitty audit checkout.
+description: Designs, builds and reviews web interfaces. Use for forms, navigation, responsive layouts, design systems, accessibility, animation, named transitions like toggle overshoot or stacking banners, and visual polish. Routes general web UI requests to the relevant Kitty guides. Skip backend-only work, native apps and launch audits. Example — /kitty audit checkout.
 ---
 
 # Kitty UI Designs
@@ -64,11 +64,13 @@ Use the smallest set that addresses the request. A named module takes priority. 
 |---|---|
 | [ux · UX laws](references/ux-laws.md) | Task friction, hierarchy, grouping, defaults and decision load |
 | [Components](references/components.md) | Choosing controls, navigation, overlays and feedback patterns |
-| [Transitions](references/transitions.md) | Small changes of state within components |
+| [Transitions](references/transitions.md) | Component state changes and [named effects](references/transitions.md#named-effects), including drag physics, hue rotation, reasoning scroll, stacking banners, badge pops, resizing and image reveals |
 | [animations · Premium animations](references/premium-animations.md) | Fast modal exits, reorder previews, media zoom and other specialized interaction details |
 | [motion · Motion effects](references/motion-effects.md) | Page movement, storytelling, interactive surfaces and data reveals |
 | [mobile · Mobile web](references/mobile-web.md) | Touch, virtual keyboards, mobile scrolling and inputs |
 | [polish · Design polish](references/design-polish.md) | Visual QA, alignment, type, color, stability and focus |
+
+When a user names an effect, match the behavior in the Transitions guide even if the word order differs. For example, “give this toggle an overshoot” means move the thumb just past its stop once. Treat the effect name as part of the task, not a new command or a request to redesign the screen. Respect explicit module limits. If the request names only a technique, explain it or ask for the missing target before editing.
 
 Prefer the curated patterns. If a different technique clearly helps, explain the gap and benefit, stay within the selected domain and apply the same checks. Do not silently modify this library.
 

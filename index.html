@@ -2,29 +2,29 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kitty UI Designs — 117 Interactive UI and UX Patterns</title>
-<meta name="description" content="Try 117 web UI patterns for forms, navigation, motion, and mobile design. Use Kitty with Codex, Claude Code, or Antigravity to improve your own interface.">
+<title>Kitty UI Designs — 124 Interactive UI and UX Patterns</title>
+<meta name="description" content="Try 124 web UI patterns for forms, navigation, motion, and mobile design. Use Kitty with Codex, Claude Code, or Antigravity to improve your own interface.">
 <link rel="canonical" href="https://tharidul.github.io/kitty-ui-designs/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tharidul.github.io/kitty-ui-designs/">
-<meta property="og:title" content="Kitty UI Designs — 117 Interactive UI and UX Patterns">
-<meta property="og:description" content="Try 117 web UI patterns for forms, navigation, motion, and mobile design. Use Kitty with Codex, Claude Code, or Antigravity to improve your own interface.">
+<meta property="og:title" content="Kitty UI Designs — 124 Interactive UI and UX Patterns">
+<meta property="og:description" content="Try 124 web UI patterns for forms, navigation, motion, and mobile design. Use Kitty with Codex, Claude Code, or Antigravity to improve your own interface.">
 <meta property="og:image" content="https://tharidul.github.io/kitty-ui-designs/assets/og.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Kitty UI Designs — 117 interactive UI patterns. A black kitten holds a colorful design window.">
+<meta property="og:image:alt" content="Kitty UI Designs — 124 interactive UI patterns. A black kitten holds a colorful design window.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://tharidul.github.io/kitty-ui-designs/assets/og.png">
-<meta name="twitter:image:alt" content="Kitty UI Designs — 117 interactive UI patterns. A black kitten holds a colorful design window.">
+<meta name="twitter:image:alt" content="Kitty UI Designs — 124 interactive UI patterns. A black kitten holds a colorful design window.">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="max-image-preview:large">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "Kitty UI Designs — 117 Interactive UI and UX Patterns",
-  "description": "Try 117 web UI patterns for forms, navigation, motion, and mobile design. Use Kitty with Codex, Claude Code, or Antigravity to improve your own interface.",
+  "name": "Kitty UI Designs — 124 Interactive UI and UX Patterns",
+  "description": "Try 124 web UI patterns for forms, navigation, motion, and mobile design. Use Kitty with Codex, Claude Code, or Antigravity to improve your own interface.",
   "url": "https://tharidul.github.io/kitty-ui-designs/",
   "image": "https://tharidul.github.io/kitty-ui-designs/assets/og.png",
   "inLanguage": "en",
@@ -644,6 +644,9 @@ article {
   outline-offset: -5px;
   border-radius: 12px;
 }
+.about .title-end {
+  white-space: nowrap;
+}
 .about .ico {
   width: 16px;
   height: 16px;
@@ -976,14 +979,25 @@ dialog a {
   font-weight: 600;
 }
 
-.bit {
+.burst-art {
   position: absolute;
-  width: 8px;
-  height: 8px;
-  top: 46%;
-  left: 46%;
-  border-radius: 3px;
+  width: 0;
+  height: 0;
+  z-index: 2;
   pointer-events: none;
+}
+.burst-art svg {
+  position: absolute;
+  inset: -14px auto auto -14px;
+  width: 28px;
+  height: 28px;
+}
+[data-key="m11"] .media .ib[aria-pressed="true"] {
+  background: #edeaff;
+  color: #5748c6;
+}
+@media (prefers-reduced-motion: reduce) {
+  .burst-art { display: none; }
 }
 .segments,
 .tools,
@@ -1339,13 +1353,13 @@ dialog a {
     transform 0.32s,
     opacity 0.2s;
 }
-.m8[aria-pressed="true"] path:first-child {
+.m8[aria-expanded="true"] path:first-child {
   transform: rotate(45deg) translateY(10px);
 }
-.m8[aria-pressed="true"] path:nth-child(2) {
+.m8[aria-expanded="true"] path:nth-child(2) {
   opacity: 0;
 }
-.m8[aria-pressed="true"] path:last-child {
+.m8[aria-expanded="true"] path:last-child {
   transform: rotate(-45deg) translateY(-10px);
 }
 .m9 svg {
@@ -2152,6 +2166,148 @@ details p code {
   .prompt-box { padding: 12px; }
   .prompt-box h3 { font-size: 18px; }
 }
+/* Interactive transition examples */
+.fold {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 220ms ease-out;
+}
+.fold.open { grid-template-rows: 1fr; }
+.fold > div { min-height: 0; overflow: hidden; }
+.fold-body { border-top: 1px solid var(--line); margin-top: 9px; padding-top: 10px; }
+.fold .option { padding-inline: 6px; }
+.fold .option:focus-visible { outline-offset: -3px; }
+.mini .m8 { width: 44px; height: 44px; }
+.mini .m8 svg { width: 24px; height: 24px; }
+[data-key="c9"] .disclose { min-height: 44px; }
+[data-key="c9"] .disclose .ico:last-child { transition: transform 220ms ease-out; }
+.mini .spring-switch { width: 100%; min-height: 46px; text-align: start; gap: 8px; }
+.spring-track {
+  flex: none;
+  width: 56px;
+  height: 32px;
+  padding: 4px;
+  margin-inline-start: auto;
+  background: #e3e1e8;
+  border-radius: 20px;
+  transition: background 160ms;
+}
+.spring-track::before {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 2px 4px #17132033;
+  transition: transform 320ms cubic-bezier(.24,1.56,.46,1);
+}
+[aria-checked="true"] .spring-track { background: #5344d8; }
+[aria-checked="true"] .spring-track::before { transform: translateX(24px); }
+[dir="rtl"] [aria-checked="true"] .spring-track::before { transform: translateX(-24px); }
+.album-slots {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  margin: 16px 0;
+}
+.album-slots > span, .album-photo {
+  width: 46%;
+  aspect-ratio: 1.2;
+  border-radius: 11px;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 5px;
+}
+.album-slots > span {
+  color: #625873;
+  background: #f9f7ff;
+  border: 1.5px dashed #c1b9d1;
+  font-weight: 600;
+  font-size: 12px;
+}
+.album-slots .target { border-color: #6556d9; background: #ede8ff; }
+.album-photo {
+  position: absolute;
+  inset: 0 auto auto 0;
+  padding: 4px;
+  background: white;
+  box-shadow: 0 3px 12px #3524412b;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  display: block;
+}
+.album-photo:active { cursor: grabbing; transform: none; }
+.album-photo svg { width: 100%; height: 100%; display: block; border-radius: 8px; pointer-events: none; }
+.hue-sample { background: #1a1821; color: white; text-align: center; }
+.hue-word {
+  display: block;
+  font: 800 64px/1.25 Display;
+  letter-spacing: -.05em;
+  color: #ffacc4;
+}
+@supports (background-clip: text) {
+  .hue-word {
+    background: linear-gradient(105deg,#ff98cd 28%,#ffc169 46%,#91f3d7 59%,#ac99ff 74%);
+    background-clip: text;
+    color: transparent;
+  }
+}
+.hue-sample .light { color: white; background: #ffffff17; }
+.hue-sample .light:hover { background: #ffffff28; }
+.review-log { height: 62px; margin-block: 12px; overflow: hidden; mask-image: linear-gradient(transparent,black 12%,black 88%,transparent); }
+.review-log > div { padding-block: 6px; line-height: 25px; }
+.review-log.full { height: auto; mask-image: none; }
+.review-actions { display: flex; gap: 8px; }
+.review-actions button { flex: 1; padding-inline: 4px; }
+.notice-demo { width: min(100%, 264px); display: grid; gap: 18px; justify-items: center; }
+.notice-pile { display: grid; width: 100%; padding-top: 26px; min-height: 110px; align-items: center; }
+.notice-pile > * { grid-area: 1/1; }
+.notice-pile .mini {
+  padding: 16px 12px;
+  gap: 8px;
+  min-height: 84px;
+  transition: opacity 220ms, transform 240ms ease-out;
+}
+.notice-pile .mini[inert] { pointer-events: none; }
+.notice-pile .mini[inert] > * { visibility: hidden; }
+.notice-pile .mini:last-child { z-index: 1; }
+.notice-pile .mini:nth-last-child(2) { transform: translateY(-15px) scale(.92); opacity: .74; }
+.notice-pile .mini:nth-last-child(3) { transform: translateY(-30px) scale(.84); opacity: .44; }
+.notice-pile .mini:nth-last-child(n+4) { display: none; }
+.notice-pile .badge { width: 34px; height: 34px; }
+.notice-demo > button { background: white; display: flex; align-items: center; gap: 6px; }
+.notice-demo > button:hover { background: #fff9fb; }
+.notice-demo .empty-stack { text-align: center; }
+.mini .inbox-bell { width: 52px; height: 52px; margin: 0; color: white; background: var(--ink); }
+.inbox-bell .count {
+  position: absolute;
+  inset-block-start: -4px;
+  inset-inline-end: -5px;
+  background: #c6224b;
+  border: 2px solid white;
+  border-radius: 16px;
+  padding-inline: 5px;
+  min-width: 24px;
+  font-size: 12px;
+  line-height: 20px;
+}
+.order-demo { position: relative; isolation: isolate; background: none; box-shadow: none; }
+.order-frame { position: absolute; inset: 0; z-index: -1; width: 100%; transform-origin: top; }
+.order-detail { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+.order-detail div { display: flex; justify-content: space-between; color: var(--gray); }
+.order-detail div + div { margin-top: 5px; }
+.photo-reveal { position: relative; overflow: hidden; border-radius: 11px; aspect-ratio: 145/89; background: #211e30; }
+.photo-reveal > svg { width: 100%; height: 100%; display: block; }
+.dot-veil { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(16,1fr); place-items: center; background: #211e30; }
+.dot-veil i { width: 4px; height: 4px; border-radius: 50%; background: #e2d5ff; animation: fade 800ms var(--delay) infinite alternate; }
+@media (forced-colors: active) {
+  .hue-word { color: CanvasText; }
+  .spring-track { outline: 1px solid; }
+  .spring-track::before { background: ButtonText; }
+}
 </style>
 </head>
 <body id="top">
@@ -2732,7 +2888,7 @@ details p code {
 <section class="wrap hero">
 <div class="intro">
 <h1>Kitty UI <br>Designs<span>.</span></h1>
-<p>A UI/UX skill for coding agents. Explore 117 patterns and try them in Codex, Claude Code or Antigravity.</p>
+<p>A UI/UX skill for coding agents. Explore 124 patterns and try them in Codex, Claude Code or Antigravity.</p>
 <div class="actions row"><button class="primary" id="get"><svg class="ico"><use href="#terminal"/></svg>Install Kitty</button><a href="#library">Explore patterns <svg class="ico"><use href="#arrow-down"/></svg></a></div>
 </div>
 <div class="mascot">
@@ -2829,7 +2985,7 @@ details p code {
   {"key": "c7", "i": 1, "title": "Tooltip", "section": "Overlays & Panels", "info": {"What it does": "A short label appears when you point to a control or reach it with Tab.", "Good for": "Explaining an icon, like a microphone for voice search.", "Avoid": "Buttons inside the hint or instructions people need on a touchscreen.", "Try this": "Fade the label in over 100–150 ms. For nearby tools, move one label between them.", "Check": "Can you see the hint with Tab? Keep essential instructions visible without it."}, "prompt": "Bookmark tooltip\n\nUse a round bookmark icon button. On hover or keyboard focus show a small dark “Save article” tooltip above it. Activating toggles the bookmark and changes the hint to Saved. Keep an accessible button name and pressed state, allow Escape to hide the hint and make the action clear on touch."},
   {"key": "c5", "i": 1, "title": "Mega menu", "section": "Navigation & Structure", "info": {"What it does": "A large menu groups related links under headings.", "Good for": "Stores or sites with many sections and categories.", "Avoid": "Small sites with only a few links.", "Try this": "Fade the menu in and let it come into focus.", "Check": "Can you reach every group by keyboard and return to the menu button with Escape?"}, "prompt": "Collections menu\n\nUse a shopping bag icon, Shop collections label and chevron as the trigger. Expand a compact panel beneath it with New arrivals, Home goods, Accessories and Gift cards in a single column below a divider. Selecting a collection updates the active label and destination. Collapse after selection or Escape, expose expanded state and return focus."},
   {"key": "c8", "i": 1, "title": "Hamburger menu", "section": "Navigation & Structure", "info": {"What it does": "A button with three lines opens or closes a menu.", "Good for": "Phone navigation or a sidebar people can hide.", "Avoid": "Hiding a few links that already fit on the screen.", "Try this": "Turn the three lines into a close icon as the menu opens.", "Check": "Can a screen reader tell if the menu is open? Keep key links visible when space allows."}, "prompt": "Compact navigation menu\n\nShow a menu icon, Studio label and chevron. Expand Work, About and Contact beneath the trigger with a short fade and downward movement. Keep closed links out of the tab order. Update the current destination and collapse on selection. Let Escape close the menu and return focus to its button."},
-  {"key": "c9", "i": 1, "title": "Accordion", "section": "Navigation & Structure", "info": {"What it does": "Press a heading to show or hide the details below it.", "Good for": "FAQs, settings and optional form fields.", "Avoid": "Details people need to compare side by side.", "Try this": "Turn the arrow as the section opens. Move nearby items smoothly without stretching the text.", "Check": "Can you open and close it with Enter or Space? Does a screen reader announce the change?"}, "prompt": "Delivery accordion\n\nPlace a truck icon, Delivery times and a chevron in one full-width button. Reveal shipping and tracking details beneath it with a gentle 190ms fade and downward slide. Rotate the chevron, expose expanded state and let a second activation collapse the content. Support Enter and Space and keep hidden content out of the tab order."},
+  {"key": "c9", "i": 1, "title": "Accordion with flipping chevron", "section": "Navigation & Structure", "info": {"What it does": "Press a heading to show or hide the details below it.", "Good for": "FAQs, settings and optional form fields.", "Avoid": "Details people need to compare side by side.", "Try this": "Turn the arrow half a turn as the answer opens. Turn it back as the answer closes.", "Check": "Can you open and close it with Enter or Space? Does a screen reader announce the change?"}, "prompt": "Delivery accordion with a flipping chevron\n\nPut a truck icon, Delivery times and a downward chevron in one heading button. Reveal shipping and tracking details below it. Turn the chevron 180 degrees as the panel opens over 220ms. Reverse both together on close, even halfway through. Drive the panel and arrow from one expanded state. Support Enter and Space, keep focus on the heading and keep collapsed content out of the tab order."},
   {"key": "c16", "i": 1, "title": "Breadcrumbs", "section": "Navigation & Structure", "info": {"What it does": "A row of links shows where you are and how to go back a level.", "Good for": "Help pages, product categories and folders inside other folders.", "Avoid": "Sites with only one level of pages.", "Try this": "Underline a link when someone points to it or reaches it with Tab.", "Check": "Mark the current page and test that each link leads to the right section."}, "prompt": "Collection breadcrumbs\n\nShow Shop, Bags and Totes in order with small decorative chevrons. Put the current selection summary below, such as “Canvas tote · $32”. Make each level navigable, update the summary and current page marker together and preserve keyboard access and readable labels on narrow screens."},
   {"key": "c18", "i": 1, "title": "Pagination", "section": "Navigation & Structure", "info": {"What it does": "Numbered buttons let people jump to a page of results.", "Good for": "Long tables, invoices or search results.", "Avoid": "A feed people want to browse without stopping.", "Try this": "Slide the highlight to the current page number.", "Check": "Can you tell which page you’re on? Do filters stay in place when you switch pages?"}, "prompt": "Invoice pagination\n\nShow Invoices, “Showing 1–10 of 40” and four numbered buttons. Start on page one, mark only the current page and replace the visible invoices and range on selection. Use ten items per page, handle partial and empty pages, retain filters and announce the updated range."},
   {"key": "c10", "i": 1, "title": "Stepper", "section": "Controls & Inputs", "info": {"What it does": "Minus and plus buttons change a number one step at a time.", "Good for": "Changing a quantity or moving through a short set of steps.", "Avoid": "A single choice or a large number that’s faster to type.", "Try this": "Give the new number a small bounce when it changes.", "Check": "Can people tell the current value and limits? Disable a button when it can’t change the value."}, "prompt": "Quantity stepper\n\nPut a large minus button, a centered count starting at 1 and a plus button in one compact row. Change by one per activation and stop at zero or the product's limits. Name the buttons Subtract and Add. Announce the new count, keep the layout stable at two digits and support rapid taps and keyboard use."},
@@ -2844,11 +3000,11 @@ details p code {
   {"key": "t1", "i": 2, "title": "3D tilt", "section": "Cards, Media & Surfaces", "info": {"Good for": "A featured product, plan or membership card.", "Avoid": "Cards with lots of text, busy screens or touch-only devices.", "What you see": "The card tilts and a soft reflection follows the pointer.", "How to do it": "Tilt the card a little toward the pointer. Let clicks pass through the reflection.", "Check": "Does the card return to level when the pointer leaves? Turn off tilt on touchscreens."}, "prompt": "Tilting print\n\nCenter a small rounded landscape print with a soft shadow. As a pointer moves across it, tilt around both axes relative to its center with about 350px of perspective. Bound the angle, avoid shifting the layout and return to level on exit. Let activation give a brief scale pulse so touch and keyboard users get feedback too."},
   {"key": "t8", "i": 2, "title": "Avatar group hover", "section": "Cards, Media & Surfaces", "info": {"Good for": "A row of overlapping profile pictures.", "Avoid": "One person or a grid with space between pictures.", "What you see": "The picture you point to lifts above the others.", "How to do it": "Raise the active picture about 10px. Nearby pictures can lift about 4px too.", "Check": "Can you see whose picture is active when using a mouse or keyboard?"}, "prompt": "Avatar group\n\nArrange four overlapping circular initials for Mia, Jo, Sam and Ava with contrasting pastel fills, white rims and full accessible names. On hover or focus raise just the active avatar about 9px over 200ms and bring it to the front. Give a tap a brief 14px lift. Keep the row still and restore the resting stack on exit."},
   {"key": "t9", "i": 2, "title": "Card stack hover", "section": "Cards, Media & Surfaces", "info": {"Good for": "Stacks of photos or cards you can browse.", "Avoid": "Plain lists and tables people need to read closely.", "What you see": "The cards fan out and settle with a small bounce.", "How to do it": "Move the back cards apart one at a time. Let them move just past their resting point and settle back.", "Check": "Can you still read the labels? Does the stack close when you move away?"}, "prompt": "Fan of prints\n\nStack three rounded landscape prints with the two back prints tilted about 10 degrees in opposite directions. On hover or activation move the back prints 44px outward and rotate them to about 25 degrees, keeping the front print centered. Settle over 380ms with a slight spring. Let a second tap or keyboard activation fold them back."},
-  {"key": "t4", "i": 2, "title": "Confetti burst", "section": "Buttons, Menus & Interactive Controls", "info": {"Good for": "Finishing setup, publishing a project or reaching a milestone.", "Avoid": "Everyday tasks like saving a small edit.", "What you see": "A few pieces of confetti land near the button.", "How to do it": "Start one burst at the button and let the pieces drift down and fade.", "Check": "Can you still click through the confetti? Do all the pieces disappear?"}, "prompt": "Publishing celebration\n\nShow a Portfolio card and Publish button with an upload icon. After success switch to a check and Published. Send 24 small colored pieces outward from the button, rotating, falling and fading over 600ms. Remove the pieces and keep the result readable. Only celebrate a successful publish and avoid duplicate submissions."},
+  {"key": "t4", "i": 2, "title": "Confetti burst", "section": "Buttons, Menus & Interactive Controls", "info": {"Good for": "Finishing setup, publishing a project or reaching a milestone.", "Avoid": "Everyday tasks like saving a small edit.", "What you see": "Two sprays of confetti rise from the button and tumble back down.", "How to do it": "Launch from both ends. Keep the checkmark and success message clear.", "Check": "Can you still click through the confetti? Do all the pieces disappear?"}, "prompt": "Publishing celebration\n\nShow a Portfolio card and Publish button with an upload icon. After success switch to a check and Published. Launch two small sprays from either side of the label. Mix curling ribbons, flipping paper and four-point stars. Vary their height and let them fall in arcs over about a second. Remove the pieces and keep the result readable. Only celebrate a successful publish and avoid duplicate submissions."},
   {"key": "t5", "i": 2, "title": "Gooey plus reveal", "section": "Buttons, Menus & Interactive Controls", "info": {"Good for": "A plus button that opens a few ways to add something.", "Avoid": "Crowded toolbars or designs with sharp corners.", "What you see": "A rounded shape stretches from the plus button to the new choices.", "How to do it": "Animate the shape behind the buttons so each action stays easy to tap.", "Check": "When the menu closes, can you Tab past it without landing on hidden choices?"}, "prompt": "Quick add reveal\n\nPlace a plus icon, Quick add and a chevron in a rounded panel. Reveal Photo, Note and Event as separate icon buttons below a divider. Grow the group from 78% scale and 4px blur to clear over 240ms with a soft rounded stretch. Collapse on selection, show “New Photo” or the chosen equivalent, and return focus. Escape cancels."},
   {"key": "t6", "i": 2, "title": "Icon swap", "section": "Buttons, Menus & Interactive Controls", "info": {"Good for": "Buttons that switch between Play and Pause, Copy and Done, or Menu and Close.", "Avoid": "Icons that always mean the same thing.", "What you see": "One icon shrinks as the next comes into view.", "How to do it": "Fade between the two sizes over 150–200 ms. Add a little blur if needed.", "Check": "Tap twice quickly. Do the icon and screen reader label still match the action?"}, "prompt": "Play and pause timer\n\nPair a thumbnail and Time lapse title with a 30-second countdown, progress bar and round play button. Swap play and pause by scaling the icon from 50% through 118% to normal while sharpening over 240ms. Update the accessible action name, pause without losing time and reset at zero. Clear timers on removal."},
   {"key": "t16", "i": 2, "title": "Dropdown menu morph", "section": "Buttons, Menus & Interactive Controls", "info": {"Good for": "A short menu like Create new.", "Avoid": "Wide menus or the browser’s built-in list of choices.", "What you see": "The menu seems to grow out of the button.", "How to do it": "Start small at the corner closest to the button. Fade in and settle with a slight bounce.", "Check": "Open it with the keyboard near a screen edge. Can you reach every choice?"}, "prompt": "Create menu\n\nBuild a compact Create new trigger with a plus icon and chevron. Expand Folder, Document and Board beneath it from 78% scale and a 4px blur to full clarity in 240ms. Rotate the chevron and update expanded state. Selecting an option changes the label to New Folder or its equivalent, closes the list and restores focus. Escape closes without selecting."},
-  {"key": "t18", "i": 2, "title": "Like button", "section": "Buttons, Menus & Interactive Controls", "info": {"Good for": "Likes, favorites and bookmarks.", "Avoid": "Approvals, checkboxes or account settings.", "What you see": "The icon pops and a few sparks fly out.", "How to do it": "Make the icon grow briefly and send out one small burst of sparks.", "Check": "Tap quickly and try a failed save. Does the heart show what was actually saved?"}, "prompt": "Favorite a print\n\nPlace a thumbnail beside Lavender Hills, a Studio print caption and a round heart button. On favorite, fill the heart, change the caption to In favorites and pop the icon from half size through 118% to normal over 240ms. Scatter nine fading sparks over 600ms. Unfavorite without sparks. Update the pressed state and recover if saving fails."},
+  {"key": "t18", "i": 2, "title": "Like button", "section": "Buttons, Menus & Interactive Controls", "info": {"Good for": "Likes, favorites and bookmarks.", "Avoid": "Approvals, checkboxes or account settings.", "What you see": "Three small hearts float up between gold stars.", "How to do it": "Fan the hearts out and let the middle one rise highest.", "Check": "Tap quickly and try a failed save. Does the heart show what was actually saved?"}, "prompt": "Favorite a print\n\nPlace a thumbnail beside Lavender Hills, a Studio print caption and a round heart button. On favorite, fill the heart, change the caption to In favorites and pop the icon from half size through 118% to normal over 240ms. Fan three pink hearts and four small gold stars above the icon over about 680ms. Let the center heart drift highest. Stop the effect immediately on unfavorite. Update the pressed state and recover if saving fails."},
   {"key": "t19", "i": 2, "title": "Learn more hover", "section": "Buttons, Menus & Interactive Controls", "info": {"Good for": "A Learn more link or a button that opens extra details.", "Avoid": "Buttons with no text or actions like Delete.", "What you see": "A small angle opens into an arrow.", "How to do it": "On hover or keyboard focus, move the arrowhead forward and draw a short line behind it.", "Check": "Does the link stay the same width? Can you use it by touch?"}, "prompt": "Expandable plan details\n\nShow Team plan and a Learn more button with a right arrow. On hover or focus nudge the arrow forward. On activation reveal a concise benefit above the button such as “Share boards with up to 5 teammates.” Switch to Show less and a left arrow with a soft 250ms transition. Toggle back on the next press and expose expanded state."},
   {"key": "t20", "i": 2, "title": "Checkbox check", "section": "Buttons, Menus & Interactive Controls", "info": {"Good for": "A to-do list or a form where people select options before saving.", "Avoid": "Settings that take effect right away. A switch makes that clearer.", "What you see": "A checkmark appears inside the box.", "How to do it": "Show the change right away. You can draw the check over 220 ms as the box presses in slightly.", "Check": "Press Space. Does the checked state change immediately?"}, "prompt": "Completion checkbox\n\nUse a native checkbox with a rounded square indicator and a clickable “Mark as done” label. When checked, fill the square with a dark color and reveal a contrasting checkmark. Clear both on uncheck. Update immediately on tap, label click or Space, show keyboard focus and keep form submission aligned with the visible state."},
   {"key": "t7", "i": 2, "title": "Success check", "section": "Forms, Validation & Feedback", "info": {"Good for": "Confirming a payment or a successful sign-in.", "Avoid": "Small edits where a simple icon change is enough.", "What you see": "A checkmark grows into focus.", "How to do it": "Bring the checkmark up to full size with a soft glow.", "Check": "Show the success message right away, even while the checkmark moves."}, "prompt": "Verification success\n\nShow a shield icon, Device login and Verify device. After verification succeeds change the button to a check and Verified. Fade from half opacity, 94% scale and slight blur to a sharp result over 250ms. Announce the outcome and leave a useful retry message if verification fails."},
@@ -2879,17 +3035,17 @@ details p code {
   {"key": "m7", "i": 4, "title": "Kinetic typography", "section": "Typography, Data & Streaming", "info": {"Good for": "A short headline or brand name.", "Avoid": "Paragraphs and labels people need to read quickly.", "What you see": "Letters move into place one after another.", "How to do it": "Give each letter a brief movement. Keep the whole phrase together for screen readers.", "Check": "Does the text wrap naturally? Can a screen reader read it as one phrase?"}, "prompt": "Kinetic wordmark\n\nStart with a bold Studio label. On activation replace it with Kitty, revealing each letter with a 12px rise and a 300ms fade, starting letters 55ms apart. Preserve one intact accessible word and reserve room for both states. Allow reset without layering animations."},
   {"key": "m13", "i": 4, "title": "Typewriter", "section": "Typography, Data & Streaming", "info": {"Good for": "A live reply or a short command on screen.", "Avoid": "Long articles or headings people can already read.", "What you see": "Letters appear as if someone is typing.", "How to do it": "Show text as it arrives. Add a cursor if useful, but don’t slow down a real reply.", "Check": "Can people select the full text? Make sure a screen reader doesn’t repeat each update."}, "prompt": "Typewriter command\n\nShow a Run build control that reveals “npm run build” in monospace one character at a time, about 55ms apart. Display the command as text only in the example. Keep the full phrase accessible and selectable, preserve spaces and allow reset. If displaying live output, keep pace with arriving text."},
   {"key": "m17", "i": 4, "title": "Line draw", "section": "Typography, Data & Streaming", "info": {"Good for": "A route on a map, a simple chart or a signature.", "Avoid": "Charts with many overlapping lines.", "What you see": "The line appears as if a pen is drawing it.", "How to do it": "Start with the line hidden and reveal it from one end to the other.", "Check": "Keep the numbers readable. Show the whole line when motion is off."}, "prompt": "Drawn line chart\n\nDraw a rounded, upward-trending curved line in a compact chart, using a dark green stroke about 5px thick. On replay reveal the stroke from left to right over 900ms by animating the SVG dash offset along the path. Keep the complete line visible afterward and provide a text summary for real data."},
-  {"key": "m5", "i": 4, "title": "Particles", "section": "Interactive Surfaces, Depth & Backgrounds", "info": {"Good for": "A playful background or drawing area.", "Avoid": "Busy text pages or devices low on battery.", "What you see": "Small dots scatter when you tap or move near them.", "How to do it": "Limit how many dots move at once. Only move the ones near the pointer.", "Check": "Pause when the effect is out of view. Check that the phone stays responsive."}, "prompt": "Scatter stars\n\nPlace a Scatter stars button in a clear area. On activation briefly pulse the button and launch 24 tiny colorful particles in a ring about 80px wide on each side. Let them spin, drift down and fade out over 600ms. Keep the label readable and make the particles decorative, noninteractive and short-lived. Limit overlapping bursts."},
+  {"key": "m5", "i": 4, "title": "Particles", "section": "Interactive Surfaces, Depth & Backgrounds", "info": {"Good for": "A playful background or drawing area.", "Avoid": "Busy text pages or devices low on battery.", "What you see": "Two trails of stars curl out from the button and twinkle as they fade.", "How to do it": "Send stars out from opposite sides. Vary their sizes and the moment each one lights up.", "Check": "Pause when the effect is out of view. Check that the phone stays responsive."}, "prompt": "Scatter stars\n\nPlace a Scatter stars button in a clear area. On activation briefly pulse the button and send two spirals of colorful four-point stars and dots out from opposite sides. Stagger 20 marks over a quarter second. Vary their sizes and let them twinkle and fade over about a second. Keep the label readable and make the particles decorative, noninteractive and short-lived. Limit overlapping bursts."},
   {"key": "m9", "i": 4, "title": "Parallax", "section": "Interactive Surfaces, Depth & Backgrounds", "info": {"Good for": "Landscapes, large banners and illustrated stories.", "Avoid": "Forms, tables and tools people use on the go.", "What you see": "The background moves more slowly than objects in front.", "How to do it": "Move each layer a short distance at a different speed. Keep the text still.", "Check": "Does the page scroll smoothly? Keep the scene still when people choose less motion."}, "prompt": "Layered landscape parallax\n\nDraw a small landscape with a sun and several layers of hills inside a rounded frame. On activation move the sun down 7px and shift hills left by increasing distances, starting around 10px and adding 12px per layer. Ease back to the starting scene within 1.3 seconds. Clip the edges and let a button replay the motion without moving the page."},
   {"key": "m10", "i": 4, "title": "Glitch", "section": "Interactive Surfaces, Depth & Backgrounds", "info": {"Good for": "Game titles, album covers or playful lettering.", "Avoid": "Payment screens, health information or other sensitive tasks.", "What you see": "The letters briefly shift sideways and split into colors.", "How to do it": "Start the effect only when someone asks for it. Keep it brief and avoid flashing.", "Check": "Can you still read the word while it moves?"}, "prompt": "Glitch lettering\n\nSet the word GLITCH in bold display type. On deliberate activation briefly separate pink and cyan shadows about 4px to either side and shift the letters horizontally in shrinking steps from about 9px to zero over 350ms. End with sharp, stationary text. Avoid flashing, automatic loops and duplicate screen reader text."},
   {"key": "m15", "i": 4, "title": "Flip", "section": "Interactive Surfaces, Depth & Backgrounds", "info": {"Good for": "Flashcards or a preview with a front and back.", "Avoid": "Long text that won’t fit on the card.", "What you see": "The card turns over to show the other side.", "How to do it": "Turn the card halfway, change the content, then finish the turn.", "Check": "Can you flip it with the keyboard? Only the visible side should be readable or clickable."}, "prompt": "Flip flashcard\n\nCenter a two-sided dark card with the question “What does CSS stand for?” on the front and “Cascading Style Sheets” on the back. On activation turn the card edge-on, swap the text and rotate the new face into view over about 350ms. Flip back on the next press. Keep focus stable and expose only the visible face."},
   {"key": "m16", "i": 4, "title": "Liquid motion", "section": "Interactive Surfaces, Depth & Backgrounds", "info": {"Good for": "A photo in an art gallery or portfolio.", "Avoid": "Small profile photos or a busy product list.", "What you see": "A ripple briefly bends the image.", "How to do it": "Bend the image slightly, then let it settle. Show the original if the effect isn’t supported.", "Check": "Stop when the pointer leaves. Does the rest of the page stay smooth?"}, "prompt": "Liquid image motion\n\nPut a rounded landscape image in a stable frame. On activation briefly skew the image about 22 degrees horizontally and −12 degrees vertically while scaling to 112%, then return smoothly to its original shape within 350ms. Keep the surroundings still and prevent repeated clicks from building up distortion."},
   {"key": "m19", "i": 4, "title": "Light sweep", "section": "Interactive Surfaces, Depth & Backgrounds", "info": {"Good for": "A membership card or a badge on a dark background.", "Avoid": "Simple, flat designs where a shine would draw too much attention.", "What you see": "A soft diagonal streak of light crosses the surface.", "How to do it": "Slide a faint band of light across the item and keep it inside the edges.", "Check": "Can you read the label throughout? Stop the shine when it’s no longer needed."}, "prompt": "Membership light sweep\n\nShow a dark rounded Member badge with a verification icon and light text. On hover, focus or tap, pass a soft diagonal band of white light across it from left to right over two seconds. Clip the band to the edges and preserve text contrast. Let the standalone sample toggle the effect off and stop when hidden."},
   {"key": "m2", "i": 4, "title": "Pop-in", "section": "Tactile Feedback & Physics", "info": {"Good for": "A new card, small label or notification.", "Avoid": "A panel that fills the screen.", "What you see": "The item starts small and bounces into place.", "How to do it": "Start at about 85% of full size. Grow a little past full size and settle back.", "Check": "Try it several times. Does the label stay readable?"}, "prompt": "Activity pop-in\n\nShow an Activity button with a bell icon. On activation change it to New message and scale from 86% to 108% before settling at full size over 350ms. Keep the surrounding layout steady. Announce the new message once and let the standalone example reset for another try."},
-  {"key": "m8", "i": 4, "title": "Shape morph", "section": "Tactile Feedback & Physics", "info": {"Good for": "A menu icon that turns into a close button, or Play changing to Pause.", "Avoid": "Detailed pictures with very different shapes.", "What you see": "One icon turns smoothly into the other.", "How to do it": "Move the matching lines into place. If the shapes don’t match, fade between them.", "Check": "Tap twice quickly. Does the final icon match what the button does?"}, "prompt": "Menu icon morph\n\nDraw a menu icon with three equal rounded strokes in a square button. When the menu opens, fade the center stroke over 200ms and move the outer strokes to the center while rotating them to opposite 45-degree angles over 320ms. Reverse on close. Synchronize the accessible label and expanded state with the menu and support Escape."},
-  {"key": "m11", "i": 4, "title": "Burst", "section": "Tactile Feedback & Physics", "info": {"Good for": "A small reward for a tap, like an upvote.", "Avoid": "Deleting an item or saving an ordinary form.", "What you see": "A few sparks shoot out from the button.", "How to do it": "Send a small group of sparks in different directions and fade them after about 400 ms.", "Check": "Do the sparks disappear without blocking the next tap?"}, "prompt": "Upvote burst\n\nShow a landscape thumbnail, Alpine trails title, Field notes caption and round thumbs-up control. In the example start with 24 votes. Activating adds one vote, shows “25 votes”, pops the icon over 240ms and sends 16 colored sparks outward over 600ms. Unvoting restores 24 without sparks. Expose pressed state and keep the count accurate on repeated taps."},
+  {"key": "m8", "i": 4, "title": "Morphing icons", "section": "Tactile Feedback & Physics", "info": {"Good for": "A menu icon that turns into a close button, or Play changing to Pause.", "Avoid": "Detailed pictures with very different shapes.", "What you see": "One icon turns smoothly into the other.", "How to do it": "Move the matching lines into place. If the shapes don’t match, fade between them.", "Check": "Tap twice quickly. Does the final icon match what the button does?"}, "prompt": "Menu icon morph\n\nDraw a menu icon with three equal rounded strokes in a square button. Show a compact Studio header with a list of destinations under it. When the menu opens, fade the center stroke over 200ms and move the outer strokes to the center while rotating them to opposite 45-degree angles over 320ms. Reverse on close. Synchronize the accessible label and expanded state with the menu and support Escape. Selecting a destination should close the menu and return focus to its button.", "aliases": "Shape morph menu icon morph"},
+  {"key": "m11", "i": 4, "title": "Burst", "section": "Tactile Feedback & Physics", "info": {"Good for": "A small reward for a tap, like an upvote.", "Avoid": "Deleting an item or saving an ordinary form.", "What you see": "A fan of short rays and two tiny lightning bolts flash above the thumb.", "How to do it": "Send short strokes upward and let the two bolts travel a little farther.", "Check": "Do the sparks disappear without blocking the next tap?"}, "prompt": "Upvote burst\n\nShow a landscape thumbnail, Alpine trails title, Field notes caption and round thumbs-up control. In the example start with 24 votes. Activating adds one vote, shows “25 votes”, pops the icon over 240ms and fans seven short rays and two gold lightning bolts above the thumb. Fade the rays over 360ms and the bolts over 490ms. Unvoting restores 24 and stops the effect. Expose pressed state and keep the count accurate on repeated taps."},
   {"key": "m14", "i": 4, "title": "Motion trail", "section": "Tactile Feedback & Physics", "info": {"Good for": "A quick swipe or an item moving into a shopping bag.", "Avoid": "Slow changes and screens with little movement.", "What you see": "A few faint copies follow the moving item.", "How to do it": "Place two to four copies along its path and fade them away.", "Check": "Only the original should take clicks, receive keyboard focus or be read aloud."}, "prompt": "Send motion trail\n\nGive a Send button a paper-plane icon. On activation slide it about 75px from the left into its resting position in 320ms. Add four faint copies following the same path and fade them out over 350–620ms. Keep only the real button focusable and clickable, remove copies afterward and prevent duplicate sends."},
-  {"key": "m18", "i": 4, "title": "Overshoot", "section": "Tactile Feedback & Physics", "info": {"Good for": "A switch, tab or button that changes state.", "Avoid": "Error messages or quiet changes in brightness.", "What you see": "The item moves just past its resting point, then comes back.", "How to do it": "Adjust the existing movement to bounce once, very slightly.", "Check": "Does it stop exactly where it belongs?"}, "prompt": "Follow button overshoot\n\nStart with a person-plus icon and Follow. On activation switch to Following and scale from 86% to 108% before settling at 100% over about 700ms. Keep the surrounding layout and focus still. Let users unfollow, expose the current state and restore the previous state if the request fails."},
+  {"key": "m18", "i": 4, "title": "Overshoot toggle", "section": "Tactile Feedback & Physics", "info": {"Good for": "A switch, tab or button that changes state.", "Avoid": "Error messages or quiet changes in brightness.", "What you see": "The switch slides just past its stop, then settles back once.", "How to do it": "Move the thumb an extra pixel or two. Keep the track and label still.", "Check": "Does it stop exactly where it belongs?"}, "prompt": "Notification toggle with overshoot\n\nShow a Notifications setting with a bell icon and a pill switch. On activation slide the thumb slightly past its stop and let it settle back once over about 320ms. Allow 1–2px of extra travel inside the track. Keep the label and track still. Update the checked state right away. Support keyboard input, rapid reversals and right-to-left layouts. Use a single movement and skip the bounce when motion is reduced."},
   {"key": "m20", "i": 4, "title": "Impact shake", "section": "Tactile Feedback & Physics", "info": {"Good for": "A bold confirmation, such as a PAID stamp.", "Avoid": "Routine saves and quiet notifications.", "What you see": "The stamp lands with a short shake.", "How to do it": "Start at about 160% size, shrink to full size and give the stamp a small shake that quickly stops.", "Check": "Keep the rest of the page still. Skip the shake when people choose less motion."}, "prompt": "Invoice confirmation impact\n\nShow Approve invoice on a compact action surface. In a simulated success state reveal a bold PAID stamp from 165% scale, fading in with a short left-right shake that decreases from 9px to zero over 350ms. Keep the rest of the page still. In a real flow show only the status actually confirmed, announce it once and prevent repeat submission."},
   {"key": "p1", "i": 5, "title": "16px inputs", "section": "Inputs & Virtual Keyboards", "info": {"Problem": "On an iPhone, Safari may zoom in when you tap a field with small text.", "How to fix it": "Use text at least 16px tall in form fields on phones. Desktop fields can keep their own size.", "Check": "Tap a field on an iPhone. Can you read and edit it without an unexpected jump?"}, "prompt": "Mobile name field\n\nShow a visible Full name label and a rounded, comfortably padded text input with name autofill. Use a computed text size of at least 16px on mobile so focus is less likely to zoom the page. Keep desktop sizing independent. Preserve pinch zoom, show a clear focus state and test enlarged text."},
   {"key": "p3", "i": 5, "title": "Numeric inputmode", "section": "Inputs & Virtual Keyboards", "info": {"Problem": "A field for digits opens a full letter keyboard.", "How to fix it": "Use inputmode=\"numeric\" for digits, \"decimal\" for fractions and \"tel\" for phone numbers. Keep a text keyboard if people need letters or a minus sign.", "Check": "Try a code starting with zero and a decimal written the way your users write it."}, "prompt": "Mobile quantity field\n\nShow a visible Quantity label over a single input with “Enter quantity” as the hint. Request the numeric keyboard with inputmode=\"numeric\". Accept typed and pasted digits, handle empty values and show a useful error for invalid quantities. Keep hardware keyboard support and enforce any real product limits separately."},
@@ -2917,7 +3073,14 @@ details p code {
   {"key": "q2", "i": 6, "title": "Meta tags + preview image", "section": "Accessibility, Metadata & Performance", "info": {"Problem": "A shared link shows a generic title or no preview picture.", "How to fix it": "Set a clear page title, a short description and a picture for link previews.", "Check": "Share a test link. Do the right words and picture appear?"}, "prompt": "Shareable page preview\n\nGive a page such as Studio prints a descriptive title including its brand, a short summary such as “Small editions on archival paper” and a representative preview image. Set the HTML title, description, Open Graph and large social card tags in the initial page response. Use absolute public URLs, meaningful image text and the project's metadata tools. Show a local sample preview if no public URL exists and flag placeholders before publishing."},
   {"key": "q3", "i": 6, "title": "24 fps or more", "section": "Accessibility, Metadata & Performance", "info": {"Problem": "A jerky animation can make the whole page feel slow.", "How to fix it": "For a progress bar, stretch the fill from the left edge instead of changing its width every frame. Below 24 frames per second is a warning sign. Aim higher.", "Check": "Try the animation on the device people use. Does it skip or make nearby items move?"}, "prompt": "Smooth upload progress\n\nShow an Upload progress label and a rounded horizontal track with a colored fill. Keep the fill full width and animate its horizontal scale from the left edge instead of changing layout width. In the example move from 20% to 100% over two seconds. Bind actual uploads to real progress, expose the numeric value and check for dropped frames. Treat 24 fps as a warning threshold, not a target."},
   {"key": "q11", "i": 6, "title": "Keep the focus ring", "section": "Accessibility, Metadata & Performance", "info": {"Problem": "Keyboard users lose their place when the outline around a button disappears.", "How to fix it": "Keep the browser’s outline or give it a color that stands out against the background.", "Check": "Press Tab through the page. Can you see the full outline, even in high contrast mode?"}, "prompt": "Keyboard-visible action\n\nAdd a dark rounded Continue button with a right arrow. Show a clear focus ring when reached with Tab, using a contrasting outline around 3px thick with a 3px gap. Keep the outline unclipped, support Enter and Space and move focus to the next step after activation. Check backward navigation and forced colors."},
-  {"key": "q14", "i": 6, "title": "Urgency in words", "section": "Accessibility, Metadata & Performance", "info": {"Problem": "A date in red alone doesn’t tell everyone that a payment is late.", "How to fix it": "Say “Past due” and offer a clear action like “Pay now”.", "Check": "Hide the icon and color. Is it still clear what happened and what to do?"}, "prompt": "Overdue invoice notice\n\nShow the invoice number beside a warning icon and an explicit “Past due” message with a Pay now action. Make the urgency clear in words even without color. Derive it from the actual due date and payment state. Keep paid invoices out of this state and use a harmless simulated action in the standalone example."}
+  {"key": "q14", "i": 6, "title": "Urgency in words", "section": "Accessibility, Metadata & Performance", "info": {"Problem": "A date in red alone doesn’t tell everyone that a payment is late.", "How to fix it": "Say “Past due” and offer a clear action like “Pay now”.", "Check": "Hide the icon and color. Is it still clear what happened and what to do?"}, "prompt": "Overdue invoice notice\n\nShow the invoice number beside a warning icon and an explicit “Past due” message with a Pay now action. Make the urgency clear in words even without color. Derive it from the actual due date and payment state. Keep paid invoices out of this state and use a harmless simulated action in the standalone example."},
+  {"key": "t21", "i": 2, "title": "Physics drag and drop", "section": "Photo library", "info": {"Good for": "Moving a picture into an album or rearranging cards.", "Avoid": "Tilting text you need to read while dragging.", "What you see": "The faster you drag the photo, the more it leans.", "How to do it": "Measure speed, limit the tilt and let the picture straighten when you stop.", "Check": "Try a slow drag, a quick flick and a tap. Can you move the photo with the keyboard too?"}, "prompt": "Draggable photo album\n\nPlace a small framed landscape print beside a dashed album target. Let people drag the print into the album and move it back. Lean the print in the direction of travel using smoothed horizontal speed, up to 8 degrees. Settle upright when motion stops. Keep the target still, highlight a valid drop and return to the original spot on cancellation or a miss. Allow tap, Enter and Space to move it without dragging. Preserve scrolling outside the handle."},
+  {"key": "t22", "i": 2, "title": "Hue rotation", "section": "Color & type", "info": {"Good for": "A short wordmark or a playful plan preview.", "Avoid": "Warnings, prices or other text whose color carries meaning.", "What you see": "The letters cycle through a rainbow of colors.", "How to do it": "Move the colors inside the letters. Leave the background and nearby text alone.", "Check": "Is the word readable throughout the cycle and when motion is off?"}, "prompt": "Color-changing wordmark\n\nSet a large bold “Pro” wordmark on a dark panel. Fill the letters with a bright multicolor gradient and rotate its hue through one full turn over two seconds. Give it a Replay colors button. Restart cleanly on repeated taps and finish on the original colors. Keep the button and background still. Supply readable solid text if the gradient is unsupported and a static color change for reduced motion."},
+  {"key": "t23", "i": 2, "title": "Reasoning scroll", "section": "Task progress", "info": {"Good for": "Showing short progress updates while a task runs.", "Avoid": "Private reasoning or made-up status messages in a real app.", "What you see": "Older updates slide up two lines at a time and fade at the edges.", "How to do it": "Keep the latest update clear. Let people pause or look back at the full list.", "Check": "Can you pause, resume and read every update without losing your place?"}, "prompt": "Scrolling task updates\n\nBuild a compact activity panel showing public task updates. In the standalone demo use a clearly labeled sample design review with steps like checking contrast and testing keyboard focus. Slide updates up in pairs, gently fade the edges and keep the current message readable. Include Pause, Resume, Replay and a full log. In a real app show only actual public events. Never invent progress or reveal private reasoning. Stop on completion, failure or removal. Announce each new update once."},
+  {"key": "t24", "i": 2, "title": "Stacking banners", "section": "Notifications", "info": {"Good for": "A few updates that arrive close together.", "Avoid": "Urgent errors or actions that must stay visible.", "What you see": "The newest message sits in front. Older ones shrink and fade behind it.", "How to do it": "Show only a few layers. Bring the next message forward when you close one.", "Check": "Can you dismiss a message and still reach the ones behind it?"}, "prompt": "Stacked notifications\n\nShow a compact stack of rounded notices with an icon, title, short detail and dismiss button. Add a notification in front, shifting older cards up slightly and reducing their scale and opacity. Show at most three layers, keeping older notices available when the front one closes. Only the front notice should take focus. Keep an Add notice control for the sample, announce new messages once and preserve keyboard focus on dismissal. Do not bury important errors."},
+  {"key": "t25", "i": 2, "title": "Diagonal badge pop", "section": "Notifications", "info": {"Good for": "The first unread message on a bell icon.", "Avoid": "Making the whole bell jump every time a message arrives.", "What you see": "A count slides in from the top corner and pops into place.", "How to do it": "Move only the number. Keep the bell and the space around it still.", "Check": "Does the count stay clear with two digits or a screen reader?"}, "prompt": "Unread badge entrance\n\nShow a bell in a circular button and attach a small high-contrast count at its upper outer corner. On the first new message, slide just the badge diagonally inward by about 5px while scaling from 80% through a slight overshoot to full size. Keep the bell still. Update later counts without repeating the entrance. Let people mark all as read to clear it. Include a way to add sample messages, announce the count in words and mirror the corner for right-to-left layouts."},
+  {"key": "t26", "i": 2, "title": "Ease-out resize", "section": "Cards & layout", "info": {"Good for": "A card that expands to show more details.", "Avoid": "Stretching the letters or making someone wait for the controls.", "What you see": "The card changes size quickly at first and slows as it comes to rest.", "How to do it": "Measure both sizes. Move the card edges and keep the text at its normal size.", "Check": "Try closing halfway through and check that nothing jumps or gets cut off."}, "prompt": "Expandable order summary\n\nMake a compact order card with a total and a Show details button. Reveal an itemized breakdown and change the action to Hide details. Animate the change in card size over about 300ms with a fast start and a slow finish. Measure both layouts and animate the frame without stretching text or changing height every frame. Handle rapid reversals, long labels and narrow widths. Keep the button focused and expose its expanded state."},
+  {"key": "t27", "i": 2, "title": "Dot field reveal", "section": "Image loading", "info": {"Good for": "A photo that takes a moment to load.", "Avoid": "Making people wait for an image that is already ready.", "What you see": "Tiny dots fade at different times before the photo appears.", "How to do it": "Reserve space for the photo. Stop the dots when the picture is ready and fade it in.", "Check": "Try a slow load, a cached image and a failed load. Can you retry?"}, "prompt": "Photo loading reveal\n\nReserve a rounded landscape frame. While the photo loads, show a dark field of tiny dots in several groups that fade gently at different times. Keep the dots decorative and the frame still. When the image is decoded, stop the dots and fade in the picture. Skip the wait for cached images, stop on removal and offer Retry on failure. Include a replay button with simulated loading only in the standalone preview. Show the finished image directly for reduced motion."}
 ];
 const $ = (s) => document.querySelector(s),
   id = (s) => document.getElementById(s),
@@ -3107,12 +3270,13 @@ function setupKitty() {
   });
 }
 setupKitty();
-const featured = ["u8", "a5", "t18", "c11", "a7", "m17", "p5", "t9", "c1", "t6", "q16", "m4"];
+const effectKeys = ["t21", "m18", "t24", "c9", "t27", "m8", "t22", "t25", "t26", "t23"];
+const featured = ["u8", "a5", ...effectKeys];
 function filterButtons() {
   filters.innerHTML = ["All", ...names]
     .map(
       (n, i) =>
-        `<button aria-pressed="${filter === i - 1}">${n}<small>${i ? data.filter((d) => d.i === i - 1).length : 117}</small></button>`,
+        `<button aria-pressed="${filter === i - 1}">${n}<small>${i ? data.filter((d) => d.i === i - 1).length : data.length}</small></button>`,
     )
     .join("");
   [...filters.children].forEach(
@@ -3191,12 +3355,284 @@ function sheet(trigger, k, title, content, confirm, finish) {
   box.showModal();
   box.querySelector(".light").focus();
 }
+// A preview can be open in the library and the dialog at the same time.
+function namedEffect(el, k) {
+  const one = selector => el.querySelector(selector);
+  const show = html => { el.innerHTML = panel(html); };
+  const controls = (trigger, body) => {
+    body.id = k + (el.classList.contains("scene") ? "-card" : "-detail");
+    trigger.setAttribute("aria-controls", body.id);
+    trigger.setAttribute("aria-expanded", "false");
+  };
+
+  if (k === "c9" || k === "m8") {
+    const menu = k === "m8";
+    const heading = menu
+      ? `<div class="line"><b>Studio</b><button class="ib m8" aria-label="Open menu"><svg viewBox="0 0 36 36" aria-hidden="true" stroke="currentColor" stroke-linecap="round" stroke-width="3"><path d="M4 8H32"/><path d="M4 18H32"/><path d="M4 28H32"/></svg></button></div>`
+      : `<button class="disclose">${icon("truck")}<b>Delivery times</b>${icon("chevron-down")}</button>`;
+    const content = menu
+      ? ["Portfolio", "About", "Contact"].map(t => btn(t, "", "option")).join("")
+      : "Orders ship within two business days. Track delivery from your account.";
+    show(heading + `<div class="fold" inert><div><div class="fold-body">${content}</div></div></div>`);
+    const trigger = one("button"), fold = one(".fold");
+    controls(trigger, fold);
+    function toggle(open) {
+      trigger.setAttribute("aria-expanded", open);
+      if (menu) trigger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      fold.inert = !open;
+      fold.classList.toggle("open", open);
+    }
+    trigger.onclick = () => toggle(fold.inert);
+    fold.onclick = e => {
+      if (!e.target.closest(".option")) return;
+      one("b").textContent = e.target.textContent;
+      toggle(false);
+      trigger.focus();
+    };
+    el.onkeydown = e => {
+      if (e.key === "Escape" && !fold.inert) {
+        e.preventDefault();
+        toggle(false);
+        trigger.focus();
+      }
+    };
+  }
+
+  if (k === "m18") {
+    show(`<button role="switch" aria-checked="false" class="line spring-switch">${icon("bell")}Notifications<span class="spring-track"></span></button>`);
+    const toggle = one("button");
+    toggle.onclick = () => toggle.setAttribute("aria-checked", toggle.getAttribute("aria-checked") !== "true");
+  }
+
+  if (k === "t21") {
+    show(`<b>Organize photos</b><div class="album-slots"><span>${icon("image")}Library</span><span>${icon("folder")}Album</span>
+      <button class="album-photo" aria-label="Move photo to album">${prints[1]}</button></div>
+      <small role="status">Drag or tap the photo to move it.</small>`);
+    const photo = one("button"), slots = one(".album-slots"), targets = slots.querySelectorAll("span");
+    let album = false, drag, tiltTimer;
+    function move() {
+      album = !album;
+      photo.style.left = album ? "54%" : "0";
+      photo.setAttribute("aria-label", album ? "Return photo to library" : "Move photo to album");
+      one("small").textContent = album ? "In album. Tap to move back." : "Back in your library.";
+    }
+    photo.onpointerdown = e => {
+      if (!e.isPrimary || e.button !== 0) return;
+      photo.getAnimations().forEach(a => a.cancel());
+      photo.setPointerCapture(e.pointerId);
+      drag = { id: e.pointerId, x: e.clientX, y: e.clientY, last: e.clientX, time: e.timeStamp, tilt: 0 };
+    };
+    photo.onpointermove = e => {
+      if (drag?.id !== e.pointerId) return;
+      const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if (!drag.moved && Math.hypot(dx, dy) < 5) return;
+      drag.moved = true;
+      const speed = (e.clientX - drag.last) / Math.max(1, e.timeStamp - drag.time);
+      drag.last = e.clientX;
+      drag.time = e.timeStamp;
+      drag.tilt = calm.matches ? 0 : Math.max(-8, Math.min(8, drag.tilt * .45 + speed * 6));
+      const offset = `translate(${dx}px,${dy}px)`;
+      photo.style.transform = offset + ` rotate(${drag.tilt}deg)`;
+      clearTimeout(tiltTimer);
+      tiltTimer = setTimeout(() => { photo.style.transform = offset; }, 90);
+      const dest = targets[album ? 0 : 1], r = dest.getBoundingClientRect();
+      drag.over = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+      dest.classList.toggle("target", drag.over);
+    };
+    function release(e) {
+      if (!drag || (e.pointerId != null && e.pointerId !== drag.id)) return;
+      clearTimeout(tiltTimer);
+      const from = photo.getBoundingClientRect();
+      if (e.type === "pointerup" && (!drag.moved || drag.over)) move();
+      targets.forEach(t => t.classList.remove("target"));
+      photo.style.transform = "";
+      drag = null;
+      const to = photo.getBoundingClientRect();
+      animate(photo, [{transform:`translate(${from.left-to.left}px,${from.top-to.top}px)`}, {transform:"none"}], 190);
+    }
+    photo.onpointerup = photo.onpointercancel = photo.onlostpointercapture = release;
+    photo.onkeydown = e => {
+      if (drag && e.key === "Escape") { e.preventDefault(); release(e); }
+    };
+    photo.onclick = e => { if (e.detail === 0) move(); };
+  }
+
+  if (k === "t22") {
+    show(`<strong class="hue-word">Pro</strong>${btn("Replay colors", "rotate-ccw", "light")}`);
+    one(".mini").classList.add("hue-sample");
+    const word = one("strong");
+    one("button").onclick = () => {
+      word.getAnimations().forEach(a => a.cancel());
+      if (calm.matches) word.style.filter = word.style.filter ? "" : "hue-rotate(160deg)";
+      else {
+        word.style.filter = "";
+        animate(word, [{filter:"hue-rotate(0deg)"},{filter:"hue-rotate(360deg)"}], 2000, {easing:"linear"});
+      }
+    };
+  }
+
+  if (k === "t23") {
+    const steps = ["Reading page titles", "Checking headings", "Comparing colors", "Checking contrast", "Testing keyboard focus", "Reviewing field labels", "Summarizing findings", "Review complete"];
+    show(`<div class="line">${icon("list")}<b>Sample review</b></div><div class="review-log" role="status"></div>
+      <div class="review-actions">${btn("Start")}${btn("Full log", "", "light")}</div>`);
+    const log = one(".review-log"), play = one(".solid"), history = one(".light");
+    let index = 0, timer;
+    const pair = i => `<div>${steps[i]}<br>${steps[i+1]}</div>`;
+    log.innerHTML = pair(0);
+    function pause() {
+      clearTimeout(timer);
+      timer = null;
+      play.textContent = "Resume";
+    }
+    function advance() {
+      if (!log.isConnected || (el.closest("dialog") && !dialog.open)) return;
+      index += 2;
+      const old = log.firstChild;
+      old.setAttribute("aria-hidden","true");
+      log.insertAdjacentHTML("beforeend",pair(index));
+      const shift = old.offsetHeight;
+      const slide = [{transform:"none"},{transform:`translateY(-${shift}px)`}];
+      const outgoing = animate(old,slide,380);
+      animate(log.lastChild,slide,380);
+      if (outgoing) outgoing.onfinish = () => old.remove();
+      else old.remove();
+      if (index === steps.length - 2) {
+        timer = null;
+        play.textContent = "Replay";
+      } else timer = setTimeout(advance, 1450);
+    }
+    play.onclick = () => {
+      if (timer) return pause();
+      if (index === steps.length - 2) {
+        index = 0;
+        log.innerHTML = pair(0);
+      }
+      play.textContent = "Pause";
+      timer = setTimeout(advance, 1450);
+    };
+    history.onclick = () => {
+      if (timer) pause();
+      const full = log.classList.toggle("full");
+      history.textContent = full ? "Latest" : "Full log";
+      play.disabled = full;
+      log.innerHTML = full ? "<div>" + steps.slice(0,index+2).join("<br>") + "</div>" : pair(index);
+    };
+  }
+
+  if (k === "t24") {
+    el.innerHTML = `<div class="notice-demo"><div class="notice-pile"></div>${btn("Add notice","plus","light")}<span class="copy-status" role="status"></span></div>`;
+    const pile = one(".notice-pile"), add = one(".light");
+    const messages = [["mail","New message","Mia sent a note"],["folder","Project shared","Studio prints"],["circle-check","Upload complete","Summer album"],["heart","New favorite","Lavender Hills"]];
+    let next = 0;
+    add.onclick = push;
+    function push() {
+      const [ic,title,sub] = messages[next++ % messages.length];
+      pile.querySelector(".empty-stack")?.remove();
+      if (pile.lastChild) pile.lastChild.inert = true;
+      const notice = document.createElement("div");
+      notice.className = "mini line";
+      notice.innerHTML = tile(ic,title,sub) + ib("x","Dismiss " + title);
+      pile.append(notice);
+      notice.querySelector("button").onclick = () => {
+        notice.remove();
+        if (pile.lastChild) {
+          pile.lastChild.inert = false;
+          pile.lastChild.querySelector("button").focus();
+        } else {
+          pile.innerHTML = '<small class="empty-stack">No more notices</small>';
+          add.focus();
+        }
+        add.disabled = false;
+        one('[role="status"]').textContent = "Notice dismissed";
+      };
+      if (next > 3) {
+        one('[role="status"]').textContent = title + ". " + sub;
+        animate(notice,[{transform:"translateY(14px)"},{transform:"none"}],240);
+      }
+      add.disabled = pile.children.length >= 8;
+    }
+    for (let i = 0; i < 3; i++) push();
+  }
+
+  if (k === "t25") {
+    show(`<div class="line">${ib("bell","Mark all messages as read")}<div><b>Inbox</b><small role="status">All caught up</small><small>Tap bell to clear</small></div></div>${btn("New message","plus")}`);
+    const bell = one(".ib"), add = one(".solid");
+    bell.classList.add("inbox-bell");
+    let count = 0;
+    bell.onclick = () => {
+      count = 0;
+      one(".count")?.remove();
+      one("small").textContent = "All caught up";
+    };
+    add.onclick = () => {
+      if (!count) {
+        bell.insertAdjacentHTML("beforeend", '<span class="count" aria-hidden="true"></span>');
+        const x = getComputedStyle(bell).direction === "rtl" ? -5 : 5;
+        animate(one(".count"), [{transform:`translate(${x}px,-5px) scale(.8)`,opacity:0},{transform:"scale(1.1)",opacity:1},{transform:"none"}],280);
+      }
+      count++;
+      one(".count").textContent = count > 99 ? "99+" : count;
+      one("small").textContent = count + " unread";
+    };
+  }
+
+  if (k === "t26") {
+    show(`<div class="mini order-frame"></div><div class="line">${icon("package")}<b>Order total</b><b style="margin-left:auto">$36</b></div>
+      <div class="order-detail" hidden><div>Studio print <b>$32</b></div><div>Delivery <b>$4</b></div></div>${btn("Show details","chevron-down","light")}`);
+    const order = one(".mini"), frame = one(".order-frame"), heading = one(".line"),
+      lines = one(".order-detail"), trigger = one("button");
+    order.classList.add("order-demo");
+    controls(trigger, lines);
+    trigger.onclick = () => {
+      const old = frame.getBoundingClientRect(), y = trigger.getBoundingClientRect().top;
+      const top = heading.getBoundingClientRect().top;
+      heading.getAnimations().forEach(a=>a.cancel());
+      lines.getAnimations().forEach(a=>a.cancel());
+      frame.getAnimations().forEach(a=>a.cancel());
+      trigger.getAnimations().forEach(a=>a.cancel());
+      lines.hidden = !lines.hidden;
+      trigger.setAttribute("aria-expanded", !lines.hidden);
+      trigger.innerHTML = icon(lines.hidden ? "chevron-down" : "chevron-up") + (lines.hidden ? "Show details" : "Hide details");
+      const box = frame.getBoundingClientRect();
+      const easing = {easing:"cubic-bezier(.16,1,.3,1)"};
+      animate(frame,[{transform:`translateY(${old.y-box.y}px) scaleY(${old.height/box.height})`},{transform:"none"}],320,easing);
+      animate(heading,[{transform:`translateY(${top-heading.getBoundingClientRect().top}px)`},{transform:"none"}],320,easing);
+      animate(trigger,[{transform:`translateY(${y-trigger.getBoundingClientRect().top}px)`},{transform:"none"}],320,easing);
+      if (!lines.hidden) animate(lines,[{opacity:0},{opacity:1}],180,{delay:80,fill:"backwards"});
+    };
+  }
+
+  if (k === "t27") {
+    const dots = Array.from({length:160},(_,i) => `<i style="--delay:-${(i*37+i*i*13)%1579}ms"></i>`).join("");
+    show(`<div class="photo-reveal" role="img" aria-label="Sunset over the hills">${prints[1]}</div>${btn("Reveal photo","image","light")}`);
+    const frame = one(".photo-reveal"), button = one("button");
+    button.onclick = () => {
+      frame.querySelector(".dot-veil")?.remove();
+      button.innerHTML = icon("rotate-ccw") + "Replay reveal";
+      frame.innerHTML = frame.dataset.alt ? prints[1] : prints[2];
+      frame.dataset.alt = frame.dataset.alt ? "" : "true";
+      frame.setAttribute("aria-label", frame.dataset.alt ? "Mountain lake" : "Sunset over the hills");
+      if (calm.matches) return;
+      const veil = document.createElement("div");
+      veil.className = "dot-veil";
+      veil.setAttribute("aria-hidden","true");
+      veil.innerHTML = dots;
+      frame.append(veil);
+      animate(veil,[{opacity:1},{opacity:0}],380,{delay:1100,fill:"both"}).finished.then(()=>veil.remove());
+    };
+  }
+}
+
 function mount(el, d) {
   const k = d.key,
     n = +k.slice(1),
     one = (s) => el.querySelector(s),
     all = (s) => [...el.querySelectorAll(s)];
   el.dataset.key = k;
+  if (effectKeys.includes(k)) {
+    namedEffect(el, k);
+    return;
+  }
   function draw(html) {
     el.innerHTML = html;
   }
@@ -3376,18 +3812,13 @@ function mount(el, d) {
           : on
             ? "25 votes"
             : "24 votes";
-        if (on) burst(b, like ? 9 : 16);
+        burst(b, k, on);
       }
     };
     return;
   }
-  if (k === "c9" || k === "c8" || k === "c5" || k === "c6" || k === "t16" || k === "a2" || k === "t5") {
+  if (k === "c8" || k === "c5" || k === "c6" || k === "t16" || k === "a2" || k === "t5") {
     const [title, items, ic] = {
-      c9: [
-        "Delivery times",
-        ["Orders ship within two business days. Track delivery from your account."],
-        "truck",
-      ],
       c8: ["Studio", ["Work", "About", "Contact"], "menu"],
       c5: ["Shop collections", ["New arrivals", "Home goods", "Accessories", "Gift cards"], "shopping-bag"],
       c6: ["Remind me", ["In 10 minutes", "This evening", "Tomorrow"], "clock"],
@@ -3397,7 +3828,7 @@ function mount(el, d) {
     }[k];
     draw(
       panel(
-        `<button class="disclose">${icon(ic)}<b>${title}</b>${icon("chevron-down")}</button><div class="options" hidden>${k === "c9" ? items[0] : items.map((item, i) => btn(item, k === "t5" ? ["image", "file-text", "calendar"][i] : "", "option")).join("")}</div>`,
+        `<button class="disclose">${icon(ic)}<b>${title}</b>${icon("chevron-down")}</button><div class="options" hidden>${items.map((item, i) => btn(item, k === "t5" ? ["image", "file-text", "calendar"][i] : "", "option")).join("")}</div>`,
       ),
     );
     let b = one("button"),
@@ -3489,7 +3920,7 @@ function mount(el, d) {
       }
       b.innerHTML =
         icon(k === "t19" ? (on ? "arrow-left" : "arrow-right") : on ? "check" : ic) + (on ? after : label);
-      if (k === "t4" && on) burst(b, 24);
+      if (k === "t4") burst(b, k, on);
       animate(
         b,
         [
@@ -3883,7 +4314,7 @@ function render() {
   let list = data.filter(
     (d) =>
       (filter < 0 || d.i === filter) &&
-      [d.title, d.section, names[d.i], ...Object.values(d.info)].join(" ").toLowerCase().includes(term),
+      [d.title, d.section, d.aliases, names[d.i], effectKeys.includes(d.key) ? "named effects" : "", ...Object.values(d.info)].join(" ").toLowerCase().includes(term),
   );
   const score = (d) =>
     term
@@ -3899,9 +4330,10 @@ function render() {
   for (let d of list.slice(start, start + 12)) {
     let a = document.createElement("article");
     a.style.setProperty("--bg", colors[d.i]);
+    const lastWord = d.title.lastIndexOf(" ") + 1;
     a.innerHTML = `<div class="scene"></div>
       <div class="pattern-actions">
-        <button class="about"><span><b>${d.title}${icon("arrow-up-right")}</b><small>${names[d.i]}</small></span></button>
+        <button class="about"><span><b>${d.title.slice(0, lastWord)}<span class="title-end">${d.title.slice(lastWord)}${icon("arrow-up-right")}</span></b><small>${names[d.i]}</small></span></button>
         <button class="copy-icon" data-tip="Copy prompt" aria-label="Copy prompt for ${d.title}">${icon("copy")}</button>
       </div>`;
     grid.append(a);
@@ -4000,11 +4432,6 @@ function preview(d) {
         .join("") +
       "</div>"
     );
-  if (k === "m8")
-    return demo(
-      '<svg width="36" height="36" viewBox="0 0 36 36" stroke="currentColor" stroke-linecap="round" stroke-width="3"><path d="M4 8H32"/><path d="M4 18H32"/><path d="M4 28H32"/></svg>',
-      k,
-    );
   if (k === "m9") return demo(art, "picture m9");
   if (k === "m4" || k === "t2")
     return demo(
@@ -4031,7 +4458,6 @@ function preview(d) {
     m13: "Run build",
     m14: icon("send") + " Send",
     m15: "What does CSS stand for?",
-    m18: icon("user-plus") + " Follow",
     m19: icon("badge-check") + " Member",
     m20: "Approve invoice",
   };
@@ -4041,26 +4467,122 @@ function preview(d) {
 function animate(el, frames, ms = 440, opt = {}) {
   if (!calm.matches) return el.animate(frames, { duration: ms, easing: "ease-out", ...opt });
 }
-function burst(b, n) {
-  if (calm.matches) return;
-  for (let i = 0; i < n; i++) {
-    let s = document.createElement("i");
-    s.className = "bit";
-    b.append(s);
-    let angle = (i * 6.28) / n,
-      x = Math.cos(angle) * 82,
-      y = Math.sin(angle) * 68;
-    s.style.background = ["#ff5679", "#654be9", "#f59e17", "#25a37a"][i % 4];
-    animate(
-      s,
-      [
-        { transform: "scale(.1)" },
-        { transform: `translate(${x}px,${y}px) rotate(125deg)`, opacity: 1, offset: 0.65 },
-        { transform: `translate(${x * 1.25}px,${y + 20}px) rotate(185deg) scale(.3)`, opacity: 0 },
-      ],
-      600,
-    ).onfinish = () => s.remove();
+// Anchor the artwork to the preview, independent of the button's own movement.
+const burstShapes = {
+  star: "M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z",
+  heart: "M0 8C-18-3-7-13 0-6C7-13 18-3 0 8Z",
+  bolt: "M2-11L-8 2H-1L-3 11L8-3H1Z",
+  curl: "M-3 10C9 3-11 5 0-2S-7-5 3-11",
+  paper: "M-3-6L3-5L3 6L-3 5Z",
+  ray: "M0 5V-5",
+  dot: "M-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0",
+};
+
+function burst(button, kind, active = true) {
+  const stage = button.closest(".scene, .sandbox");
+  stage.querySelector(".burst-art")?.remove();
+  if (!active || calm.matches) return;
+
+  const bounds = stage.getBoundingClientRect(), box = button.getBoundingClientRect();
+  const x = box.left + box.width / 2 - bounds.left;
+  const y = box.top + box.height / 2 - bounds.top;
+  const layer = document.createElement("div");
+  layer.className = "burst-art";
+  layer.setAttribute("aria-hidden", "true");
+  layer.style.left = x + "px";
+  layer.style.top = y + "px";
+  stage.append(layer);
+
+  const runs = [];
+  const turn = Math.PI * 2;
+  const ease = t => 1 - (1 - t) ** 3;
+  const colors = ["#ff688b", "#8564ed", "#ffca42", "#39c69f", "#ff8758"];
+
+  // Sample curved paths once, then let the browser animate transforms and opacity.
+  function piece(shape, color, delay, duration, path) {
+    const mark = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    const line = shape === "curl" || shape === "ray";
+    mark.setAttribute("viewBox", "-14 -14 28 28");
+    mark.innerHTML = `<path d="${burstShapes[shape]}" fill="${line ? "none" : color}"
+      stroke="${line ? color : shape === "dot" ? "none" : "#392536"}"
+      stroke-width="${line ? 3 : 1.2}" stroke-linejoin="round" stroke-linecap="round"/>`;
+    layer.append(mark);
+    const frames = Array.from({length: 17}, (_, i) => {
+      const t = i / 16;
+      const [dx, dy, rotation, size, flip = 1] = path(t);
+      return {
+        transform: `translate(${dx}px,${dy}px) rotate(${rotation}deg) scale(${size * flip},${size})`,
+        opacity: Math.min(1, t * 14, (1 - t) * 4),
+      };
+    });
+    const animation = animate(mark, frames, duration, {delay, easing: "linear", fill: "both"});
+    runs.push(animation.finished);
   }
+
+  if (kind === "t4") {
+    // Two little fountains leave the success label clear in the middle.
+    const launch = box.width * .31;
+    const spread = Math.min(x, bounds.width - x) - launch - 16;
+    for (const side of [-1, 1]) {
+      for (let i = 0; i < 15; i++) {
+        const shape = ["star", "paper", "dot", "curl", "paper"][i % 5];
+        const distance = spread * (.1 + (i % 5 + Math.random()) * .16);
+        const height = (y - 28) * (.4 + (Math.floor(i / 5) + Math.random()) * .2);
+        const spin = (shape === "paper" ? 460 : 135) * (Math.random() + .5);
+        const scale = .55 + Math.random() * .5;
+        piece(shape, colors[(i * 3 + (side > 0 ? 1 : 0) + Math.floor(i / 5)) % 5],
+          i * 6, 760 + Math.random() * 290, t => [
+            side * (launch + distance * ease(t) + 5 * Math.sin(t * 9 + i)),
+            -12 - height * (1 - ((t - .42) / .42) ** 2),
+            side * (spin * t - 35),
+            scale * Math.min(1, t * 7, (1 - t) * 3),
+            shape === "paper" ? Math.cos(t * 12 + i) : 1,
+          ]);
+      }
+    }
+  } else if (kind === "t18") {
+    // A loose bouquet, with the tallest heart arriving last.
+    const spacing = Math.min(13, (bounds.width - x - 10) / 3);
+    for (let i = 0; i < 7; i++) {
+      const lane = i - 3;
+      const heart = i % 2 === 1;
+      piece(heart ? "heart" : "star", heart ? "#ff527e" : "#ffbf53",
+        (3 - Math.abs(lane)) * 34, heart ? 680 : 480, t => [
+          lane * spacing * ease(t) + Math.sin(t * turn) * 4,
+          -12 - (90 - Math.abs(lane) * 14) * ease(t) + 10 * t ** 3,
+          lane * 12 * t, (heart ? .86 : .48) * Math.sin(Math.PI * t ** .72),
+        ]);
+    }
+  } else if (kind === "m11") {
+    // Short, directional strokes echo the upward movement of the thumb.
+    const widthScale = Math.min(1, (bounds.width - x - 6) / 47);
+    for (let i = 0; i < 9; i++) {
+      const angle = (i - 4) * .37;
+      const bolt = i === 2 || i === 6;
+      piece(bolt ? "bolt" : "ray", bolt ? "#ffcb39" : i % 2 ? "#6553cf" : "#238a80",
+        bolt ? 45 : 0, bolt ? 490 : 360, t => {
+          const radius = 16 + (bolt ? 43 : 25) * ease(t);
+          return [Math.sin(angle) * radius * widthScale, -Math.cos(angle) * radius,
+            angle * 360 / turn, (bolt ? .88 : 1.12) * Math.sin(Math.PI * t ** .7)];
+        });
+    }
+  } else {
+    // Sweep the hero's four-point stars along two opposing spiral arms.
+    for (let i = 0; i < 20; i++) {
+      const arm = i % 2 ? Math.PI : 0;
+      const start = i * .33 + arm;
+      const size = i % 3 === 0 ? 1 : .56;
+      piece(i % 4 === 1 ? "dot" : "star", colors[i % colors.length],
+        i * 14, 700 + i * 9, t => {
+          const angle = start + ease(t) * 1.8;
+          const radius = .34 + .66 * ease(t);
+          return [Math.cos(angle) * Math.min(x - 15, 132) * radius,
+            Math.sin(angle) * 104 * radius, 150 * t,
+            size * Math.sin(Math.PI * t) * (1 + .32 * Math.sin(t * 15 + i))];
+        });
+    }
+  }
+  Promise.allSettled(runs).then(() => layer.remove());
 }
 function wire(b, d) {
   let k = d.key,
@@ -4078,7 +4600,6 @@ function wire(b, d) {
     b.setAttribute("aria-pressed", on);
     if (!on) b.innerHTML = orig;
     let frames = [{ transform: "scale(.86)" }, { transform: "scale(1.08)" }, { transform: "scale(1)" }];
-    if (k === "m8") return;
     if (k === "m9") {
       let svg = b.querySelector("svg");
       animate(
@@ -4182,8 +4703,8 @@ function wire(b, d) {
       if (k === "m4" && !calm.matches) b.raf = requestAnimationFrame(frame);
       else lettering(text, "1,284");
       return;
-    } else if (k === "t18" || k === "m11" || k === "t4" || k === "m5") {
-      if (k !== "t18" || on) burst(b, k === "t18" ? 10 : 24);
+    } else if (k === "m5") {
+      burst(b, k);
     } else if (k === "m17") {
       animate(
         b.querySelector("path"),
@@ -4247,7 +4768,6 @@ function wire(b, d) {
         a3: "Plan selected",
         m2: "New message",
         m11: icon("thumbs-up") + " 25",
-        m18: "Following",
       }[k];
       if (next) b.innerHTML = next;
     }
@@ -4264,7 +4784,7 @@ function wire(b, d) {
         { opacity: 0.15, filter: "blur(6px)" },
         { opacity: 1, filter: "none" },
       ];
-    animate(b, frames, k === "m18" ? 700 : 350);
+    animate(b, frames, 350);
   };
 }
 function lettering(el, str, k) {

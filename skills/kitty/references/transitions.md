@@ -1,6 +1,6 @@
 # Transitions
 
-Identify the state change and the smallest cue that clarifies it. Suggest only pairings that clarify the interaction. Apply the shared motion ceilings. Use motion to reinforce real state, never to delay it. Respect the shared motion limits.
+Identify the state change and the smallest cue that clarifies it. Suggest only pairings that clarify the interaction. Apply the shared motion ceilings. Update the real state immediately. Use motion to make the change easier to follow.
 
 Numbers match the original matrix. Use the checks for the selected entries.
 
@@ -43,3 +43,47 @@ Numbers match the original matrix. Use the checks for the selected entries.
 | 13 | **Text reveal** | Hero greetings, `Empty state` headlines, onboarding | Body copy, dense documentation | **Second line trailing** | Reveal two masked lines with a 100–150ms delay on the second. | Keep the text readable without animation. |
 | 14 | **Shimmer text** | AI thinking ("Searching the web"), inline loading | Completed static text | **Soft-edged sweep** | Sweep a soft gradient across status text over about two seconds. | Stop on completion and check forced colors. |
 | 15 | **Organic shimmer** | AI media placeholders, premium `Skeleton screen` | Standard tabular skeletons | **Edge glow** | Move a soft radial highlight around the placeholder edge. | Stop before #12 begins and check repaint cost. |
+
+## Named effects
+
+Choose the matching behavior when someone asks for it by name. These are variations on the existing patterns. Use one treatment for the same action. Keep the project’s timing and adjust the suggested values below to fit. With reduced motion, keep the final state clear and skip extra movement and color cycling.
+
+### Physics drag and drop
+
+Let a dragged photo lean in the direction of travel. Unlike the hover tilt in #1, the angle depends on speed. On a separate preview, use the change in horizontal position divided by elapsed time, smooth the result and cap the tilt around 8 degrees. Ease back to level when the pointer stops. Keep the drop target steady. Reset on drop, cancel and lost pointer capture. Provide a tap or keyboard way to move the item too.
+
+### Hue rotation
+
+For a playful wordmark, cycle the colors of a multicolor text fill through a full turn. Keep the change inside the letters. Use a brief cycle on hover or focus and return to the original colors on exit. Keep a solid readable fallback. Check contrast through the whole cycle and skip this for status colors. Use #14 for a light passing over text instead.
+
+### Flipping chevron
+
+For an accordion or details panel, turn the arrow 180 degrees as the panel opens. Reverse when it closes. Drive both from the same expanded state, including on keyboard activation. Keep focus on the heading button and skip hidden controls when tabbing. Use the arrow already in Components #9. Avoid adding a second icon swap.
+
+### Morphing icons
+
+For a menu turning into a close icon, move the top and bottom strokes to the center, rotate them in opposite directions and fade the middle stroke. Keep one button with an accurate label and state. Reverse from the current position on fast taps. Use Motion #8 for matching shapes or the simple fade in #6 when the shapes cannot connect cleanly.
+
+### Reasoning scroll
+
+For a live progress panel, show only public task updates supplied by the app, such as “Reading files” and “Checking links”. Never request private reasoning or invent progress. When new lines arrive, move the visible list up by two lines at a time, or one if only one remains. Measure wrapped lines and fade the top and bottom edges without hiding the current message. Pause when someone reads earlier updates. Let them resume or see the full log. Announce each meaningful status once and stop on completion or error.
+
+### Overshoot toggle
+
+When asked to “give this toggle an overshoot”, move just the switch thumb a little past its destination and settle once. Start with 1–2px of extra travel in the direction of the change, within the track’s padding. Keep the track and hit area still. Use Motion #18 to tune the existing slide, or use a single transform animation with a keyframe just past the endpoint. Update the checked state immediately. Test both directions, rapid reversals, Space and right-to-left layouts.
+
+### Stacking banners
+
+When another message arrives, show the newest banner in front. Move the previous one up slightly, shrink it to about 96% and fade it a little. Keep only a few layers visible. Bring the next one forward on dismissal. Preserve reading order and keep covered controls out of the tab order. Never bury an error or a focused action. Test a burst of messages and make older notices reachable. Use #17 for a single toast.
+
+### Diagonal badge pop
+
+Keep the bell still. When an unread count first appears, bring just the badge in from the top outer corner. Move it about 4px inward while scaling from roughly 80% to full size. Mirror the direction for right-to-left layouts. Keep the count readable and give the bell a meaningful accessible name. For later count changes, use #2 if needed. Avoid bouncing the entire icon on every update.
+
+### Ease-out resize
+
+When a card expands or shrinks, start fast and slow down as it reaches its new size. Measure the old and new bounds, apply the final layout once, then animate the visual difference back to rest with ease-out. Move the frame and nearby items without scaling text. Handle changes during the animation from the current visible size. Test long labels, a second toggle mid-change and narrow screens.
+
+### Dot field reveal
+
+While a photo loads, reserve its final shape and show a field of small dots that gently fade at different times. Use a few staggered groups and low contrast to avoid flashing. Hide decorative dots from screen readers. Once the image is ready, stop the dots and fade in the photo using #12. Skip the effect for cached images. On failure replace it with an error and retry action. Stop work when offscreen or removed. Use Premium animations #8 for a compact status indicator instead.

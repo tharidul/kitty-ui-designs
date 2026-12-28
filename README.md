@@ -1,4 +1,4 @@
-[![Kitty UI Designs — Explore 117 interactive patterns](assets/kitty.png)](https://tharidul.github.io/kitty-ui-designs/#library)
+[![Kitty UI Designs — Explore 124 interactive patterns](assets/kitty.png)](https://tharidul.github.io/kitty-ui-designs/#library)
 
 **Kitty helps your coding agent review, fix, and redesign web interfaces** using your existing framework and design system.
 
@@ -46,6 +46,17 @@ Use `$kitty` or `/kitty` to let Kitty choose the right modules.
 | `$kitty-mobile` | `/kitty-mobile` | [Touch, scrolling, and keyboards](skills/kitty/references/mobile-web.md) |
 | `$kitty-polish` | `/kitty-polish` | [Color, type, and alignment](skills/kitty/references/design-polish.md) |
 | `$kitty-help` | `/kitty-help` | Syntax and examples |
+
+</details>
+
+<details>
+<summary><strong>Ask for a transition by name</strong></summary>
+
+- `$kitty Give the notifications toggle a slight overshoot.`
+- `/kitty-transitions Add a diagonal badge pop. Keep the bell still.`
+- `/kitty Add a dot field reveal while the cover photo loads.`
+
+Search for `named effects` in the [pattern library](https://tharidul.github.io/kitty-ui-designs/#library) to try all ten. [Read the guide](skills/kitty/references/transitions.md#named-effects), including drag physics, icon morphs and stacking banners.
 
 </details>
 

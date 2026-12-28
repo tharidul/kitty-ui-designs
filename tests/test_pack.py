@@ -66,7 +66,14 @@ class PackTest(unittest.TestCase):
     def test_pattern_prompts(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
         records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
-        self.assertEqual(len(records), 117)
+        self.assertEqual(len(records), 124)
+        self.assertEqual(len({record["title"] for record in records}), len(records))
+        guide = (release.SOURCE / "kitty/references/transitions.md").read_text(encoding="utf8")
+        names = re.findall(r"^### (.+)$", guide.split("## Named effects")[1], re.M)
+        self.assertEqual(len(names), 10)
+        for name in names:
+            matches = [r for r in records if name.lower() in r["title"].lower()]
+            self.assertEqual(len(matches), 1, name)
         self.assertEqual(len({record["key"] for record in records}), len(records))
         prompts = [record["prompt"].strip() for record in records]
         for record in records:
