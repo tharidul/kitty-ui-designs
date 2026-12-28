@@ -1,6 +1,12 @@
 # Set up Kitty UI Designs
 
-Use a reviewed local copy of the pack. Kitty ships no installer.
+Run this once in your terminal if you trust the current contents of [Kitty’s GitHub repository](https://github.com/tharidul/kitty-ui-designs). It requires Node.js and npm.
+
+```sh
+npx skills@1.12.2 add tharidul/kitty-ui-designs --skill "*" --copy
+```
+
+The CLI version is pinned. It copies all 11 skills from the current default branch, which can change. Choose your agent and installation scope when prompted. Review the destination before confirming. Start a new chat and try `$kitty-help` in Codex or `/kitty-help` in Claude Code and Antigravity.
 
 ## Verify an offline release
 
@@ -11,6 +17,14 @@ sha256sum kitty-ui-designs-VERSION.zip
 ```
 
 On macOS use `shasum -a 256` and on Windows use `Get-FileHash -Algorithm SHA256`. Stop if the digest differs. A checksum included alongside an untrusted archive cannot establish who published it. See [Security](SECURITY.md).
+
+## Install a reviewed snapshot with npx
+
+From your target project, replace the path below with the absolute path to the verified copy. This uses local skill files and can still download the CLI from npm. For a fully offline install, skip this command and copy the folders manually.
+
+```sh
+npx skills@1.12.2 add "/path/to/kitty-ui-designs/skills" --skill "*" --copy
+```
 
 ## Choose a scope
 

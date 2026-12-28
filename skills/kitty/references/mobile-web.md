@@ -1,6 +1,6 @@
 # Mobile web
 
-Trace a real touch or input problem to its control. Inspect viewport settings and inherited styles before changing individual elements. Keep pinch zoom enabled. Test on the target browser where possible.
+Trace a real touch or input problem to its control. Inspect viewport settings and inherited styles before changing individual elements. Keep pinch zoom enabled. Pair these input behaviors with a persistent label, a useful hint when needed and a specific correction beneath the field. Leave space around verification codes and distinguish a texted code from an authenticator code. Preserve typed values on errors. Test on the target browser where possible.
 
 Numbers match the original matrix. Use the checks for the selected entries.
 

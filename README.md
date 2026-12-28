@@ -1,12 +1,50 @@
-[![Kitty UI Designs — Explore 124 interactive patterns](assets/kitty.png)](https://tharidul.github.io/kitty-ui-designs/#library)
+[![Kitty UI Designs — Explore 148 interactive patterns](assets/kitty.png)](https://tharidul.github.io/kitty-ui-designs/#library)
 
 **Kitty helps your coding agent review, fix, and redesign web interfaces** using your existing framework and design system.
 
 [Try the live patterns](https://tharidul.github.io/kitty-ui-designs/#library) · [Install](#install) · [Commands](#commands) · [Offline setup](INSTALL.md)
 
+## Styles & Themes
+
+[Browse nine interactive themes](https://tharidul.github.io/kitty-ui-designs/?category=themes#library) or read the [theme guide](skills/kitty/references/themes.md). Each style uses the same Design sprint checklist. Open a theme, tick a task and switch styles without losing your selections. Copy the prompt for your chosen theme. Each prompt applies the palette, type and surface treatment to your own interface.
+
+Try `$kitty themes apply Warm Pastel Glass to the contact drawer` or `/kitty themes use Dark Glassmorphism for the device panel`.
+
+## Try a pattern
+
+Search the [library](https://tharidul.github.io/kitty-ui-designs/#library) for **Gift card redemption**, **Input field states** or **Hick's law**. Switch between Before and After, then try the improved design. Copy the prompt from the card or open its title to read it first.
+
+Copy a prompt from a card or its detail view to get the same instructions. Pattern prompts include a verification step. Theme prompts apply the chosen style while preserving your content and interactions.
+
+Use the category filters and Previous or Next above or below the grid. The library shows up to 12 patterns per page.
+
+<details>
+<summary><strong>Browse all 148 patterns by category</strong></summary>
+
+| Gallery | Count | Kitty reference | Patterns |
+| --- | ---: | --- | --- |
+| [UX laws](https://tharidul.github.io/kitty-ui-designs/?category=ux#library) | 24 | [Guide](skills/kitty/references/ux-laws.md) | Aesthetic-usability effect · Law of proximity · Von Restorff effect · Zeigarnik effect · Tesler's law · Law of Prägnanz · Serial position effect · Progressive disclosure · Law of common region · Goal-gradient effect · Law of similarity · Recognition over recall · Pareto principle · Occam's razor · Parkinson's law · Uniform connectedness · Paradox of the active user · Cognitive load · Default effect · Peak-end rule · Hick's law · Fitts's law · Miller's law · Jakob's law |
+| [Components](https://tharidul.github.io/kitty-ui-designs/?category=components#library) | 31 | [Guide](skills/kitty/references/components.md) | Bottom sheet · Drawer · Modal dialog · Toast notification · Mega menu · Popover · Tooltip · Hamburger menu · Accordion with flipping chevron · Stepper · Segmented control · Toggle switch · Carousel · Range slider · Chips · Breadcrumbs · Skeleton screen · Pagination · Badges · Empty state · Input field states · Field width · Input and button alignment · Storage breakdown · Profile actions · Interactive data card · Device status · Currency converter · Gift card redemption · Transaction history · Story viewer |
+| [Transitions](https://tharidul.github.io/kitty-ui-designs/?category=transitions#library) | 27 | [Guide](skills/kitty/references/transitions.md) | 3D tilt · Number pop-in · Text state swaps · Confetti burst · Gooey plus reveal · Icon swap · Success check · Avatar group hover · Card stack hover · Error state shake · Input clear with dissolve · Skeleton loader and reveal · Text reveal · Shimmer text · Organic shimmer · Dropdown menu morph · Toast open/close · Like button · Learn more hover · Checkbox check · Physics drag and drop · Hue rotation · Reasoning scroll · Stacking banners · Diagonal badge pop · Ease-out resize · Dot field reveal |
+| [Animations](https://tharidul.github.io/kitty-ui-designs/?category=animations#library) | 10 | [Guide](skills/kitty/references/premium-animations.md) | Bending photo zoom · Blurred page slide · Rim glow button · Magnetic slider · Fast-exit modal · Staggered fade-in · Traveling tooltip · Dot matrix loaders · Gap-opening reorder · Gravity dissolve |
+| [Motion](https://tharidul.github.io/kitty-ui-designs/?category=motion#library) | 20 | [Guide](skills/kitty/references/motion-effects.md) | Zoom through · Pop-in · Liquid transition · Count-up · Particles · Mask transition · Kinetic typography · Morphing icons · Parallax · Glitch · Burst · Shape transition · Typewriter · Motion trail · Flip · Liquid motion · Line draw · Overshoot toggle · Light sweep · Impact shake |
+| [Mobile](https://tharidul.github.io/kitty-ui-designs/?category=mobile#library) | 10 | [Guide](skills/kitty/references/mobile-web.md) | 16px inputs · No tap highlight · Numeric inputmode · Hover media query · OTP autofill · Overscroll contain · Email input type · No double-tap zoom · Enter key hint · Scroll snap |
+| [Polish](https://tharidul.github.io/kitty-ui-designs/?category=polish#library) | 17 | [Guide](skills/kitty/references/design-polish.md) | Fewer alignment lines · Meta tags + preview image · 24 fps or more · All shades the same hue · Buttons on one line · Eased gradients · Slashed zeros in code · Fade overlaps as a group · Highlights stick out · Use my design system · Keep the focus ring · Nothing scrolls sideways · No thin small text · Urgency in words · Full screens in svh · Tint shadows on color · Hang the quote marks |
+| [Styles & Themes](https://tharidul.github.io/kitty-ui-designs/?category=themes#library) | 9 | [Guide](skills/kitty/references/themes.md) | Soft Glassmorphism · Frosted Minimalism · Warm Pastel Glass · Dark Glassmorphism · Monochrome Minimalism · Aurora Gradients · Immersive Glass · Soft Neumorphism · Rounded Blue Minimalism |
+
+The Transitions guide also explains three variations already counted elsewhere. The flipping chevron belongs to Accordion in Components. Morphing icons and Overshoot toggle belong to Motion.
+
+</details>
+
 ## Install
 
-Copy all 11 folders inside `skills/` from a reviewed copy into the project folder below. Keep them together. The ten shortcuts use the same seven guides in `kitty/references/`.
+Run this once in your terminal if you trust the current contents of [Kitty’s GitHub repository](https://github.com/tharidul/kitty-ui-designs). It requires Node.js and npm.
+
+```sh
+npx skills@1.12.2 add tharidul/kitty-ui-designs --skill "*" --copy
+```
+
+The CLI version is pinned. It copies all 11 skills from the current default branch, which can change. Choose your agent and installation scope when prompted. For manual installation, follow the [offline guide](INSTALL.md#verify-an-offline-release).
 
 | Agent | Project folder | Try a review | Compatibility checks |
 | --- | --- | --- | --- |
@@ -31,7 +69,7 @@ Ask Kitty to improve a screen and it’ll offer three options. Pick a level up f
 Use `$kitty` or `/kitty` to let Kitty choose the right modules.
 
 <details>
-<summary><strong>Browse all 11 commands and seven design guides</strong></summary>
+<summary><strong>Browse all 11 commands and eight design guides</strong></summary>
 
 | Codex | Claude Code & Antigravity | Use for |
 | --- | --- | --- |

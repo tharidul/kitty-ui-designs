@@ -4,7 +4,7 @@
 
 Kitty’s 11 commands share local instructions. Running a design command does not authorize installation, updates, downloads, changes to agent settings or access to other projects. Install from a reviewed copy using [the installation guide](INSTALL.md). Prefer project scope when only one project needs Kitty.
 
-Review the local files before copying them. For reproducible installations, retain a trusted commit ID or a verified versioned ZIP. The installed pack contains only Markdown, agent metadata and local SVG icons. Release packaging is a separate maintainer task and creates no agent links.
+The quick install runs a pinned version of the skills CLI through npm and trusts the current GitHub branch. Use the [reviewed snapshot command](INSTALL.md#install-a-reviewed-snapshot-with-npx) to control the source revision. Both commands request copies so edits to the checkout do not propagate through links. Review the local files before copying them. For reproducible installations, retain a trusted commit ID or a verified versioned ZIP. The installed pack contains only Markdown, agent metadata and local SVG icons. Release packaging is a separate maintainer task and creates no agent links.
 
 ## Visual reviews
 

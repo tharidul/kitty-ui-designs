@@ -28,7 +28,7 @@ HINTS = {
 
 REFERENCES = (
     "components", "design-polish", "mobile-web", "motion-effects",
-    "premium-animations", "transitions", "ux-laws",
+    "premium-animations", "themes", "transitions", "ux-laws",
 )
 
 
@@ -58,7 +58,7 @@ def package(version, output, *, claude_code=False):
         raise ValueError("Expected a version such as 1.0.0 or 1.0.0-rc.1")
     files = [Path(name) for name in (
         "README.md", "INSTALL.md", "SECURITY.md", "index.html",
-        "faq.html", "privacy.html", "assets/info.css", "sitemap.xml",
+        "faq.html", "privacy.html", "assets/info.css", "assets/scrollbars.css", "sitemap.xml",
         "assets/kitty.png", "assets/og.png", "assets/paw.svg", "assets/purr.svg", "assets/roar.svg",
         "scripts/package_release.py", "tests/test_pack.py",
     )]

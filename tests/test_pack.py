@@ -61,12 +61,12 @@ class PackTest(unittest.TestCase):
         refs = release.SOURCE / "kitty/references"
         self.assertEqual({p.stem for p in refs.glob("*.md")}, set(release.REFERENCES))
         self.assertEqual(sum(len(re.findall(r"^\| [0-9]+ \|", p.read_text(encoding="utf8"), re.M))
-                             for p in refs.glob("*.md")), 117)
+                             for p in refs.glob("*.md")), 141)
 
     def test_pattern_prompts(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
         records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
-        self.assertEqual(len(records), 124)
+        self.assertEqual(len(records), 148)
         self.assertEqual(len({record["title"] for record in records}), len(records))
         guide = (release.SOURCE / "kitty/references/transitions.md").read_text(encoding="utf8")
         names = re.findall(r"^### (.+)$", guide.split("## Named effects")[1], re.M)
@@ -84,11 +84,94 @@ class PackTest(unittest.TestCase):
                 self.assertNotIn("</script", instructions.lower())
         self.assertEqual(len(set(prompts)), len(records))
 
-    def test_local_setup(self):
+    def test_gallery_matches_kitty_and_readme(self):
+        html = (release.ROOT / "index.html").read_text(encoding="utf8")
+        records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
+        readme = (release.ROOT / "README.md").read_text(encoding="utf8")
+        refs = release.SOURCE / "kitty/references"
+        categories = [
+            ("u", "ux", "ux-laws", 24),
+            ("c", "components", "components", 31),
+            ("t", "transitions", "transitions", 27),
+            ("a", "animations", "premium-animations", 10),
+            ("m", "motion", "motion-effects", 20),
+            ("p", "mobile", "mobile-web", 10),
+            ("q", "polish", "design-polish", 17),
+            ("s", "themes", "themes", 9),
+        ]
+        shared = {"Flipping chevron": "c9", "Morphing icons": "m8", "Overshoot toggle": "m18"}
+        by_key = {d["key"]: d for d in records}
+        for i, (prefix, slug, guide, count) in enumerate(categories):
+            with self.subTest(guide=guide):
+                text = (refs / (guide + ".md")).read_text(encoding="utf8")
+                rows = re.findall(r"^\| (\d+) \| \*\*(.+?)\*\*", text, re.M)
+                titles = {int(n): name.replace("`", "") for n, name in rows}
+                self.assertEqual(len(titles), len(rows))
+                if guide == "transitions":
+                    for name in re.findall(r"^### (.+)$", text.split("## Named effects")[1], re.M):
+                        if name in shared:
+                            self.assertIn(name.lower(), by_key[shared[name]]["title"].lower())
+                        else:
+                            titles[len(titles) + 1] = name
+                self.assertEqual(set(titles), set(range(1, count + 1)))
+                expected = {prefix + str(n): name for n, name in titles.items()}
+                actual = {d["key"]: d["title"] for d in records if d["i"] == i}
+                self.assertEqual(actual, expected)
+                listing = " · ".join(titles[n] for n in sorted(titles))
+                self.assertIn(f"?category={slug}#library) | {count} | "
+                              f"[Guide](skills/kitty/references/{guide}.md) | {listing} |", readme)
+        for d in records:
+            with self.subTest(key=d["key"]):
+                self.assertEqual(d["prompt"].split("\n\n")[0], d["title"])
+                self.assertTrue(d["info"]["Check"].strip())
+
+    def test_themes(self):
+        html = (release.ROOT / "index.html").read_text(encoding="utf8")
+        records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
+        themes = {r["key"]: r["title"] for r in records if r["i"] == 7}
+        guide = (release.SOURCE / "kitty/references/themes.md").read_text(encoding="utf8")
+        entries = re.findall(r"^\| (\d+) \| \*\*(.+?)\*\*", guide, re.M)
+        self.assertEqual(len(entries), 9)
+        self.assertEqual(themes, {"s" + number: title for number, title in entries})
+
+    def test_comparison_coverage(self):
+        html = (release.ROOT / "index.html").read_text(encoding="utf8")
+        records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
+        by_key = {r["key"]: r for r in records}
+        comparisons = html.split("const originals = {", 1)[1].split("};", 1)[0]
+        keys = re.findall(r"^  ([ucp]\d+):", comparisons, re.M)
+        self.assertEqual(len(set(keys)), 25)
+        self.assertTrue(set(keys) <= by_key.keys())
+        for prefix, guide, count in [("u", "ux-laws", 24), ("c", "components", 31)]:
+            text = (release.SOURCE / f"kitty/references/{guide}.md").read_text(encoding="utf8")
+            entries = re.findall(r"^\| (\d+) \| \*\*(.+?)\*\*", text, re.M)
+            self.assertEqual(len(entries), count)
+            for number, name in entries:
+                key = prefix + number
+                self.assertIn(key, by_key)
+                if int(number) > 20:
+                    self.assertIn(key, keys)
+                    self.assertEqual(name, by_key[key]["title"])
+
+    def test_skill_payload(self):
+        for path in release.SOURCE.rglob("*"):
+            self.assertFalse(path.is_symlink(), path)
+            if path.is_file():
+                self.assertIn(path.suffix, {".md", ".yaml", ".svg"}, path)
+                self.assertFalse(path.stat().st_mode & 0o111, path)
+        self.assertFalse((release.ROOT / "scripts/install.py").exists())
+
+    def test_install_command(self):
         for name in ["README.md", "INSTALL.md", "index.html", "SECURITY.md"]:
             text = (release.ROOT / name).read_text(encoding="utf8")
             self.assertNotIn("scripts/install.py", text)
-            self.assertNotIn("npx skills add", text)
+        command = 'npx skills@1.12.2 add tharidul/kitty-ui-designs --skill "*" --copy'
+        for name in ["README.md", "INSTALL.md", "faq.html"]:
+            self.assertIn(command, (release.ROOT / name).read_text(encoding="utf8"))
+        html = (release.ROOT / "index.html").read_text(encoding="utf8")
+        preview = html.split('<code id="install-command">', 1)[1].split("</code>", 1)[0]
+        self.assertEqual(re.sub(r"</?span>", "", preview), command)
+        self.assertIn('data-copy="install-command"', html)
 
     def test_archive(self):
         with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()):
@@ -98,7 +181,7 @@ class PackTest(unittest.TestCase):
                 names = {p.split("/", 1)[1] for p in archive.namelist()}
                 expected = {(Path("skills") / name / f).as_posix()
                             for name in release.NAMES for f in release.skill_files(name)}
-                self.assertEqual(len(expected), 40)
+                self.assertEqual(len(expected), 41)
                 self.assertEqual({p for p in names if p.startswith("skills/")}, expected)
                 self.assertNotIn("scripts/install.py", names)
                 self.assertIsNone(archive.testzip())

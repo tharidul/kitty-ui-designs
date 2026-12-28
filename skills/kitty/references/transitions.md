@@ -17,7 +17,7 @@ Numbers match the original matrix. Use the checks for the selected entries.
 | # | Pattern | Trigger | Avoid | Detail | Implementation | Check |
 | --- | --- | --- | --- | --- | --- | --- |
 | 4 | **Confetti burst** | Major wins: "Publish", onboarding complete, milestones | Routine saves, secondary buttons, B2B CRUD | **Particles landing on the button** | Anchor one burst at the trigger and let a few pieces settle. This is the milestone variant of Motion effects #11. | Ensure particles ignore input and disappear. |
-| 5 | **Gooey plus reveal** | Floating Action Buttons (FABs), quick-create tools | Sharp/brutalist UIs, dense desktop toolbars | **Liquid stretch** | Animate a rounded SVG mask between the trigger and revealed items. | Keep interactive elements separate from the filter and hidden actions out of tab order. |
+| 5 | **Gooey plus reveal** | Floating Action Buttons (FABs), quick-create tools | Sharp/brutalist UIs, dense desktop toolbars | **Liquid stretch** | Stretch a decorative rounded bridge between the trigger and revealed items using CSS or an SVG mask. | Keep interactive elements separate from the filter and hidden actions out of tab order. |
 | 6 | **Icon swap** | Play/Pause, Copy/Check, Hamburger/Close, Theme toggles | Static icons, navigation links | **Scale and blur** | Crossfade scaled icons over 150–200ms, with optional blur. | Check rapid reversals and the button’s accessible state. |
 | 16 | **Dropdown menu morph** | `Popover` triggers, "New page" menus, compact actions | Full-width `Mega menu`, native `<select>` | **Grows from the button** | Scale and fade from the trigger corner with a short spring. | Check edge placement and keyboard opening. |
 | 18 | **Like button** | Likes, favorites, reactions, bookmarks | Formal approvals, checkboxes, binary settings | **Scattered particles** | Pop the icon and scatter a few short-lived sparks as a single reaction. This specializes Motion effects #11. | Test rapid toggles and failed saves. |
@@ -38,7 +38,7 @@ Numbers match the original matrix. Use the checks for the selected entries.
 | # | Pattern | Trigger | Avoid | Detail | Implementation | Check |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2 | **Number pop-in** | KPI counters, prices, `Badges`, `Pagination` | Rapidly ticking timers (causes visual noise) | **Staggered digits** | Stagger changed digits by 25–40ms with tabular figures. | Keep the final value accessible and width steady. |
-| 3 | **Text state swaps** | Button states ("Save" → "Saved"), status pills | Long paragraphs, static headings | **Soft blur** | Crossfade stacked labels with a small vertical shift and optional 4px blur. | Keep the button width and accessible name stable. |
+| 3 | **Text state swaps** | Button states ("Save" → "Saved"), status pills | Long paragraphs, static headings | **Soft blur** | Crossfade stacked labels with a small vertical shift and optional 4px blur. | Keep the button width stable and ensure the accessible name reflects the active label. |
 | 12 | **Skeleton loader and reveal** | `Skeleton screen` → loaded card/profile | Instant local state, tiny inline labels | **Blurred cross-fade** | Reserve the loaded box and crossfade the placeholder into content. | Check slow loading and layout movement. |
 | 13 | **Text reveal** | Hero greetings, `Empty state` headlines, onboarding | Body copy, dense documentation | **Second line trailing** | Reveal two masked lines with a 100–150ms delay on the second. | Keep the text readable without animation. |
 | 14 | **Shimmer text** | AI thinking ("Searching the web"), inline loading | Completed static text | **Soft-edged sweep** | Sweep a soft gradient across status text over about two seconds. | Stop on completion and check forced colors. |
@@ -46,7 +46,7 @@ Numbers match the original matrix. Use the checks for the selected entries.
 
 ## Named effects
 
-Choose the matching behavior when someone asks for it by name. These are variations on the existing patterns. Use one treatment for the same action. Keep the project’s timing and adjust the suggested values below to fit. With reduced motion, keep the final state clear and skip extra movement and color cycling.
+The gallery includes seven additional transitions here. Flipping chevron belongs to Components #9, Morphing icons to Motion #8 and Overshoot toggle to Motion #18. Use those existing entries when a request names the effect. Use one treatment for the same action. Keep the project’s timing and adjust the suggested values below to fit. With reduced motion, keep the final state clear and skip extra movement and color cycling.
 
 ### Physics drag and drop
 
