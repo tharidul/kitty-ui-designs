@@ -56,6 +56,8 @@ If a package manager installed Kitty, use its update workflow after reviewing th
 
 ## Check autocomplete
 
+Keep `kitty/references/catalog.md` with the skill for category and variant lookup. Try `$kitty explain p12` to check that Floating pill resolves under Components → Navigation → Bottom navigation.
+
 For the four accessibility checks, make sure the updated `kitty/references/accessibility.md` is installed. Try `$kitty-audit accessibility checkout` in Codex or `/kitty-audit accessibility checkout` in Claude Code or Antigravity.
 
 Start a new session in the target project. Enter the prefix in chat and look for the main skill plus ten shortcuts. If the client limits results, type more of the name.

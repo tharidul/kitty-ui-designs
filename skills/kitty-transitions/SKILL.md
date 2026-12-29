@@ -1,6 +1,6 @@
 ---
 name: kitty-transitions
-description: Applies named transitions to controls, cards, images and notifications, including overshoot, icon morphs and badge pops. Use only when kitty-transitions is requested. Example — /kitty-transitions give this toggle an overshoot.
+description: Applies named transitions to controls, cards, images and notifications, including squash and stretch, arc motion, text morphs, odometers and overshoot. Use only when kitty-transitions is requested. Example — /kitty-transitions give this toggle an overshoot.
 ---
 
 # Kitty Transitions

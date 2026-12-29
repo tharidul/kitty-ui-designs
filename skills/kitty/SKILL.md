@@ -20,7 +20,7 @@ Read a leading sequence of the keywords below, case-insensitively. Accept an opt
 
 | Argument | Action |
 |---|---|
-| `help` | Show the host's invocation syntax, all module names, modes, modifiers and two examples. For help on one module, explain its use. Stop without project inspection, tools or edits. |
+| `help` | Show the host's invocation syntax, the five library categories, all module names, modes, modifiers and two examples. For help on one module, explain its use. Stop without project inspection, tools or edits. |
 | `audit` | Read-only UI/UX review. Cover all applicable areas by default or focus on the named modules. A level controls review depth only. |
 | `redesign` | Rework the named screen or flow. For a broad redesign without a level, offer contextual levels first. |
 | `ux`, `components`, `transitions`, `animations`, `motion`, `mobile`, `polish`, `themes`, `accessibility` | Prioritize the corresponding references below. Combine multiple names into one task. |
@@ -65,18 +65,32 @@ Use the smallest set that addresses the request. A named module takes priority. 
 | [Accessibility](references/accessibility.md) | Text contrast, names for controls, keyboard navigation and help. Include in general UI audits and for CHK-13, CHK-14, CHK-15 or GAP-02. |
 | [ux · UX laws](references/ux-laws.md) | Task friction, hierarchy, grouping, defaults and decision load |
 | [Components](references/components.md) | Choosing controls, navigation, overlays, form states, dashboards, profiles, stories, device controls and wallet interfaces |
-| [Transitions](references/transitions.md) | Component state changes and [named effects](references/transitions.md#named-effects), including drag physics, hue rotation, reasoning scroll, stacking banners, badge pops, resizing and image reveals |
+| [Transitions](references/transitions.md) | Component state changes and [named effects](references/transitions.md#named-effects), including squash and stretch, arc motion, text morph, edge glow, staggered fan, genie effect, odometer, expanding search and ring to checkbox |
 | [animations · Premium animations](references/premium-animations.md) | Fast modal exits, reorder previews, media zoom and other specialized interaction details |
 | [motion · Motion effects](references/motion-effects.md) | Page movement, storytelling, interactive surfaces and data reveals |
-| [mobile · Mobile web](references/mobile-web.md) | Touch, virtual keyboards, mobile scrolling and inputs |
+| [mobile · Mobile web](references/mobile-web.md) | Bottom navigation styles and safe areas, touch, virtual keyboards, mobile scrolling and inputs |
 | [themes · Styles & Themes](references/themes.md) | Named visual styles, palette, type, surfaces and styling an existing interface |
 | [polish · Design polish](references/design-polish.md) | Visual QA, alignment, type, color, stability and focus |
 
 Use `$kitty-audit accessibility checkout` for a read-only review. Include this example in help. Security, privacy, SEO, performance and legal launch reviews belong to Pawlice Officer. Do not run a separate launch review.
 
-The gallery has 148 patterns in eight guides. Match a copied prompt by its pattern title and use the corresponding implementation and checks. The gallery’s Animations, Motion, Mobile and Polish categories map to Premium animations, Motion effects, Mobile web and Design polish. Adapt sample names, amounts and replay controls to the actual task. A named variation is part of its parent pattern and counts once.
+### Route library requests
 
-When a user names an effect, match the behavior in the Transitions guide even if the word order differs. For example, “give this toggle an overshoot” means move the thumb just past its stop once. Treat the effect name as part of the task, not a new command or a request to redesign the screen. Respect explicit module limits. If the request names only a technique, explain it or ask for the missing target before editing.
+Use the [pattern catalog](references/catalog.md) to find 165 patterns on 125 cards. Each pattern belongs to one of five library categories. Use the pattern ID to locate its implementation guide.
+
+- **UX Laws** covers cognition, behavior, decisions and usability.
+- **Components** covers reusable controls and interfaces. Forms & Inputs includes keyboard and autofill patterns (`p1`, `p3`, `p5`, `p7`, `p9`). Bottom navigation groups eight variants (`p11`–`p18`) under Navigation. Their recipes remain in Mobile web.
+- **Motion** groups transitions, animations, effects and microinteractions. A single family may use the Transitions, Premium animations and Motion effects guides.
+- **Polish** covers typography, color, spacing, responsive layouts, accessibility, performance and Touch & Scrolling (`p2`, `p4`, `p6`, `p8`, `p10`).
+- **Themes** covers the nine visual treatments.
+
+For mobile library requests, use the `mobile` search tag across categories. Keep the `mobile` module and `$kitty-mobile` shortcut for implementation. All `p` IDs still use the Mobile web guide.
+
+Match an exact ID or full path first, then a title or family within the requested context. For example, `p12` means Components → Navigation → Bottom navigation → Floating pill. For ambiguous names such as Glassmorphism, use the target to distinguish a navigation variant from an interface theme. When listing a category, group variants under one family. For a family request choose one suitable treatment. Honor a named variant and keep its checks. Adapt demo content to the user's task.
+
+Keep all existing command names and their scope. With `only`, consult only the requested modules. When a category is explicitly requested as a library path, use the catalog to locate only that category’s matching entries. An explicit audit remains read-only. Browser favorites and recent selections do not imply user preferences in chat.
+
+When a user names an effect, match the behavior in the Transitions guide even if the word order differs. For example, “give this toggle an overshoot” means move the thumb just past its stop once. “Squash and stretch” changes the thumb’s shape while it travels within the track. Treat the effect name as part of the task, not a new command or a request to redesign the screen. Respect explicit module limits. If the request names only a technique, explain it or ask for the missing target before editing.
 
 For before-and-after reviews, keep the same task and data in both views. Explain what changed and test the improved interaction. When building a product, ship the improved version alone unless asked for a comparison. Use the example values only for demos.
 
@@ -94,7 +108,7 @@ For competing effects, choose one treatment per event and purpose. Use these def
 |---|---|
 | Reaction or celebration | Transitions #18 for likes, Transitions #4 for major milestones. Motion effects #11 supplies a generic burst for other rewards. Use one particle system. |
 | Icon change | Transitions #6 for a state swap. Motion effects #8 for continuous interpolation of compatible vector paths. |
-| Numeric display | Transitions #2 for changed digits. Motion effects #4 for a one-time count toward a total. Skip both for fast live values. |
+| Numeric display | Transitions #2 for a pop or Odometer for directional rolling. Motion effects #4 for a one-time count toward a total. Avoid animating fast live values. |
 | Streaming reply | Render incoming content directly by default. For requested animation use Premium animations #6 for word fades or Motion effects #13 for a terminal-style reveal. Never queue both. |
 | Loading | Components #17 reserves space. Transitions #15 can decorate the wait, then Transitions #12 handles the reveal. For compact status use Transitions #14 or Premium animations #8 instead. |
 | Overlay | Components decides dialog, sheet, tooltip or popover. Premium animations #5 refines a dialog’s exit and Premium animations #7 replaces individual tooltip motion on adjacent triggers. |

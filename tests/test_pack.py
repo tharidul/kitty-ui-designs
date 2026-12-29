@@ -8,7 +8,7 @@ import unittest
 from xml.etree import ElementTree
 from zipfile import ZipFile
 
-from scripts import package_release as release
+from scripts import catalog, package_release as release
 
 
 class PackTest(unittest.TestCase):
@@ -61,16 +61,19 @@ class PackTest(unittest.TestCase):
         refs = release.SOURCE / "kitty/references"
         self.assertEqual({p.stem for p in refs.glob("*.md")}, set(release.REFERENCES))
         self.assertEqual(sum(len(re.findall(r"^\| [0-9]+ \|", p.read_text(encoding="utf8"), re.M))
-                             for p in refs.glob("*.md")), 141)
+                             for p in refs.glob("*.md")), 149)
 
     def test_pattern_prompts(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
         records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
-        self.assertEqual(len(records), 148)
+        self.assertEqual(len(records), 165)
         self.assertEqual(len({record["title"] for record in records}), len(records))
         guide = (release.SOURCE / "kitty/references/transitions.md").read_text(encoding="utf8")
         names = re.findall(r"^### (.+)$", guide.split("## Named effects")[1], re.M)
-        self.assertEqual(len(names), 10)
+        effect_keys, _ = json.JSONDecoder().raw_decode(html.split("const effectKeys = ", 1)[1])
+        self.assertEqual(len(names), 19)
+        self.assertCountEqual(effect_keys, [r["key"] for r in records
+                                            if any(n.lower() in r["title"].lower() for n in names)])
         for name in names:
             matches = [r for r in records if name.lower() in r["title"].lower()]
             self.assertEqual(len(matches), 1, name)
@@ -92,10 +95,10 @@ class PackTest(unittest.TestCase):
         categories = [
             ("u", "ux", "ux-laws", 24),
             ("c", "components", "components", 31),
-            ("t", "transitions", "transitions", 27),
+            ("t", "transitions", "transitions", 36),
             ("a", "animations", "premium-animations", 10),
             ("m", "motion", "motion-effects", 20),
-            ("p", "mobile", "mobile-web", 10),
+            ("p", "mobile", "mobile-web", 18),
             ("q", "polish", "design-polish", 17),
             ("s", "themes", "themes", 9),
         ]
@@ -117,13 +120,54 @@ class PackTest(unittest.TestCase):
                 expected = {prefix + str(n): name for n, name in titles.items()}
                 actual = {d["key"]: d["title"] for d in records if d["i"] == i}
                 self.assertEqual(actual, expected)
-                listing = " · ".join(titles[n] for n in sorted(titles))
-                self.assertIn(f"?category={slug}#library) | {count} | "
-                              f"[Guide](skills/kitty/references/{guide}.md) | {listing} |", readme)
         for d in records:
             with self.subTest(key=d["key"]):
                 self.assertEqual(d["prompt"].split("\n\n")[0], d["title"])
                 self.assertTrue(d["info"]["Check"].strip())
+
+    def test_catalog(self):
+        records, tree, tags = catalog.load()
+        keys = {d["key"] for d in records}
+        rows = list(catalog.groups(tree))
+        inputs = {f"p{i}" for i in (1, 3, 5, 7, 9)}
+        touch = {f"p{i}" for i in (2, 4, 6, 8, 10)}
+        navigation = {f"p{i}" for i in range(11, 19)}
+        self.assertTrue((inputs | touch | navigation) <= set(tags["mobile"].split()))
+        expected = {
+            "ux": ("UX Laws", {f"u{i}" for i in range(1, 25)}),
+            "components": ("Components", {f"c{i}" for i in range(1, 32)} | inputs | navigation),
+            "motion": ("Motion", {k for k in keys if k.startswith(("t", "a", "m"))}),
+            "polish": ("Polish", {f"q{i}" for i in range(1, 18)} | touch),
+            "themes": ("Themes", {f"s{i}" for i in range(1, 10)}),
+        }
+        self.assertEqual(list(tree), list(expected))
+        for slug, (name, members) in expected.items():
+            self.assertEqual(tree[slug]["name"], name)
+            self.assertCountEqual([k for group, _, _, ids in rows if group == slug for k in ids], members)
+        self.assertCountEqual([k for *_, ids in rows for k in ids], keys)
+        self.assertEqual(len(rows), 125)
+        self.assertIn(("components", "Navigation", "Bottom navigation",
+                       [f"p{n}" for n in range(11, 19)]), rows)
+        for tag in [*tags["styles"].values(), *(v for v in tags.values() if isinstance(v, str))]:
+            self.assertTrue(set(tag.split()) <= keys)
+        self.assertTrue(set(tags["mobileOnly"].split()).isdisjoint(tags["desktopOnly"].split()))
+        for category, area, family, ids in rows:
+            self.assertEqual(bool(family), len(ids) > 1)
+            for key in ids:
+                self.assertIn(catalog.GUIDES[key[0]], release.REFERENCES)
+        index, table = catalog.generate()
+        self.assertEqual(catalog.INDEX.read_text(encoding="utf8"), index)
+        self.assertIn(table, (release.ROOT / "README.md").read_text(encoding="utf8"))
+
+    def test_mobile_navigation(self):
+        html = (release.ROOT / "index.html").read_text(encoding="utf8")
+        records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
+        nav = [r for r in records if r["section"] == "Bottom navigation"]
+        self.assertEqual([r["key"] for r in nav], [f"p{i}" for i in range(11, 19)])
+        self.assertTrue(all(r["i"] == 5 for r in nav))
+        checks, _ = json.JSONDecoder().raw_decode(html.split("const navChecks = ", 1)[1])
+        self.assertEqual(len(checks), 5)
+        self.assertIn("safe-area-inset-bottom", " ".join(checks))
 
     def test_themes(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
@@ -191,7 +235,7 @@ class PackTest(unittest.TestCase):
                 expected = {(Path("skills") / name / f).as_posix()
                             for name in release.NAMES for f in release.skill_files(name)}
                 self.assertIn("accessibility.html", names)
-                self.assertEqual(len(expected), 42)
+                self.assertEqual(len(expected), 43)
                 self.assertEqual({p for p in names if p.startswith("skills/")}, expected)
                 self.assertNotIn("scripts/install.py", names)
                 self.assertIsNone(archive.testzip())

@@ -1,6 +1,6 @@
 ---
 name: kitty-components
-description: Chooses and builds accessible controls, dialogs, menus and feedback for web apps. Use only when kitty-components is requested. Example — /kitty-components build a size picker.
+description: Chooses and builds component families, bottom navigation variants, accessible controls, dialogs, menus and feedback for web apps. Use only when kitty-components is requested. Example — /kitty-components build a size picker.
 ---
 
 # Kitty Components

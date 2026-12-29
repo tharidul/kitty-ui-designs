@@ -16,11 +16,11 @@ Numbers match the original matrix. Use the checks for the selected entries.
 
 | # | Pattern | Trigger | Avoid | Detail | Implementation | Check |
 | --- | --- | --- | --- | --- | --- | --- |
-| 4 | **Confetti burst** | Major wins: "Publish", onboarding complete, milestones | Routine saves, secondary buttons, B2B CRUD | **Particles landing on the button** | Anchor one burst at the trigger and let a few pieces settle. This is the milestone variant of Motion effects #11. | Ensure particles ignore input and disappear. |
+| 4 | **Confetti burst** | Major wins: "Publish", onboarding complete, milestones | Routine saves, secondary buttons, B2B CRUD | **Tumbling confetti** | Launch two fans of folded paper and ribbon from the button edges. Vary height independently of angle, turn pieces edge-on and let gravity carry them down. Keep the confirmation sharp. This is the milestone variant of Motion effects #11. | Ensure particles ignore input and disappear. |
 | 5 | **Gooey plus reveal** | Floating Action Buttons (FABs), quick-create tools | Sharp/brutalist UIs, dense desktop toolbars | **Liquid stretch** | Stretch a decorative rounded bridge between the trigger and revealed items using CSS or an SVG mask. | Keep interactive elements separate from the filter and hidden actions out of tab order. |
-| 6 | **Icon swap** | Play/Pause, Copy/Check, Hamburger/Close, Theme toggles | Static icons, navigation links | **Scale and blur** | Crossfade scaled icons over 150–200ms, with optional blur. | Check rapid reversals and the button’s accessible state. |
+| 6 | **Icon swap** | Play/Pause, Copy/Check, Hamburger/Close, Theme toggles | Static icons, navigation links | **Scale and blur** | Overlap both icons in a fixed box. Soften the outgoing icon as the incoming one sharpens over 150–200ms. Skip blur for reduced motion. | Check rapid reversals and the button’s accessible state. |
 | 16 | **Dropdown menu morph** | `Popover` triggers, "New page" menus, compact actions | Full-width `Mega menu`, native `<select>` | **Grows from the button** | Scale and fade from the trigger corner with a short spring. | Check edge placement and keyboard opening. |
-| 18 | **Like button** | Likes, favorites, reactions, bookmarks | Formal approvals, checkboxes, binary settings | **Scattered particles** | Pop the icon and scatter a few short-lived sparks as a single reaction. This specializes Motion effects #11. | Test rapid toggles and failed saves. |
+| 18 | **Like button** | Likes, favorites, reactions, bookmarks | Formal approvals, checkboxes, binary settings | **Heart pulse** | Fill the heart immediately, settle with a small spring and release three staggered hearts with a fine rose ring. Cancel on unfavorite. This specializes Motion effects #11. | Test rapid toggles and failed saves. |
 | 19 | **Learn more hover** | Secondary CTAs, feature card links, pill buttons | Icon-only buttons, destructive actions | **Arrow opening up** | Shift the chevron slightly and draw a short stem on hover or focus. | Preserve link width and support touch. |
 | 20 | **Checkbox check** | Settings forms, "Notify me", todo items | Instant settings (use `Toggle switch` instead) | **Check drawing itself** | Draw the SVG check over about 220ms and add a subtle press. | Toggle by keyboard and verify checked state immediately. |
 
@@ -38,7 +38,7 @@ Numbers match the original matrix. Use the checks for the selected entries.
 | # | Pattern | Trigger | Avoid | Detail | Implementation | Check |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2 | **Number pop-in** | KPI counters, prices, `Badges`, `Pagination` | Rapidly ticking timers (causes visual noise) | **Staggered digits** | Stagger changed digits by 25–40ms with tabular figures. | Keep the final value accessible and width steady. |
-| 3 | **Text state swaps** | Button states ("Save" → "Saved"), status pills | Long paragraphs, static headings | **Soft blur** | Crossfade stacked labels with a small vertical shift and optional 4px blur. | Keep the button width stable and ensure the accessible name reflects the active label. |
+| 3 | **Text state swaps** | Button states ("Save" → "Saved"), status pills | Long paragraphs, static headings | **Soft blur** | For shared words use Text morph below. Otherwise crossfade stacked labels with a small vertical shift and optional 4px blur. | Keep the button width stable and ensure the accessible name reflects the active label. |
 | 12 | **Skeleton loader and reveal** | `Skeleton screen` → loaded card/profile | Instant local state, tiny inline labels | **Blurred cross-fade** | Reserve the loaded box and crossfade the placeholder into content. | Check slow loading and layout movement. |
 | 13 | **Text reveal** | Hero greetings, `Empty state` headlines, onboarding | Body copy, dense documentation | **Second line trailing** | Reveal two masked lines with a 100–150ms delay on the second. | Keep the text readable without animation. |
 | 14 | **Shimmer text** | AI thinking ("Searching the web"), inline loading | Completed static text | **Soft-edged sweep** | Sweep a soft gradient across status text over about two seconds. | Stop on completion and check forced colors. |
@@ -46,7 +46,7 @@ Numbers match the original matrix. Use the checks for the selected entries.
 
 ## Named effects
 
-The gallery includes seven additional transitions here. Flipping chevron belongs to Components #9, Morphing icons to Motion #8 and Overshoot toggle to Motion #18. Use those existing entries when a request names the effect. Use one treatment for the same action. Keep the project’s timing and adjust the suggested values below to fit. With reduced motion, keep the final state clear and skip extra movement and color cycling.
+The gallery includes sixteen additional transitions here. Flipping chevron belongs to Components #9, Morphing icons to Motion #8 and Overshoot toggle to Motion #18. Use those existing entries when a request names the effect. Use one treatment for the same action. Keep the project’s timing and adjust the suggested values below to fit. With reduced motion, keep the final state clear and skip extra movement and color cycling.
 
 ### Physics drag and drop
 
@@ -87,3 +87,39 @@ When a card expands or shrinks, start fast and slow down as it reaches its new s
 ### Dot field reveal
 
 While a photo loads, reserve its final shape and show a field of small dots that gently fade at different times. Use a few staggered groups and low contrast to avoid flashing. Hide decorative dots from screen readers. Once the image is ready, stop the dots and fade in the photo using #12. Skip the effect for cached images. On failure replace it with an error and retry action. Stop work when offscreen or removed. Use Premium animations #8 for a compact status indicator instead.
+
+### Edge glow
+
+Trace a rounded border with a soft gradient while work is pending. Keep a visible status inside the frame. Pause the glow offscreen. Stop it on completion, failure or cancellation. Keep the status visible with reduced motion. Simulate loading only in the demo. Does the status stay readable without the glow?
+
+### Arc motion
+
+Update the bag count immediately. Measure the product and bag centers, then move a decorative copy along a quadratic curve with a raised midpoint over 420ms. Shrink it on arrival. Reuse one copy for repeated adds and remove it when the flight ends. Skip the flight with reduced motion. Try repeated adds at narrow widths. Does the count match?
+
+### Squash and stretch
+
+Update the switch immediately. Translate a wrapper between logical endpoints in 220ms. Scale only the inner thumb from (1,1) through (1.28,0.78) at peak speed and (0.94,1.06) on contact back to (1,1). Keep its area nearly constant and the track and hit target fixed. On reversal, start from the current shape and soften the stretch. Skip deformation and travel with reduced motion. Reverse quickly with Space and test RTL. Does the thumb settle inside the track?
+
+### Text morph
+
+Center Save draft and Save changes in a fixed button. Keep Save mounted. Measure its position before and after the update and translate it from the old position. Crossfade only the changing words over 180ms. Cancel stale fades on repeat taps. Hide outgoing text from assistive technology. Is the active name correct even during a rapid reversal?
+
+### Staggered fan
+
+Place three labeled actions around an expandable button. Animate each from the center over 160ms with 35ms between starts. Measure all destinations before starting motion. Cancel pending animations on collapse. Keep tab order aligned with the arc. Collapse on selection or Escape and restore focus to the trigger. Can you reach each shortcut with Tab and skip all closed actions?
+
+### Genie effect
+
+Measure the postcard and launcher. Move a noninteractive copy toward the launcher over 320ms, tapering the near edge with a polygon clip while shrinking the rest. Keep the button available to reopen the original. Reverse the running animation on a second tap. Keep the original space reserved to prevent layout shifts. Does the card land on the button after resizing?
+
+### Odometer
+
+Use a labeled range input and align tabular digits by place value. Roll changed digits up on increase and down on decrease inside clipped columns over 160ms. Reuse the digit columns. During fast dragging, skip rolls and show the latest value immediately. Expose the value once through the slider. Try 19 to 20 and back, then drag quickly. Does the value stay current?
+
+### Icon to search bar
+
+Expand a rounded field from the search icon using a clipped reveal. Mirror the reveal for RTL and focus the labeled input immediately. Filter local results as the query changes. Let Escape and the close button collapse the field and return focus. Preserve the query for reopening. Can you type immediately and reach the close control on mobile?
+
+### Ring to checkbox
+
+Keep a native labeled checkbox. On change fill a decorative ring from its center, then draw the check with SVG stroke offset. On uncheck erase the mark before shrinking the fill. Preserve a visible focus ring and a native fallback for forced colors. Show the final mark immediately with reduced motion. Test Space, focus visibility and rapid changes. Is the state clear without color?

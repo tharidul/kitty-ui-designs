@@ -1,6 +1,6 @@
 ---
 name: kitty-motion
-description: Designs page transitions, scrolling effects, animated charts and hero motion. Use only when kitty-motion is requested. Example — /kitty-motion audit chart motion.
+description: Designs motion and interaction variants, page transitions, scrolling effects, animated charts and hero motion. Use only when kitty-motion is requested. Example — /kitty-motion audit chart motion.
 ---
 
 # Kitty Motion

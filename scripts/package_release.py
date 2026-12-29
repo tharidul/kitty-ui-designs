@@ -27,7 +27,7 @@ HINTS = {
 }
 
 REFERENCES = (
-    "accessibility", "components", "design-polish", "mobile-web", "motion-effects",
+    "accessibility", "catalog", "components", "design-polish", "mobile-web", "motion-effects",
     "premium-animations", "themes", "transitions", "ux-laws",
 )
 
@@ -60,7 +60,7 @@ def package(version, output, *, claude_code=False):
         "README.md", "INSTALL.md", "SECURITY.md", "index.html",
         "accessibility.html", "faq.html", "privacy.html", "assets/info.css", "assets/scrollbars.css", "sitemap.xml",
         "assets/kitty.png", "assets/og.png", "assets/paw.svg", "assets/purr.svg", "assets/roar.svg",
-        "scripts/package_release.py", "tests/test_pack.py",
+        "scripts/package_release.py", "scripts/catalog.py", "tests/test_pack.py",
     )]
     for name in NAMES:
         files.extend(Path("skills") / name / path for path in skill_files(name))

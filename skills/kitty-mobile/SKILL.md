@@ -1,6 +1,6 @@
 ---
 name: kitty-mobile
-description: Fixes mobile web keyboards, touch targets, autofill and scrolling on small screens. Use only when kitty-mobile is requested. Example — /kitty-mobile fix checkout scrolling.
+description: Fixes mobile web keyboards, touch targets, autofill and scrolling on small screens. Also implements the Bottom navigation variants in Components. Use only when kitty-mobile is requested. Example — /kitty-mobile fix checkout scrolling.
 ---
 
 # Kitty Mobile

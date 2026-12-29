@@ -1,4 +1,4 @@
-[![Kitty UI Designs — Explore 148 interactive patterns](assets/kitty.png)](https://tharidul.github.io/kitty-ui-designs/#library)
+[![Kitty UI Designs — Explore 165 interactive patterns](assets/kitty.png)](https://tharidul.github.io/kitty-ui-designs/#library)
 
 **Kitty helps your coding agent review, fix, and redesign web interfaces** using your existing framework and design system.
 
@@ -12,7 +12,7 @@ The [accessibility guide](skills/kitty/references/accessibility.md) keeps the or
 
 For security, privacy, SEO, speed and legal checks, use [Pawlice Officer](https://github.com/tharidul/pawlice-officer).
 
-## Styles & Themes
+## Themes
 
 [Browse nine interactive themes](https://tharidul.github.io/kitty-ui-designs/?category=themes#library) or read the [theme guide](skills/kitty/references/themes.md). Each style uses the same Design sprint checklist. Open a theme, tick a task and switch styles without losing your selections. Copy the prompt for your chosen theme. Each prompt applies the palette, type and surface treatment to your own interface.
 
@@ -24,25 +24,23 @@ Search the [library](https://tharidul.github.io/kitty-ui-designs/#library) for *
 
 Copy a prompt from a card or its detail view to get the same instructions. Pattern prompts include a verification step. Theme prompts apply the chosen style while preserving your content and interactions.
 
-Use the category filters and Previous or Next above or below the grid. The library shows up to 12 patterns per page.
+## Browse the library
 
-<details>
-<summary><strong>Browse all 148 patterns by category</strong></summary>
+Choose a category above or below the cards. **All** shows all 165 patterns on 125 cards. Related variants share a card. Search by title, family, ID or tag. Select a variant with the arrows or dropdown. The preview, bookmark, guidance and copy button follow that variant. Favorites are local to the browser.
 
-| Gallery | Count | Kitty reference | Patterns |
-| --- | ---: | --- | --- |
-| [UX laws](https://tharidul.github.io/kitty-ui-designs/?category=ux#library) | 24 | [Guide](skills/kitty/references/ux-laws.md) | Aesthetic-usability effect · Law of proximity · Von Restorff effect · Zeigarnik effect · Tesler's law · Law of Prägnanz · Serial position effect · Progressive disclosure · Law of common region · Goal-gradient effect · Law of similarity · Recognition over recall · Pareto principle · Occam's razor · Parkinson's law · Uniform connectedness · Paradox of the active user · Cognitive load · Default effect · Peak-end rule · Hick's law · Fitts's law · Miller's law · Jakob's law |
-| [Components](https://tharidul.github.io/kitty-ui-designs/?category=components#library) | 31 | [Guide](skills/kitty/references/components.md) | Bottom sheet · Drawer · Modal dialog · Toast notification · Mega menu · Popover · Tooltip · Hamburger menu · Accordion with flipping chevron · Stepper · Segmented control · Toggle switch · Carousel · Range slider · Chips · Breadcrumbs · Skeleton screen · Pagination · Badges · Empty state · Input field states · Field width · Input and button alignment · Storage breakdown · Profile actions · Interactive data card · Device status · Currency converter · Gift card redemption · Transaction history · Story viewer |
-| [Transitions](https://tharidul.github.io/kitty-ui-designs/?category=transitions#library) | 27 | [Guide](skills/kitty/references/transitions.md) | 3D tilt · Number pop-in · Text state swaps · Confetti burst · Gooey plus reveal · Icon swap · Success check · Avatar group hover · Card stack hover · Error state shake · Input clear with dissolve · Skeleton loader and reveal · Text reveal · Shimmer text · Organic shimmer · Dropdown menu morph · Toast open/close · Like button · Learn more hover · Checkbox check · Physics drag and drop · Hue rotation · Reasoning scroll · Stacking banners · Diagonal badge pop · Ease-out resize · Dot field reveal |
-| [Animations](https://tharidul.github.io/kitty-ui-designs/?category=animations#library) | 10 | [Guide](skills/kitty/references/premium-animations.md) | Bending photo zoom · Blurred page slide · Rim glow button · Magnetic slider · Fast-exit modal · Staggered fade-in · Traveling tooltip · Dot matrix loaders · Gap-opening reorder · Gravity dissolve |
-| [Motion](https://tharidul.github.io/kitty-ui-designs/?category=motion#library) | 20 | [Guide](skills/kitty/references/motion-effects.md) | Zoom through · Pop-in · Liquid transition · Count-up · Particles · Mask transition · Kinetic typography · Morphing icons · Parallax · Glitch · Burst · Shape transition · Typewriter · Motion trail · Flip · Liquid motion · Line draw · Overshoot toggle · Light sweep · Impact shake |
-| [Mobile](https://tharidul.github.io/kitty-ui-designs/?category=mobile#library) | 10 | [Guide](skills/kitty/references/mobile-web.md) | 16px inputs · No tap highlight · Numeric inputmode · Hover media query · OTP autofill · Overscroll contain · Email input type · No double-tap zoom · Enter key hint · Scroll snap |
-| [Polish](https://tharidul.github.io/kitty-ui-designs/?category=polish#library) | 17 | [Guide](skills/kitty/references/design-polish.md) | Fewer alignment lines · Meta tags + preview image · 24 fps or more · All shades the same hue · Buttons on one line · Eased gradients · Slashed zeros in code · Fade overlaps as a group · Highlights stick out · Use my design system · Keep the focus ring · Nothing scrolls sideways · No thin small text · Urgency in words · Full screens in svh · Tint shadows on color · Hang the quote marks |
-| [Styles & Themes](https://tharidul.github.io/kitty-ui-designs/?category=themes#library) | 9 | [Guide](skills/kitty/references/themes.md) | Soft Glassmorphism · Frosted Minimalism · Warm Pastel Glass · Dark Glassmorphism · Monochrome Minimalism · Aurora Gradients · Immersive Glass · Soft Neumorphism · Rounded Blue Minimalism |
+<!-- catalog -->
+| Category | Patterns | Cards | Sections |
+| --- | ---: | ---: | --- |
+| [UX Laws](https://tharidul.github.io/kitty-ui-designs/?category=ux#library) | 24 | 24 | Cognitive psychology · User behavior · Decision making · Usability laws |
+| [Components](https://tharidul.github.io/kitty-ui-designs/?category=components#library) | 44 | 33 | Navigation · Buttons & Actions · Forms & Inputs · Cards & Content · Overlays & Dialogs · Feedback & Status · Data Display · Commerce |
+| [Motion](https://tharidul.github.io/kitty-ui-designs/?category=motion#library) | 66 | 40 | Microinteractions · State Transitions · Entrance & Exit · Loading & Progress · Text & Numbers · Gestures & Physics · Celebrations & Reactions · Visual Effects |
+| [Polish](https://tharidul.github.io/kitty-ui-designs/?category=polish#library) | 22 | 22 | Typography · Colors & Contrast · Spacing & Layout · Touch & Scrolling · Responsive Design · Accessibility · Performance & Polish |
+| [Themes](https://tharidul.github.io/kitty-ui-designs/?category=themes#library) | 9 | 6 | Minimal · Glassmorphism · Dark · Soft & Pastel · Gradients · Neumorphism |
+<!-- /catalog -->
 
-The Transitions guide also explains three variations already counted elsewhere. The flipping chevron belongs to Accordion in Components. Morphing icons and Overshoot toggle belong to Motion.
+Choose **Components → Bottom navigation → Floating pill** or search for `p12`. Search for `mobile` across categories. Keyboard and input patterns live in **Components**, and touch and scrolling patterns live in **Polish**. The [skill catalog](skills/kitty/references/catalog.md) lists every variant and its implementation guide.
 
-</details>
+When maintaining the library, edit the pattern records, `tree` and `catalogTags` in `index.html`. Run `python3 scripts/catalog.py` to refresh this table and the skill index, then `python3 -m unittest discover -s tests` to check consistency.
 
 ## Install
 
@@ -98,11 +96,12 @@ Use `$kitty` or `/kitty` to let Kitty choose the right modules.
 <details>
 <summary><strong>Ask for a transition by name</strong></summary>
 
+- `$kitty-transitions Add squash and stretch to the night light toggle. Keep the track still.`
 - `$kitty Give the notifications toggle a slight overshoot.`
 - `/kitty-transitions Add a diagonal badge pop. Keep the bell still.`
 - `/kitty Add a dot field reveal while the cover photo loads.`
 
-Search for `named effects` in the [pattern library](https://tharidul.github.io/kitty-ui-designs/#library) to try all ten. [Read the guide](skills/kitty/references/transitions.md#named-effects), including drag physics, icon morphs and stacking banners.
+Search for `named effects` in the [pattern library](https://tharidul.github.io/kitty-ui-designs/#library) to try all 19. [Read the guide](skills/kitty/references/transitions.md#named-effects), including drag physics, icon morphs and stacking banners.
 
 </details>
 
