@@ -102,6 +102,34 @@ class PackTest(unittest.TestCase):
         for d in catalog.load()[0]:
             self.assertNotIn(rule, d["prompt"])
 
+    def test_application_prompts(self):
+        records, tree, _ = catalog.load()
+        categories = {key: slug for slug, _, _, keys in catalog.groups(tree) for key in keys}
+        rules = catalog.read("promptDefaults")
+        guide = catalog.INDEX.with_name("prompts.md").read_text(encoding="utf8")
+        self.assertEqual(guide, catalog.application_prompts())
+        self.assertEqual(set(rules["intent"]), {"ux", "motion", "polish", "themes"})
+        entries = re.findall(r"^### (\w+)\n\n(.*?)(?=^## |^### |\Z)", guide, re.M | re.S)
+        self.assertCountEqual([key for key, _ in entries],
+                              [k for k, slug in categories.items() if slug != "components"])
+        entries = dict(entries)
+        self.assertEqual(len(entries), 128)
+        for d in records:
+            key = d["key"]
+            if key not in entries:
+                continue
+            with self.subTest(key=key):
+                body = entries[key].strip()
+                self.assertEqual(body.count(rules["projectDesign"]), 1)
+                self.assertIn(rules["intent"][categories[key]], body)
+                self.assertIn(d["info"]["Check"], body)
+                self.assertIn(d["prompt"].split("\n\n", 1)[1], body)
+                self.assertNotRegex(body.lower(), r"standalone|before and after|runnable example|build it from scratch")
+        self.assertNotRegex(entries["q1"], r"Your collection|saved prints|View prints")
+        self.assertIn("shared edges", entries["q1"])
+        self.assertIn("reduced motion", entries["m18"])
+        self.assertIn("scoped design tokens", entries["s2"])
+
     def test_gallery_matches_kitty_and_readme(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
         records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
@@ -349,7 +377,7 @@ class PackTest(unittest.TestCase):
                 expected = {(Path("skills") / name / f).as_posix()
                             for name in release.NAMES for f in release.skill_files(name)}
                 self.assertIn("accessibility.html", names)
-                self.assertEqual(len(expected), 43)
+                self.assertEqual(len(expected), 44)
                 self.assertEqual({p for p in names if p.startswith("skills/")}, expected)
                 self.assertNotIn("scripts/install.py", names)
                 self.assertIsNone(archive.testzip())

@@ -13,14 +13,14 @@ NAMES = ["kitty"] + ["kitty-" + command for command in COMMANDS]
 
 # Claude Code accepts this extra field. Keep the shared SKILL.md files portable.
 HINTS = {
-    "kitty": "[module] [audit|redesign] [paw|purr|roar] [task]",
-    "kitty-ux": "[flow or form]",
+    "kitty": "[module] [paw|purr|roar] [prompt|apply|build|audit|redesign] [task]",
+    "kitty-ux": "[apply|prompt|audit] [pattern ID or name] [flow or form]",
     "kitty-components": "[build|prompt|audit] [component ID or name] [optional target]",
-    "kitty-transitions": "[control and state change]",
-    "kitty-animations": "[interaction to animate]",
-    "kitty-motion": "[page or effect]",
-    "kitty-mobile": "[screen and mobile issue]",
-    "kitty-polish": "[paw|purr|roar] [screen]",
+    "kitty-transitions": "[apply|prompt|audit] [pattern ID or name] [control and state change]",
+    "kitty-animations": "[apply|prompt|audit] [pattern ID or name] [interaction to animate]",
+    "kitty-motion": "[apply|prompt|audit] [pattern ID or name] [page or effect]",
+    "kitty-mobile": "[apply|prompt|audit] [pattern ID or name] [screen and mobile issue]",
+    "kitty-polish": "[paw|purr|roar] [apply|prompt|audit] [pattern ID or name] [screen]",
     "kitty-audit": "[module] [screen or flow]",
     "kitty-redesign": "[paw|purr|roar] [screen or flow]",
     "kitty-help": "[module]",
@@ -28,7 +28,7 @@ HINTS = {
 
 REFERENCES = (
     "accessibility", "catalog", "components", "design-polish", "mobile-web", "motion-effects",
-    "premium-animations", "themes", "transitions", "ux-laws",
+    "premium-animations", "prompts", "themes", "transitions", "ux-laws",
 )
 
 

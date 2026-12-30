@@ -89,6 +89,28 @@ def component_prompt(d, rules, checks):
     return "\n\n".join(parts)
 
 
+def application_prompts():
+    """Keep each non-component gallery prompt addressable by stable ID."""
+    records, tree, _ = load()
+    rules = read("promptDefaults")
+    by_key = {d["key"]: d for d in records}
+    lines = ["# Gallery prompts", "",
+             "Return the text under the matching ID for a prompt lookup. For component IDs use the component recipes instead.", ""]
+    previous = None
+    for slug, _, _, keys in groups(tree):
+        if slug == "components":
+            continue
+        if slug != previous:
+            lines.extend(["## " + tree[slug]["name"], ""])
+            previous = slug
+        for key in keys:
+            d = by_key[key]
+            title, body = d["prompt"].split("\n\n", 1)
+            lines.extend([f"### {key}", "", title, "", rules["intent"][slug], "",
+                          body.strip(), "", d["info"]["Check"], "", rules["projectDesign"], ""])
+    return "\n".join(lines)
+
+
 def component_recipes():
     records, tree, _ = load()
     rules, checks = read("promptDefaults"), read("navChecks")
@@ -116,6 +138,7 @@ if __name__ == "__main__":
     core.write_text(text[:start] + "\n" + rule + "\n" + text[end:], encoding="utf8")
     index, table = generate()
     INDEX.write_text(index, encoding="utf8")
+    INDEX.with_name("prompts.md").write_text(application_prompts(), encoding="utf8")
     guide = INDEX.with_name("components.md")
     intro = guide.read_text(encoding="utf8").split("## Component recipes", 1)[0]
     guide.write_text(intro.rstrip() + "\n\n" + component_recipes(), encoding="utf8")

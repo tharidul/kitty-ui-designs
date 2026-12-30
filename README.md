@@ -22,7 +22,19 @@ Try `$kitty themes apply Warm Pastel Glass to the contact drawer` or `/kitty the
 
 Search the [library](https://tharidul.github.io/kitty-ui-designs/#library) for **Gift card redemption**, **Input field states** or **Hick's law**. Switch between Before and After, then try the improved design. Copy the prompt from the card or open its title to read it first.
 
-Copy a prompt from a card or its detail view to get the same instructions. Every prompt and Kitty implementation command prioritizes applicable project instructions such as `AGENTS.md`, then design guidance such as `DESIGN.md` and theme tokens, then existing components and global styles (`globals.css` or `global.css`). Example styling fills gaps. Pattern prompts include a verification step. Theme prompts apply the chosen style while preserving your content and interactions.
+Copy a prompt from a card or its detail view, or use `$kitty prompt <ID>` to get the same instructions without editing files.
+
+| Category | What Kitty does | Example |
+| --- | --- | --- |
+| UX Laws | Apply a principle to friction in an existing flow | `$kitty-ux apply u2 checkout` |
+| Components | Build one reusable, interactive component | `$kitty-components build c58` |
+| Motion | Animate the target’s actual state change | `$kitty-motion apply m18 settings switch` |
+| Polish | Fix the specific issue in the current UI | `$kitty-polish apply q1 checkout` |
+| Themes | Restyle existing surfaces without changing behavior | `$kitty themes apply s2 dashboard` |
+
+Use `$kitty-polish prompt q1` for the alignment instructions alone. Use `$kitty-polish audit q1 checkout` for a read-only check.
+
+Every prompt and Kitty implementation command prioritizes applicable project instructions such as `AGENTS.md`, then design guidance such as `DESIGN.md` and theme tokens, then existing components and global styles (`globals.css` or `global.css`). Example styling fills gaps. Pattern prompts include a verification step. Theme prompts apply the chosen style while preserving your content and interactions.
 
 ## Browse the library
 

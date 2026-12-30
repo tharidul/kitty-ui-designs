@@ -70,13 +70,13 @@ Find the heading by ID or title. For a prompt request return only the text below
 
 `$kitty-components build c25` · `/kitty-components build c25`
 
-Build one reusable UI component called “Profile actions”.
+Build a reusable “Profile actions” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show an avatar with initials fallback, name and availability. Offer labeled Message and Details actions. Open an editable local draft or show the contact’s role and time zone. Retain the draft when switching. Never send anything from the demo. Respect privacy settings and keep a text fallback for missing photos.
 
 Use a 48px circular avatar beside two lines of identity text. Put actions below with an 8px gap and allow long names to wrap.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -84,7 +84,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c11` · `/kitty-components build c11`
 
-Build one reusable UI component called “Segmented control”.
+Build a reusable “Segmented control” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Group Day, Week and Month in one rounded track. Start with Day active and give the selected segment a distinct filled background. Selecting another option updates the time view and clears the previous selection. Keep exactly one selected, expose it to screen readers and support arrow keys. Update the visits total and bar chart together.
 
@@ -92,7 +92,7 @@ Inset three equal segments by 4px in a track with 12px corners. Reserve 68px for
 
 Check the interaction. Can you use the arrow keys? Only one choice should be active.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -100,7 +100,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c15` · `/kitty-components build c15`
 
-Build one reusable UI component called “Chips”.
+Build a reusable “Chips” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show Art, Travel and Food as separate rounded buttons, with Art active initially. Each click or keyboard activation independently toggles one filter. Allow several or none, keep the chips visible when off, expose their pressed state and update matching results without moving focus.
 
@@ -108,7 +108,7 @@ Space chips 8px apart, wrap whole chips on narrow screens and reserve room for t
 
 Check the interaction. Can people tell which filters are on? Give each remove button the name of its filter.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -116,7 +116,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c32` · `/kitty-components build c32`
 
-Build one reusable UI component called “Primary button”.
+Build a reusable “Primary button” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show a draft titled Coastal walks and a single high-contrast Publish button. Replace the draft status with Published and offer Undo on success.
 
@@ -128,7 +128,7 @@ Von Restorff effect — Give the single next action the strongest contrast so it
 
 Check the interaction. Prevent repeat publication and restore the draft on Undo.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -136,7 +136,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c33` · `/kitty-components build c33`
 
-Build one reusable UI component called “Secondary button”.
+Build a reusable “Secondary button” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Pair a quiet Preview button with a dark Publish button for a newsletter. Preview toggles a sample excerpt in place. Publishing updates the issue status and offers Undo.
 
@@ -148,7 +148,7 @@ Law of proximity — Keep Preview beside Publish so it is clear that both affect
 
 Check the interaction. Keep the preview independent of publication.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -156,7 +156,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c34` · `/kitty-components build c34`
 
-Build one reusable UI component called “Ghost button”.
+Build a reusable “Ghost button” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show an order total and a low-emphasis Show details button with a chevron. Expand an itemized price and delivery breakdown. Rotate the chevron and change the label on disclosure.
 
@@ -168,7 +168,7 @@ Progressive disclosure — Keep the itemized charges tucked away until someone r
 
 Check the interaction. Expose expanded state and make the whole label clickable.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -176,7 +176,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c35` · `/kitty-components build c35`
 
-Build one reusable UI component called “Destructive button”.
+Build a reusable “Destructive button” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show a named draft and red Delete action. Ask for explicit confirmation with Cancel first. Remove only the local sample and offer Undo.
 
@@ -188,7 +188,7 @@ Jakob's law — Offer a clear Cancel action and an immediate Undo so a quick cli
 
 Check the interaction. Cancel must preserve the draft and focus must follow each step.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -196,7 +196,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c36` · `/kitty-components build c36`
 
-Build one reusable UI component called “Icon button”.
+Build a reusable “Icon button” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Pair a print thumbnail with a bookmark button. Toggle saved status, fill the icon and update aria-pressed. Give the button a stable accessible name.
 
@@ -208,7 +208,7 @@ Fitts's law — Give the small bookmark icon a generous hit area.
 
 Check the interaction. Make the target at least 44px and show state beyond color.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -216,7 +216,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c37` · `/kitty-components build c37`
 
-Build one reusable UI component called “Loading button”.
+Build a reusable “Loading button” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Create a Save changes button with a stable width. Simulate a short local save, show a spinner with Saving, then a check and Saved. Offer a way to repeat the example.
 
@@ -228,7 +228,7 @@ Law of similarity — Keep the button in place as its label changes so people re
 
 Check the interaction. Block duplicate submissions and announce completion.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -236,7 +236,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c38` · `/kitty-components build c38`
 
-Build one reusable UI component called “Split button”.
+Build a reusable “Split button” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Use a joined Export PNG button and a separately named chevron. List PNG, JPG and SVG in an anchored format picker. Change the default and show the chosen format in a simulated export receipt.
 
@@ -248,7 +248,7 @@ Hick's law — Make the frequent export action available in one click and put al
 
 Check the interaction. Keep the two targets distinct, with Escape dismissal and focus return.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -256,13 +256,13 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c21` · `/kitty-components build c21`
 
-Build one reusable UI component called “Input field states”.
+Build a reusable “Input field states” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Place Email above a 48px field with a mail icon, 16px text and a receipt hint. Support empty, focused, filled, error, success and disabled states. Check on blur or submit. For a missing @, say “Add an @ to your email.” Link feedback to the input and announce changes. Offer a saved email option that disables editing until unchecked. Preserve the address on errors and explain why a field is locked.
 
 Leave 6px between label and field. Keep the icon inside the shared outline, with one reserved line below for hint or error text.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -270,7 +270,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c39` · `/kitty-components build c39`
 
-Build one reusable UI component called “Text input”.
+Build a reusable “Text input” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build a labeled Display name field with a 24-character limit, live remaining count and Save action. Reject blank names inline and show the saved value.
 
@@ -282,7 +282,7 @@ Law of proximity — Keep the limit and correction beside the name being edited.
 
 Check the interaction. Keep the label visible, associate feedback and support Enter.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -290,7 +290,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c40` · `/kitty-components build c40`
 
-Build one reusable UI component called “Password input”.
+Build a reusable “Password input” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Create a masked demo field with an eye button that reveals or hides the value without moving the caret. Show whether the example reaches eight characters. Use only dummy input and never store or transmit it.
 
@@ -302,7 +302,7 @@ Jakob's law — Place the familiar reveal button at the end of the password fiel
 
 Check the interaction. Show a clear toggle name and preserve the value.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -310,7 +310,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c41` · `/kitty-components build c41`
 
-Build one reusable UI component called “Search input”.
+Build a reusable “Search input” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Filter a list of three print titles as the user types. Include a labeled clear button, no-results feedback and a persistent Search prints label.
 
@@ -322,7 +322,7 @@ Recognition over recall — Show matching titles as people type so they can reco
 
 Check the interaction. Clear restores all results and returns focus to the input.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -330,7 +330,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c42` · `/kitty-components build c42`
 
-Build one reusable UI component called “Textarea”.
+Build a reusable “Textarea” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Provide a labeled multiline Bio field with an example, an 80-character limit and a remaining counter. Preserve line breaks and allow vertical resizing.
 
@@ -342,7 +342,7 @@ Goal-gradient effect — Show how much space remains while the author writes.
 
 Check the interaction. Typing and pasting must update the same counter.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -350,7 +350,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c43` · `/kitty-components build c43`
 
-Build one reusable UI component called “Verification code input”.
+Build a reusable “Verification code input” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Use one labeled six-digit text input with numeric keyboard hints, one-time-code autofill and spaced digits. Include a visible sample code starting with zero and local Verify feedback.
 
@@ -362,7 +362,7 @@ Law of common region — Keep all six digits inside one boundary so users can pa
 
 Check the interaction. Handle a full paste, non-digits, incomplete codes and leading zeros.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -370,7 +370,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c44` · `/kitty-components build c44`
 
-Build one reusable UI component called “Phone input”.
+Build a reusable “Phone input” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Put a calling-code picker beside a telephone input. Show a formatted preview using the chosen prefix. Allow punctuation and preserve the typed number when switching countries.
 
@@ -382,7 +382,7 @@ Law of proximity — Keep the prefix and local number together so their relation
 
 Check the interaction. Label both controls and keep leading zeros.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -390,7 +390,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c45` · `/kitty-components build c45`
 
-Build one reusable UI component called “Number input”.
+Build a reusable “Number input” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build a Seats field with an editable integer and large minus and plus buttons. Accept one to ten seats, show the updated total at $12 per seat and explain invalid entries.
 
@@ -402,7 +402,7 @@ Fitts's law — Give the step controls large targets on either side of the numbe
 
 Check the interaction. Disable stepping beyond either bound and handle empty values.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -410,7 +410,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c10` · `/kitty-components build c10`
 
-Build one reusable UI component called “Stepper”.
+Build a reusable “Stepper” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Put a large minus button, a centered count starting at 1 and a plus button in one compact row. Change by one per activation and stop at zero or the product's limits. Name the buttons Subtract and Add. Announce the new count, keep the layout stable at two digits and support rapid taps and keyboard use. Update the subtotal for a $32 tote and disable unavailable steps at 0 and 99.
 
@@ -418,7 +418,7 @@ Use two equal 44px controls around a fixed-width tabular count. Keep both contro
 
 Check the interaction. Can people tell the current value and limits? Disable a button when it can’t change the value.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -426,7 +426,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c12` · `/kitty-components build c12`
 
-Build one reusable UI component called “Toggle switch”.
+Build a reusable “Toggle switch” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Place a pill switch beside Notifications. Start off in the sample. Clicking the label or pressing Space should slide the thumb across over 250ms and change the track color. Expose the on or off state, save immediately and restore the prior value with an error if saving fails.
 
@@ -434,7 +434,7 @@ Keep the label and switch on opposite sides of one tappable row. Give the thumb 
 
 Check the interaction. Does the setting change right away while the label stays the same?
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -442,7 +442,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c14` · `/kitty-components build c14`
 
-Build one reusable UI component called “Range slider”.
+Build a reusable “Range slider” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Stack two labeled sliders from 0 to 100 below a shared “25 – 75” readout. Start at 25 and 75. Update both displayed values during input and prevent either limit from crossing the other. Support precise arrow-key changes and touch dragging. Keep the lower and upper controls clearly distinguished. Show the number of matching products or a hint to widen the range.
 
@@ -450,7 +450,7 @@ Give each thumb a separate 44px interaction row. Align the track endpoints and u
 
 Check the interaction. Label both ends and check that the minimum can’t go above the maximum.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -458,7 +458,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c46` · `/kitty-components build c46`
 
-Build one reusable UI component called “Checkbox”.
+Build a reusable “Checkbox” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Create a native checkbox group for email updates with News, Releases and Events. Add a Select all control that shows a mixed state for partial selections.
 
@@ -470,7 +470,7 @@ Jakob's law — Use square checkboxes to show that several topics can be selecte
 
 Check the interaction. Test Space, label clicks and the indeterminate state.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -478,7 +478,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c47` · `/kitty-components build c47`
 
-Build one reusable UI component called “Radio group”.
+Build a reusable “Radio group” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Use a fieldset with two full-width labeled radio rows. Let Standard and Express update the displayed delivery price.
 
@@ -490,7 +490,7 @@ Law of common region — Keep both delivery methods under a single legend to sig
 
 Check the interaction. Keep exactly one choice selected and allow arrow keys.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -498,7 +498,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c48` · `/kitty-components build c48`
 
-Build one reusable UI component called “Select”.
+Build a reusable “Select” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Use a labeled Delivery day select with three weekdays and a clearly marked current value. Use an anchored dropdown, preserve native fallback and confirm the scheduled day below.
 
@@ -510,7 +510,7 @@ Recognition over recall — Display the selected day when the list is closed.
 
 Check the interaction. Support typeahead, arrows, Escape and keyboard selection.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -518,7 +518,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c49` · `/kitty-components build c49`
 
-Build one reusable UI component called “Multiselect”.
+Build a reusable “Multiselect” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build a Topics dropdown containing three independent checkboxes. Reflect choices in the trigger and keep it open for multiple selections. Include Done.
 
@@ -530,7 +530,7 @@ Progressive disclosure — Reveal the full checklist on demand while keeping the
 
 Check the interaction. Retain choices on dismissal and allow keyboard toggling.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -538,7 +538,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c50` · `/kitty-components build c50`
 
-Build one reusable UI component called “Combobox”.
+Build a reusable “Combobox” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build an editable City combobox filtering local suggestions. Keep focus in the field, highlight the active result, support arrows and Enter, and show an empty state.
 
@@ -550,7 +550,7 @@ Hick's law — Narrow the list with each keystroke to reduce the number of citie
 
 Check the interaction. Test pointer choice, Escape, Tab and accessible active option announcements.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -558,7 +558,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c51` · `/kitty-components build c51`
 
-Build one reusable UI component called “Slider”.
+Build a reusable “Slider” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Connect a labeled native range input to a live zoom percentage and cropped landscape preview. Offer 100 to 180 percent in 5 percent steps.
 
@@ -570,7 +570,7 @@ Fitts's law — Make the full track draggable with enough vertical space for a f
 
 Check the interaction. Arrow keys must change both preview and readout.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -578,7 +578,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build p11` · `/kitty-components build p11`
 
-Build one reusable UI component called “Bottom navigation — Minimal clean”.
+Build a reusable “Bottom navigation — Minimal clean” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build mobile bottom navigation. A full-width white bar with a fine divider. Stack each outline icon above a short label. Use blue, a heavier stroke and bold text for the current destination.
 
@@ -590,7 +590,7 @@ Use 3–5 primary destinations in a named navigation landmark. Mark the current 
 
 Check the interaction. Can you identify the current page without color?
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -598,7 +598,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build p12` · `/kitty-components build p12`
 
-Build one reusable UI component called “Bottom navigation — Floating pill”.
+Build a reusable “Bottom navigation — Floating pill” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build mobile bottom navigation. A white capsule floats above the bottom edge. Inset the capsule on both sides. Use a soft shadow and reserve space for the bar, its gap and the safe area.
 
@@ -610,7 +610,7 @@ Use 3–5 primary destinations in a named navigation landmark. Mark the current 
 
 Check the interaction. Scroll to the end. Is the final action fully reachable?
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -618,7 +618,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build p13` · `/kitty-components build p13`
 
-Build one reusable UI component called “Bottom navigation — Pill highlight”.
+Build a reusable “Bottom navigation — Pill highlight” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build mobile bottom navigation. A soft blue shape surrounds the active icon and label. Keep equal columns and move the tint to the current item. Pair it with a heavier label and icon.
 
@@ -630,7 +630,7 @@ Use 3–5 primary destinations in a named navigation landmark. Mark the current 
 
 Check the interaction. Do labels stay still during rapid changes?
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -638,7 +638,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build p14` · `/kitty-components build p14`
 
-Build one reusable UI component called “Bottom navigation — Center action button”.
+Build a reusable “Bottom navigation — Center action button” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build mobile bottom navigation. Tap the raised plus to see quick actions for the current page. Place a named Create button between two pairs of links. Open a compact group of labeled actions above the bar. Offer Add print, New album and Save pair in the gallery demo. Only open a picker after Add print. Keep the current page selected and return focus to the plus on dismissal. Support a second tap and Escape.
 
@@ -650,7 +650,7 @@ Use 3–5 primary destinations in a named navigation landmark. Mark the current 
 
 Check the interaction. Can you choose an action or close the options without changing pages or opening the keyboard?
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -658,7 +658,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build p15` · `/kitty-components build p15`
 
-Build one reusable UI component called “Bottom navigation — Glassmorphism”.
+Build a reusable “Bottom navigation — Glassmorphism” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build mobile bottom navigation. A translucent capsule lets soft background color through. Use a light tinted surface, a thin highlight and localized backdrop blur. Provide an opaque fallback for unsupported blur or reduced transparency.
 
@@ -670,7 +670,7 @@ Use 3–5 primary destinations in a named navigation landmark. Mark the current 
 
 Check the interaction. Check contrast against both light and dark content with blur off.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -678,7 +678,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build p16` · `/kitty-components build p16`
 
-Build one reusable UI component called “Bottom navigation — Tab indicator”.
+Build a reusable “Bottom navigation — Tab indicator” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build mobile bottom navigation. A short blue line follows the current destination. Center a thin marker above the current icon. Reserve its space and mirror its position in RTL. Skip movement with reduced motion.
 
@@ -690,7 +690,7 @@ Use 3–5 primary destinations in a named navigation landmark. Mark the current 
 
 Check the interaction. Does the marker stay centered after resizing or reversing direction?
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -698,7 +698,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build p17` · `/kitty-components build p17`
 
-Build one reusable UI component called “Bottom navigation — iOS dock”.
+Build a reusable “Bottom navigation — iOS dock” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build mobile bottom navigation. A softly rounded translucent dock groups the destinations. Use a pale neutral tint, continuous rounded corners and a subtle border. Keep clear of the gesture area and fall back to a solid surface.
 
@@ -710,7 +710,7 @@ Use 3–5 primary destinations in a named navigation landmark. Mark the current 
 
 Check the interaction. Check home indicator clearance in portrait and landscape.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -718,7 +718,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build p18` · `/kitty-components build p18`
 
-Build one reusable UI component called “Bottom navigation — Dark + expanding label”.
+Build a reusable “Bottom navigation — Dark + expanding label” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build mobile bottom navigation. A white capsule expands to reveal the selected label on a dark bar. Keep accessible names on every item. Reveal the current label beside its icon. Stack labels below icons when space is tight. Keep focus visible and respect reduced motion.
 
@@ -730,7 +730,7 @@ Use 3–5 primary destinations in a named navigation landmark. Mark the current 
 
 Check the interaction. Try every destination with a keyboard and check the longest label at narrow widths.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -738,7 +738,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c5` · `/kitty-components build c5`
 
-Build one reusable UI component called “Mega menu”.
+Build a reusable “Mega menu” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Open a wide floating navigation panel beneath Shop collections. Lay out Home, Accessories and Paper as three columns with three destinations each. Add an illustrated New arrivals link in a fourth column. Reflow into two columns on phones and keep every destination reachable. Support keyboard navigation, Escape and outside dismissal. On selection show the collection, a product and its price, then restore focus.
 
@@ -746,7 +746,7 @@ Use a panel up to 790px wide with three aligned link columns and a distinct feat
 
 Check the interaction. Can you reach every group by keyboard and return to the menu button with Escape?
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -754,7 +754,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c8` · `/kitty-components build c8`
 
-Build one reusable UI component called “Hamburger menu”.
+Build a reusable “Hamburger menu” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Open a full-height navigation panel from the right with prominent Work, About and Contact links and a labeled close button. Show the selected page content and return focus to the menu trigger on dismissal. Support Escape and outside clicks.
 
@@ -762,7 +762,7 @@ Use a full-height side panel with a separate close control and generously spaced
 
 Check the interaction. Can a screen reader tell if the menu is open? Keep key links visible when space allows.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -770,7 +770,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c16` · `/kitty-components build c16`
 
-Build one reusable UI component called “Breadcrumbs”.
+Build a reusable “Breadcrumbs” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show Shop, Bags and Totes in order with small decorative chevrons. Show only the path to the current level. Offer child collections below it and show the product at the final level. Make each level navigable, update the summary and current page marker together and preserve keyboard access and readable labels on narrow screens.
 
@@ -778,7 +778,7 @@ Align separators to the text baseline. Wrap at path boundaries and visually dist
 
 Check the interaction. Mark the current page and test that each link leads to the right section.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -786,7 +786,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c18` · `/kitty-components build c18`
 
-Build one reusable UI component called “Pagination”.
+Build a reusable “Pagination” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show Invoices, “Showing 1–10 of 40” and four numbered buttons. Start on page one, mark only the current page and replace the visible invoices and range on selection. Use ten items per page, handle partial and empty pages, retain filters and announce the updated range.
 
@@ -794,7 +794,7 @@ Place the invoice range above four evenly spaced 44px controls. Use a filled cur
 
 Check the interaction. Can you tell which page you’re on? Do filters stay in place when you switch pages?
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -802,7 +802,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c52` · `/kitty-components build c52`
 
-Build one reusable UI component called “Tabs”.
+Build a reusable “Tabs” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build Overview, Files and Notes tabs for one project. Underline the selected tab and show only its associated panel. Use linked tab and tabpanel roles with roving focus.
 
@@ -814,7 +814,7 @@ Law of proximity — Place the selected tab directly above its content.
 
 Check the interaction. Support arrows, Home and End without losing focus.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -822,7 +822,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c53` · `/kitty-components build c53`
 
-Build one reusable UI component called “Navigation bar”.
+Build a reusable “Navigation bar” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Place Home, Prints and Studio links in a horizontal navigation landmark. Change the sample page on selection and mark the current destination visually and with aria-current.
 
@@ -834,7 +834,7 @@ Jakob's law — Keep the navigation in a fixed position within the preview as pa
 
 Check the interaction. Keep navigation visible while content changes.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -842,7 +842,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c54` · `/kitty-components build c54`
 
-Build one reusable UI component called “Sidebar”.
+Build a reusable “Sidebar” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Create a compact vertical navigation rail beside a workspace preview. Use named icons for Projects, Files and Team. Show the active item and update its adjacent content.
 
@@ -854,7 +854,7 @@ Law of common region — Group the destinations in a persistent rail beside the 
 
 Check the interaction. Expose the current page and provide keyboard focus.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -862,7 +862,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c4` · `/kitty-components build c4`
 
-Build one reusable UI component called “Toast notification”.
+Build a reusable “Toast notification” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Add a Weekly digest card with Subscribe. On success show a compact floating message with a check icon, “Subscribed” and a labeled close button. Fade and slide up 15px over 350ms, then reverse in 180ms after about three seconds or on dismissal. Replace duplicates, pause while focused or hovered and announce politely without moving focus.
 
@@ -870,7 +870,7 @@ Float the charcoal toast 24px above the bottom safe area with 12px corners. Keep
 
 Check the interaction. Can a screen reader announce the message while you keep typing? Keep important errors visible.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -878,7 +878,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c17` · `/kitty-components build c17`
 
-Build one reusable UI component called “Skeleton screen”.
+Build a reusable “Skeleton screen” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show an avatar, name and team above Reload profile. While loading, keep the row's exact footprint and replace its contents with a softly rounded placeholder and a slow light sweep. Mark the row busy and prevent repeat requests. Restore the profile with a short fade or show a retry action on failure. Use a simulated delay only in the standalone example.
 
@@ -886,7 +886,7 @@ Match the placeholder circle and both text bars to the loaded avatar and baselin
 
 Check the interaction. Does the page stay still when loading ends? Screen readers should skip the shapes.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -894,7 +894,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c19` · `/kitty-components build c19`
 
-Build one reusable UI component called “Badges”.
+Build a reusable “Badges” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Put a compact count badge beside Notifications with a bell and a readable summary such as Three unread. Let users mark individual messages read. Mark all as read hides the badge, changes the summary to All caught up and offers Undo. Restore the previous count on undo. Keep the summary and accessible count synchronized.
 
@@ -902,7 +902,7 @@ Keep the badge snug beside its label. Use tabular digits and horizontal padding 
 
 Check the interaction. Can people tell what the number means without seeing its color?
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -910,7 +910,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c20` · `/kitty-components build c20`
 
-Build one reusable UI component called “Empty state”.
+Build a reusable “Empty state” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show an open folder icon, “No projects yet”, a short invitation and Create project. Ask for a project name in a dialog, defaulting to Untitled project. After creation replace the empty view with a folder row showing the chosen name, a creation time and a Remove action. Return to the empty state when the final item is removed. Preserve real deletion safeguards and move focus to the next usable action.
 
@@ -918,7 +918,7 @@ Center the folder above the title and supporting line. Leave 12px before the act
 
 Check the interaction. Offer Create project for a new workspace or Clear filters for a search with no matches.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -926,13 +926,13 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c27` · `/kitty-components build c27`
 
-Build one reusable UI component called “Device status”.
+Build a reusable “Device status” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show a coffee machine with water in ml and beans in grams, two labeled meters and a Brew button. Simulate a cup using 150 ml and 15 g. Show brewing, completion and refill states. Use local fixtures and never contact a real device. Prevent repeated starts and explain how to recover when supplies run out.
 
 Use a dark surface with high-contrast labels and aligned values above two equal-width meters. Leave clear space between the second meter and Brew.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -940,7 +940,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c55` · `/kitty-components build c55`
 
-Build one reusable UI component called “Inline alert”.
+Build a reusable “Inline alert” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show a local sync warning with a short explanation and Retry. Replace it with a success confirmation and allow replay.
 
@@ -952,7 +952,7 @@ Law of proximity — Keep the retry action next to the explanation of the proble
 
 Check the interaction. Use words and an icon for each state and announce the result.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -960,7 +960,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c56` · `/kitty-components build c56`
 
-Build one reusable UI component called “Progress bar”.
+Build a reusable “Progress bar” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Create a labeled progress element for exporting four prints. Advance a local simulation in steps, show the count and support pause, resume and replay.
 
@@ -972,7 +972,7 @@ Goal-gradient effect — Show the number of completed prints so the remaining wo
 
 Check the interaction. Keep the visible count and accessible progress value in sync.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -980,7 +980,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c57` · `/kitty-components build c57`
 
-Build one reusable UI component called “Loading spinner”.
+Build a reusable “Loading spinner” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Use a Load preview control to simulate a short wait with an indeterminate spinner and text. Replace it with the print and support reloading.
 
@@ -992,7 +992,7 @@ Aesthetic-usability effect — Pair the moving indicator with a steady text labe
 
 Check the interaction. Show a static status with reduced motion and prevent repeat loads.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1000,7 +1000,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c1` · `/kitty-components build c1`
 
-Build one reusable UI component called “Bottom sheet”.
+Build a reusable “Bottom sheet” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show a Studio tee card with price, material and Choose size. Slide a rounded sheet up from the bottom over a dim backdrop in 280ms. Include a close button, heading, helper text, XS through XL radios with M selected, Cancel and Add to bag. Slide out in 150ms. On success show the chosen size and Undo. Keep focus inside, support Escape and outside dismissal, restore focus, lock background scrolling and respect safe areas.
 
@@ -1008,7 +1008,7 @@ Constrain the sheet to 410px, round its top corners to 22px and leave room for t
 
 Check the interaction. Can you close it with a button? When you scroll inside, does the page behind it stay still?
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1016,7 +1016,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c2` · `/kitty-components build c2`
 
-Build one reusable UI component called “Drawer”.
+Build a reusable “Drawer” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show a bag summary with item count, total and View bag. Slide a full-height panel in from the right over a dim backdrop in 280ms and out in 150ms. Include a heading, item thumbnail, name, variant, price, close button, Cancel and Save for later. On success show confirmation and Undo. Allow scrolling inside, contain focus, support Escape and backdrop dismissal and return focus when closed.
 
@@ -1024,7 +1024,7 @@ Anchor the drawer to the trailing edge at full viewport height. Give bag rows 20
 
 Check the interaction. Press Escape. Does focus return to the button that opened it? If the drawer blocks the page, check that the page stays still.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1032,7 +1032,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c3` · `/kitty-components build c3`
 
-Build one reusable UI component called “Modal dialog”.
+Build a reusable “Modal dialog” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show a draft card with title, page count and Publish draft. Open a centered rounded modal with a close button, “Publish your draft?”, the document name and who will see it. Focus Cancel first and offer Publish. Dim the background, contain focus and scrolling, and support Escape and outside dismissal. On success show Draft published and Undo. On cancel return focus without changing the draft.
 
@@ -1040,7 +1040,7 @@ Center a dialog up to 410px wide. Use a 23px heading, a short summary and a sepa
 
 Check the interaction. Give it a clear title. Tab should stay inside until you close it, then focus should return to the opener.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1048,7 +1048,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c6` · `/kitty-components build c6`
 
-Build one reusable UI component called “Popover”.
+Build a reusable “Popover” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Place a clock icon and chevron beside Remind me. Open a compact anchored list below it with In 10 minutes, This evening and Tomorrow. Slide in gently over 190ms. On selection set the reminder, show the chosen time on the trigger and close. Allow Escape and outside dismissal without changing the choice. Keep the list in view.
 
@@ -1056,7 +1056,7 @@ Leave 8px between trigger and panel. Use at least 44px per option and flip the p
 
 Check the interaction. Try clicking outside and pressing Escape. Make sure the panel fits near screen edges.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1064,7 +1064,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c7` · `/kitty-components build c7`
 
-Build one reusable UI component called “Tooltip”.
+Build a reusable “Tooltip” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Use a round bookmark icon button. On hover or keyboard focus fade in a small dark “Save article” tooltip above it over 120ms. Activating toggles the bookmark and changes the hint to Saved. Keep an accessible button name and pressed state, allow Escape to hide the hint and make the action clear on touch.
 
@@ -1072,7 +1072,7 @@ Center the short dark label above the round control with a small gap. Keep the l
 
 Check the interaction. Can you see the hint with Tab? Keep essential instructions visible without it.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1080,7 +1080,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c58` · `/kitty-components build c58`
 
-Build one reusable UI component called “Context menu”.
+Build a reusable “Context menu” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Offer a visible More actions control and right-click on a named sample file. Open an anchored menu with Rename and Duplicate. Show an editable name or the duplicate locally.
 
@@ -1092,7 +1092,7 @@ Recognition over recall — Expose the same file actions through a visible butto
 
 Check the interaction. Support keyboard opening, arrow navigation, Escape and focus return.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1100,13 +1100,13 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c24` · `/kitty-components build c24`
 
-Build one reusable UI component called “Storage breakdown”.
+Build a reusable “Storage breakdown” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show 80 of 100 GB used. Draw a segmented horizontal meter for Photos 48 GB, Video 24 GB and Docs 8 GB. Keep the remaining 20 GB visible. Select a labeled category to show its size and file count, with a clear selected state. Make the values readable without color and include free space in the scale.
 
 Use an 11px rounded meter with proportional segments and a label for each. Align amounts along the trailing edge of the legend.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1114,13 +1114,13 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c30` · `/kitty-components build c30`
 
-Build one reusable UI component called “Transaction history”.
+Build a reusable “Transaction history” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show recent activity as rows with a plain merchant name above the date and a right-aligned signed currency amount. Show two purchases of $14.10 and $22.50 and a $100 credit. Let people expand the list and collapse it again. Use tabular digits. Keep dates and amounts clear without color. Preserve tables where column comparison matters.
 
 Pair each merchant with a muted date underneath. Allow the name to wrap and keep signed tabular amounts right-aligned on one line.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1128,7 +1128,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c59` · `/kitty-components build c59`
 
-Build one reusable UI component called “Sortable table”.
+Build a reusable “Sortable table” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Use a semantic table with three print names and sales. Make both column headers buttons. Sort text alphabetically and quantities numerically with a visible direction marker.
 
@@ -1140,7 +1140,7 @@ Law of similarity — Align values of the same kind so readers can scan down a c
 
 Check the interaction. Set aria-sort on the active column only.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1148,7 +1148,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c60` · `/kitty-components build c60`
 
-Build one reusable UI component called “Avatar”.
+Build a reusable “Avatar” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show a landscape avatar alongside the account name and a status dot with a text equivalent. Offer an initials fallback and a way to restore the image.
 
@@ -1160,7 +1160,7 @@ Recognition over recall — Keep the account name next to both the photo and the
 
 Check the interaction. Keep the name available with either representation.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1168,7 +1168,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c61` · `/kitty-components build c61`
 
-Build one reusable UI component called “List”.
+Build a reusable “List” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Use a semantic list of three project tasks. Each row toggles completion using a labeled checkbox. Update the completed count and strike through completed titles.
 
@@ -1180,7 +1180,7 @@ Law of proximity — Keep each checkbox and its title in one tappable row.
 
 Check the interaction. Keep rows stable when a task is completed.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1188,7 +1188,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c62` · `/kitty-components build c62`
 
-Build one reusable UI component called “Date picker”.
+Build a reusable “Date picker” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Pair a labeled native date control with a localized written date and a Today shortcut. Keep the selected day in local time.
 
@@ -1200,7 +1200,7 @@ Jakob's law — Use the platform calendar so people can use familiar date contro
 
 Check the interaction. Clear the field and check the empty state without shifting dates.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1208,7 +1208,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c63` · `/kitty-components build c63`
 
-Build one reusable UI component called “Time picker”.
+Build a reusable “Time picker” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Create a labeled native time control with a live local time summary and a shortcut to add 15 minutes.
 
@@ -1220,7 +1220,7 @@ Jakob's law — Use the platform clock and its local time conventions.
 
 Check the interaction. Handle midnight rollover and blank input.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1228,7 +1228,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c64` · `/kitty-components build c64`
 
-Build one reusable UI component called “Color picker”.
+Build a reusable “Color picker” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Pair a native color control with an editable hexadecimal value and a matching swatch. Show an inline correction for invalid values.
 
@@ -1240,7 +1240,7 @@ Aesthetic-usability effect — Keep a large preview in sync with both ways of en
 
 Check the interaction. Keep the last valid color visible during edits.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1248,7 +1248,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c65` · `/kitty-components build c65`
 
-Build one reusable UI component called “Date range picker”.
+Build a reusable “Date range picker” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show two labeled date controls and calculate the number of nights between them. Require an end after the start and report invalid ranges inline.
 
@@ -1260,7 +1260,7 @@ Law of proximity — Keep the two dates together and show their duration immedia
 
 Check the interaction. Check missing dates, reversed dates and daylight-saving boundaries.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1268,7 +1268,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c66` · `/kitty-components build c66`
 
-Build one reusable UI component called “File upload”.
+Build a reusable “File upload” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build an accessible file chooser for one PNG or JPEG up to 5 MB. Allow drop or browse, show name and size, and offer Remove. Keep the preview local and send nothing.
 
@@ -1280,7 +1280,7 @@ Progressive disclosure — Show file details and removal only after a valid sele
 
 Check the interaction. Reject unsupported or oversized files and allow reselection.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1288,13 +1288,13 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c26` · `/kitty-components build c26`
 
-Build one reusable UI component called “Interactive data card”.
+Build a reusable “Interactive data card” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Pair a flat ring chart with March spending of $800. Let people select Rent $480, Food $200 or Travel $120 to see its percentage and amount. Keep the total in view, highlight the chosen segment and announce the new value. Make the numbers add up and expose the same values without a chart.
 
 Align a 65px ring with the spending total. Keep category names and amounts in stable columns while the selected segment changes.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1302,7 +1302,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c9` · `/kitty-components build c9`
 
-Build one reusable UI component called “Accordion with flipping chevron”.
+Build a reusable “Accordion with flipping chevron” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Put a truck icon, Delivery times and a downward chevron in one heading button. Reveal shipping and tracking details below it. Turn the chevron 180 degrees as the panel opens over 220ms. Reverse both together on close, even halfway through. Drive the panel and arrow from one expanded state. Support Enter and Space, keep focus on the heading and keep collapsed content out of the tab order.
 
@@ -1310,7 +1310,7 @@ Align the truck, heading and trailing chevron on one row. Indent the answer to t
 
 Check the interaction. Can you open and close it with Enter or Space? Does a screen reader announce the change?
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1318,7 +1318,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c13` · `/kitty-components build c13`
 
-Build one reusable UI component called “Carousel”.
+Build a reusable “Carousel” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show one landscape print between labeled previous and next arrows. Below it show the title and position, starting with “Lavender Hills · 1 of 3”, then Orange Sky and Glacier Lake. Wrap in both directions and support swiping and arrow keys. Fade each new picture in from 14px to the appropriate side over 230ms. Keep focus on the controls and announce the new caption.
 
@@ -1326,7 +1326,7 @@ Keep both arrow targets at least 44px wide. Crop each print to the same frame an
 
 Check the interaction. Can you move both ways without swiping? Keep the main actions visible.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1334,13 +1334,13 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c31` · `/kitty-components build c31`
 
-Build one reusable UI component called “Story viewer”.
+Build a reusable “Story viewer” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show three illustrated story thumbnails with names. Open the chosen image with its author, a position indicator, previous, next and close controls over a dark fade. Mark viewed stories with text, support Escape and restore focus to the opener. Support keyboard controls, readable overlays and manual navigation without autoplay. Use a large modal viewer with left and right arrow keys.
 
 Use equal thumbnail frames and aligned captions. Keep the author, position and close control legible over the story with a shaded edge.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1348,7 +1348,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c67` · `/kitty-components build c67`
 
-Build one reusable UI component called “Product card”.
+Build a reusable “Product card” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show a landscape print, name, price and Add to bag button. Replace it with quantity controls and a live line total. Removing the last unit restores Add to bag.
 
@@ -1360,7 +1360,7 @@ Law of common region — Keep the product, price and purchase controls together 
 
 Check the interaction. Keep totals consistent and preserve keyboard focus.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1368,7 +1368,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c68` · `/kitty-components build c68`
 
-Build one reusable UI component called “Pricing card”.
+Build a reusable “Pricing card” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Create a Studio plan with Monthly and Yearly options. Display the price for the entire billing period, one benefit and a confirmation action for the selected plan.
 
@@ -1380,7 +1380,7 @@ Default effect — Display the initial billing period and its full price before 
 
 Check the interaction. State the billing period explicitly and make no real purchase.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1388,7 +1388,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c69` · `/kitty-components build c69`
 
-Build one reusable UI component called “Notification card”.
+Build a reusable “Notification card” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show a sender, a shared-file message, relative time and read status. Provide a reversible Mark read control and distinguish unread content with a dot and text.
 
@@ -1400,7 +1400,7 @@ Law of proximity — Keep the read action inside the message it affects.
 
 Check the interaction. Update both the visual cue and action label.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1408,7 +1408,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c70` · `/kitty-components build c70`
 
-Build one reusable UI component called “Statistics card”.
+Build a reusable “Statistics card” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Show Visits with a large value, a short comparison and a compact bar chart. Switch between 7 and 30 days and update all three elements.
 
@@ -1420,7 +1420,7 @@ Law of Prägnanz — Use one prominent total and a simple chart for the trend.
 
 Check the interaction. Label the time window and describe the trend in text.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1428,7 +1428,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c71` · `/kitty-components build c71`
 
-Build one reusable UI component called “Divider”.
+Build a reusable “Divider” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Build two groups of workspace links separated by a semantic horizontal rule. Provide a compact spacing toggle to show the effect on both groups.
 
@@ -1440,7 +1440,7 @@ Law of proximity — Use more space between link groups than between links in a 
 
 Check the interaction. Keep the separator visible and leave the links usable.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1448,7 +1448,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c72` · `/kitty-components build c72`
 
-Build one reusable UI component called “Toolbar”.
+Build a reusable “Toolbar” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Group Bold, Italic and Underline buttons in a named toolbar. Toggle the corresponding formatting on sample text with independent pressed states.
 
@@ -1460,7 +1460,7 @@ Law of similarity — Give all formatting controls the same shape and selected t
 
 Check the interaction. Support arrow navigation and visible keyboard focus.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1468,7 +1468,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c73` · `/kitty-components build c73`
 
-Build one reusable UI component called “Button group”.
+Build a reusable “Button group” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Join zoom out, reset and zoom in buttons in one bordered group. Display the scale and apply it to a landscape. Clamp the range from 75 to 150 percent.
 
@@ -1480,7 +1480,7 @@ Law of common region — Join the controls in one track so the shared zoom targe
 
 Check the interaction. Label each action and disable unavailable steps.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1488,7 +1488,7 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c74` · `/kitty-components build c74`
 
-Build one reusable UI component called “Collapsible panel”.
+Build a reusable “Collapsible panel” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Use a native details element with an Advanced settings summary, directional chevron and editable export preferences. Preserve changes when collapsed.
 
@@ -1500,7 +1500,7 @@ Progressive disclosure — Show the advanced settings only when requested and re
 
 Check the interaction. Verify Enter and Space on the summary and hide closed settings from Tab.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1508,13 +1508,13 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c28` · `/kitty-components build c28`
 
-Build one reusable UI component called “Currency converter”.
+Build a reusable “Currency converter” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Stack a labeled editable amount and a read-only converted total. Offer USD, EUR and GBP selectors and a Swap button. Recalculate on input, selection or swap. Show the rate and use fixed sample values in the demo. Preserve precision until display and never initiate a transfer. Handle zero, missing amounts and invalid input. Identify sample rates clearly.
 
 Align each currency selector with its amount. Place Swap between the rows with its own hit area and keep long totals inside the card.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
 
@@ -1522,12 +1522,12 @@ Before implementing, check for applicable project instructions such as AGENTS.md
 
 `$kitty-components build c29` · `/kitty-components build c29`
 
-Build one reusable UI component called “Gift card redemption”.
+Build a reusable “Gift card redemption” component with working interactions. Use the project’s real content and handlers when integrating it. Treat the following names, values and preview dimensions as sample data and defaults.
 
 Lead with $63.40 remaining of $100 on a deep red gift card. Offer Show code and Activity. Reveal a high-contrast barcode with clear margins and a grouped number with a copy action. Let people hide it again. Use a clearly labeled sample in the demo and the project’s approved barcode source in production. Keep existing reload and supported wallet actions available. Use fictional data for previews and keep redemption details hidden until requested.
 
 Use a 32px balance on the red card and reserve 49px for the revealed barcode. Keep the readable code separate from the bars.
 
-Return complete working code with a runnable example. Use the project’s framework. In an empty project, provide one self-contained HTML file with CSS and JavaScript. Use sample data and local state for the demo. Wire up every control, support touch and keyboard input, show visible focus and respect reduced motion.
+Return complete working code and a runnable usage example in the project’s framework. For an empty project, provide one self-contained HTML file with CSS and JavaScript. Keep sample data and local state in the example. Wire every control, support keyboard and touch, show focus and respect reduced motion.
 
 Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.

@@ -33,7 +33,18 @@ Use the branded names and descriptive labels above in help, choices and summarie
 
 With no keywords, route the request automatically. With no identifiable task or target, ask for the missing detail. A module name alone does not authorize edits. A level attached to a change request such as `polish paw checkout`, `redesign purr settings` or `redesign roar signup` selects its scope without a second level prompt. No command grants browser or dependency permission. Help takes precedence. Never edit under `audit`. Clarify conflicting levels or incompatible modes before proceeding.
 
-For `components`, accept `build` or `prompt` as the task verb after the leading keywords. Use the same syntax for the components shortcut. Look up the exact ID or title in [Component recipes](references/components.md#component-recipes). Read the matching heading only. Use its layout, behavior, UX guidance and checks together.
+### Pattern tasks
+
+Use these task verbs after leading keywords on the main command and all design shortcuts. Resolve the requested ID or title by gallery category, even when its module name differs. For example, c22 and c23 are Polish, p11–p18 are Components, and t, a and m effects are Motion. Respect module limits and resolve conflicts before editing.
+
+- `prompt <ID or title>` returns only the matching prompt from [Gallery prompts](references/prompts.md) or [Component recipes](references/components.md#component-recipes). Read just the matching entry. Omit Markdown headings and shortcut lines. The project guidance is already included. Skip project inspection, code generation and edits.
+- `apply <ID or title> <target>` implements the requested change on that target. Use the matching entry for intent and checks. For gallery work these instructions take priority over illustrative scenarios in module guides. For a missing or ambiguous target ask which existing interface to change. Never invent a gallery screen or add demo fixtures to the product.
+- `build` generates a working component. Keep sample names, values and mock state confined to runnable examples. Integrate real handlers and data when a project target is specified.
+- `audit` remains read-only and checks the requested behavior. Help takes priority. Treat `prompt` and `apply` as verbs only for an identifiable pattern request.
+
+For UX Laws, identify the friction, apply the principle and explain how to verify the outcome. For Polish, adjust only the existing elements affected by the rule. For Motion, implement the effect on the actual interaction with interruption and reduced-motion handling. For Themes, scope the requested visual treatment to existing surfaces and preserve their behavior. Use standalone examples outside Components only on explicit request.
+
+Examples include `$kitty-polish prompt q1`, `/kitty ux apply u2 checkout`, `$kitty-motion apply m18 settings switch` and `/kitty themes apply s2 dashboard`.
 
 - `$kitty-components build c58` builds the context menu. With a named target, integrate there. Without a target, return a runnable example in chat and leave project files alone.
 - `$kitty components prompt c58` returns the complete gallery prompt verbatim, without the heading or command line. Do not generate code, inspect the project or change files for a prompt lookup.
