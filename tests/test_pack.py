@@ -60,13 +60,13 @@ class PackTest(unittest.TestCase):
     def test_references(self):
         refs = release.SOURCE / "kitty/references"
         self.assertEqual({p.stem for p in refs.glob("*.md")}, set(release.REFERENCES))
-        self.assertEqual(sum(len(re.findall(r"^\| [0-9]+ \|", p.read_text(encoding="utf8"), re.M))
+        self.assertEqual(sum(len(re.findall(r"^\| c?[0-9]+ \|", p.read_text(encoding="utf8"), re.M))
                              for p in refs.glob("*.md")), 149)
 
     def test_pattern_prompts(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
         records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
-        self.assertEqual(len(records), 165)
+        self.assertEqual(len(records), 208)
         self.assertEqual(len({record["title"] for record in records}), len(records))
         guide = (release.SOURCE / "kitty/references/transitions.md").read_text(encoding="utf8")
         names = re.findall(r"^### (.+)$", guide.split("## Named effects")[1], re.M)
@@ -87,6 +87,21 @@ class PackTest(unittest.TestCase):
                 self.assertNotIn("</script", instructions.lower())
         self.assertEqual(len(set(prompts)), len(records))
 
+    def test_project_design_guidance(self):
+        rule = catalog.read("promptDefaults")["projectDesign"]
+        for name in ("AGENTS.md", "DESIGN.md", "theme configuration", "design tokens",
+                     "existing components", "globals.css", "global.css", "only where"):
+            self.assertIn(name, rule)
+        core = (release.SOURCE / "kitty/SKILL.md").read_text(encoding="utf8")
+        self.assertEqual(core.count(rule), 1)
+        self.assertEqual(catalog.component_recipes().count(rule), 80)
+        html = (release.ROOT / "index.html").read_text(encoding="utf8")
+        self.assertEqual(html.count("promptDefaults.projectDesign"), 1)
+        self.assertIn('return patternInstructions(d) + "\\n\\n" + promptDefaults.projectDesign;', html)
+        self.assertEqual(html.count("patternInstructions(d)"), 2)
+        for d in catalog.load()[0]:
+            self.assertNotIn(rule, d["prompt"])
+
     def test_gallery_matches_kitty_and_readme(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
         records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
@@ -94,7 +109,7 @@ class PackTest(unittest.TestCase):
         refs = release.SOURCE / "kitty/references"
         categories = [
             ("u", "ux", "ux-laws", 24),
-            ("c", "components", "components", 31),
+            ("c", "components", "components", 74),
             ("t", "transitions", "transitions", 36),
             ("a", "animations", "premium-animations", 10),
             ("m", "motion", "motion-effects", 20),
@@ -116,6 +131,16 @@ class PackTest(unittest.TestCase):
                             self.assertIn(name.lower(), by_key[shared[name]]["title"].lower())
                         else:
                             titles[len(titles) + 1] = name
+                if guide == "components":
+                    polish = (refs / "design-polish.md").read_text(encoding="utf8")
+                    moved = re.findall(r"^\| c(22|23) \| \*\*(.+?)\*\*", polish, re.M)
+                    self.assertEqual({n for n, _ in moved}, {"22", "23"})
+                    self.assertFalse({22, 23}.intersection(titles))
+                    titles.update({int(n): title for n, title in moved})
+                    for title, n in re.findall(r"^### (.+?) \(`c(\d+)`\)$", text, re.M):
+                        if int(n) >= 32:
+                            titles[int(n)] = title
+                    self.assertTrue(text.endswith(catalog.component_recipes()))
                 self.assertEqual(set(titles), set(range(1, count + 1)))
                 expected = {prefix + str(n): name for n, name in titles.items()}
                 actual = {d["key"]: d["title"] for d in records if d["i"] == i}
@@ -130,22 +155,25 @@ class PackTest(unittest.TestCase):
         keys = {d["key"] for d in records}
         rows = list(catalog.groups(tree))
         inputs = {f"p{i}" for i in (1, 3, 5, 7, 9)}
+        form_rules = inputs | {"c22", "c23"}
         touch = {f"p{i}" for i in (2, 4, 6, 8, 10)}
         navigation = {f"p{i}" for i in range(11, 19)}
         self.assertTrue((inputs | touch | navigation) <= set(tags["mobile"].split()))
         expected = {
             "ux": ("UX Laws", {f"u{i}" for i in range(1, 25)}),
-            "components": ("Components", {f"c{i}" for i in range(1, 32)} | inputs | navigation),
+            "components": ("Components", {f"c{i}" for i in range(1, 75)} - form_rules | navigation),
             "motion": ("Motion", {k for k in keys if k.startswith(("t", "a", "m"))}),
-            "polish": ("Polish", {f"q{i}" for i in range(1, 18)} | touch),
+            "polish": ("Polish", {f"q{i}" for i in range(1, 18)} | touch | form_rules),
             "themes": ("Themes", {f"s{i}" for i in range(1, 10)}),
         }
+        self.assertEqual(set(tree["polish"]["sections"]["Forms & Inputs"]), form_rules)
         self.assertEqual(list(tree), list(expected))
         for slug, (name, members) in expected.items():
             self.assertEqual(tree[slug]["name"], name)
             self.assertCountEqual([k for group, _, _, ids in rows if group == slug for k in ids], members)
         self.assertCountEqual([k for *_, ids in rows for k in ids], keys)
-        self.assertEqual(len(rows), 125)
+        self.assertEqual(sum(len(ids) for *_, ids in rows), 208)
+        self.assertEqual(sum(len(c["sections"]) for c in tree.values()), 37)
         self.assertIn(("components", "Navigation", "Bottom navigation",
                        [f"p{n}" for n in range(11, 19)]), rows)
         for tag in [*tags["styles"].values(), *(v for v in tags.values() if isinstance(v, str))]:
@@ -156,8 +184,72 @@ class PackTest(unittest.TestCase):
             for key in ids:
                 self.assertIn(catalog.GUIDES[key[0]], release.REFERENCES)
         index, table = catalog.generate()
+        self.assertCountEqual(re.findall(r"^- .*?\(`(\w+)`\)", index, re.M), keys)
+        for slug, category in tree.items():
+            sections = [catalog.section_slug(name) for name in category["sections"]]
+            self.assertEqual(len(set(sections)), len(sections))
+            for section in sections:
+                self.assertIn(f"?category={slug}&section={section}#library", table)
         self.assertEqual(catalog.INDEX.read_text(encoding="utf8"), index)
         self.assertIn(table, (release.ROOT / "README.md").read_text(encoding="utf8"))
+
+    def test_component_recipes(self):
+        records, tree, _ = catalog.load()
+        recipes = catalog.component_recipes()
+        keys = {key for slug, _, _, ids in catalog.groups(tree) if slug == "components" for key in ids}
+        self.assertEqual(len(keys), 80)
+        self.assertCountEqual(re.findall(r"^### .*?\(`(\w+)`\)$", recipes, re.M), keys)
+        for record in records:
+            if record["key"] in keys:
+                self.assertIn(record["prompt"].split("\n\n", 1)[1], recipes)
+                self.assertIn(record["info"]["Check"], recipes)
+
+    def test_component_commands(self):
+        records, tree, _ = catalog.load()
+        guide = catalog.INDEX.with_name("components.md").read_text(encoding="utf8")
+        rules, checks = catalog.read("promptDefaults"), catalog.read("navChecks")
+        keys = {k for slug, _, _, ids in catalog.groups(tree) if slug == "components" for k in ids}
+        self.assertCountEqual(re.findall(r"^`\$kitty-components build (\w+)`", guide, re.M), keys)
+        self.assertCountEqual(re.findall(r"`/kitty-components build (\w+)`$", guide, re.M), keys)
+        layouts = set()
+        for d in records:
+            key = d["key"]
+            if key not in keys:
+                continue
+            with self.subTest(key=key):
+                layout = d["info"]["Layout"]
+                self.assertTrue(layout.strip())
+                self.assertNotIn(layout, layouts)
+                layouts.add(layout)
+                prompt = catalog.component_prompt(d, rules, checks)
+                commands = f"`$kitty-components build {key}` · `/kitty-components build {key}`"
+                self.assertIn(f"(`{key}`)\n\n{commands}\n\n{prompt}\n", guide)
+                if key == "c58":
+                    for requirement in ("12px", "Cancel and Save", "8px", "Escape"):
+                        self.assertIn(requirement, layout)
+                if key.startswith("p"):
+                    self.assertIn(rules["create" if key == "p14" else "destinations"], prompt)
+                    self.assertIn(" ".join(checks), prompt)
+        self.assertIn("build|prompt|audit", release.HINTS["kitty-components"])
+
+    def test_foundation_components(self):
+        records, tree, _ = catalog.load()
+        titles = {d["title"] for d in records if d["i"] == 0}
+        components = {d["key"]: d for d in records if d["i"] == 1}
+        reference = catalog.component_recipes()
+        html = (release.ROOT / "index.html").read_text(encoding="utf8")
+        demos = html.split("function mountFoundation(", 1)[1].split("function mount(", 1)[0]
+        self.assertCountEqual(re.findall(r"case (\d+):", demos), [str(n) for n in range(32, 75)])
+        for n in range(32, 75):
+            key = f"c{n}"
+            with self.subTest(key=key):
+                component = components[key]
+                self.assertIn(key, tree["components"]["sections"][component["section"]])
+                principle = component["info"]["UX principle"]
+                law, application = principle.split(" — ", 1)
+                self.assertIn(law, titles)
+                self.assertTrue(application.strip())
+                self.assertIn(principle, reference)
 
     def test_mobile_navigation(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
@@ -178,15 +270,37 @@ class PackTest(unittest.TestCase):
         self.assertEqual(len(entries), 9)
         self.assertEqual(themes, {"s" + number: title for number, title in entries})
 
+    def test_ux_law_guidance(self):
+        records, _, _ = catalog.load()
+        laws = [r for r in records if r["i"] == 0]
+        self.assertEqual(len(laws), 24)
+        guide = (release.SOURCE / "kitty/references/ux-laws.md").read_text(encoding="utf8")
+        for law in laws:
+            with self.subTest(law=law["key"]):
+                info = law["info"]
+                self.assertEqual(list(info), ["Main idea", "When it helps", "Example", "Check"])
+                expected = " | ".join([law["key"][1:], "**" + law["title"] + "**",
+                                       info["Main idea"], info["When it helps"],
+                                       law["prompt"].split("\n\n", 1)[1], info["Check"]])
+                self.assertIn("| " + expected + " |", guide)
+
     def test_comparison_coverage(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
         records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
         by_key = {r["key"]: r for r in records}
         comparisons = html.split("const originals = {", 1)[1].split("};", 1)[0]
         keys = re.findall(r"^  ([ucp]\d+):", comparisons, re.M)
-        self.assertEqual(len(set(keys)), 25)
+        interactive = json.loads(html.split("const interactiveLaws = new Set(", 1)[1].split(");", 1)[0])
+        self.assertFalse(set(keys).intersection(interactive))
+        keys.extend(interactive)
+        products = json.loads(html.split("const productDemos = new Set(", 1)[1].split(");", 1)[0])
+        components = {key for slug, _, _, ids in catalog.groups(catalog.read("tree"))
+                      if slug == "components" for key in ids}
+        self.assertTrue(set(products) <= components)
+        self.assertTrue(components.isdisjoint(keys))
+        self.assertEqual(len(set(keys)), 16)
         self.assertTrue(set(keys) <= by_key.keys())
-        for prefix, guide, count in [("u", "ux-laws", 24), ("c", "components", 31)]:
+        for prefix, guide, count in [("u", "ux-laws", 24), ("c", "components", 29)]:
             text = (release.SOURCE / f"kitty/references/{guide}.md").read_text(encoding="utf8")
             entries = re.findall(r"^\| (\d+) \| \*\*(.+?)\*\*", text, re.M)
             self.assertEqual(len(entries), count)
@@ -194,7 +308,7 @@ class PackTest(unittest.TestCase):
                 key = prefix + number
                 self.assertIn(key, by_key)
                 if int(number) > 20:
-                    self.assertIn(key, keys)
+                    self.assertIn(key, keys + products)
                     self.assertEqual(name, by_key[key]["title"])
 
     def test_skill_payload(self):

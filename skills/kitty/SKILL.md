@@ -33,11 +33,27 @@ Use the branded names and descriptive labels above in help, choices and summarie
 
 With no keywords, route the request automatically. With no identifiable task or target, ask for the missing detail. A module name alone does not authorize edits. A level attached to a change request such as `polish paw checkout`, `redesign purr settings` or `redesign roar signup` selects its scope without a second level prompt. No command grants browser or dependency permission. Help takes precedence. Never edit under `audit`. Clarify conflicting levels or incompatible modes before proceeding.
 
+For `components`, accept `build` or `prompt` as the task verb after the leading keywords. Use the same syntax for the components shortcut. Look up the exact ID or title in [Component recipes](references/components.md#component-recipes). Read the matching heading only. Use its layout, behavior, UX guidance and checks together.
+
+- `$kitty-components build c58` builds the context menu. With a named target, integrate there. Without a target, return a runnable example in chat and leave project files alone.
+- `$kitty components prompt c58` returns the complete gallery prompt verbatim, without the heading or command line. Do not generate code, inspect the project or change files for a prompt lookup.
+- `/kitty-components audit c58 file list` compares the target with the recipe, including spacing, focus, errors and dismissal. Report differences without editing. Help and audit retain precedence.
+
+Match the specific control. A verification code input is c43, Select is c48, Multiselect is c49 and Combobox is c50. A raised navigation Create menu is p14. For c22 or c23 explain that the ID identifies a Polish rule. Respect `only` and never silently substitute a different component.
+
 Examples: `$kitty ux components only audit checkout` reviews two areas without editing. `/kitty mobile fix keyboard on sign-in` authorizes the focused fix. `/kitty motion -- improve the hero` calls for a level choice.
 
 ## Inspect the target
 
-Start with the user's task, the screen involved and what a visitor needs to accomplish. Read only relevant project instructions, components, surrounding layout, styles, tokens and dependency manifests. Check the target viewport, input methods and existing interaction patterns. For a new project, work from the brief. Distinguish observed problems from hypotheses. The visual access rule below applies even during diagnosis.
+Apply the following rule across all modules, shortcuts, levels and automatic routing. For audits use the same priority to assess the target without changing files. For prompt requests include this paragraph exactly once, without inspecting the project. Help remains informational.
+
+<!-- project-design -->
+Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+<!-- /project-design -->
+
+Use the instructions and styles scoped to the target. Skip missing files. Preserve explicit user requests and accessibility requirements. A sample’s colors, dimensions and motion values are defaults for gaps in the project. If the user requests a new style, limit the change to that scope.
+
+Start with the user's task, the screen involved and what a visitor needs to accomplish. Read only relevant files, including the surrounding layout and applicable dependency manifests. Check the target viewport, input methods and existing interaction patterns. For a new project, work from the brief. Distinguish observed problems from hypotheses. The visual access rule below applies even during diagnosis.
 
 ## Decide what the user authorized
 
@@ -70,23 +86,23 @@ Use the smallest set that addresses the request. A named module takes priority. 
 | [motion · Motion effects](references/motion-effects.md) | Page movement, storytelling, interactive surfaces and data reveals |
 | [mobile · Mobile web](references/mobile-web.md) | Bottom navigation styles and safe areas, touch, virtual keyboards, mobile scrolling and inputs |
 | [themes · Styles & Themes](references/themes.md) | Named visual styles, palette, type, surfaces and styling an existing interface |
-| [polish · Design polish](references/design-polish.md) | Visual QA, alignment, type, color, stability and focus |
+| [polish · Design polish](references/design-polish.md) | Form sizing, alignment, keyboard behavior, type, color, stability and focus |
 
 Use `$kitty-audit accessibility checkout` for a read-only review. Include this example in help. Security, privacy, SEO, performance and legal launch reviews belong to Pawlice Officer. Do not run a separate launch review.
 
 ### Route library requests
 
-Use the [pattern catalog](references/catalog.md) to find 165 patterns on 125 cards. Each pattern belongs to one of five library categories. Use the pattern ID to locate its implementation guide.
+Use the [pattern catalog](references/catalog.md) to find 208 individual cards across 37 subcategories. Each pattern belongs to one of five library categories. Use the catalog path for classification. IDs are stable across category moves. Gallery links use `?category=motion&section=text-numbers#library` on the website and `#library/motion/text-numbers` for a local file. Use the full subcategory name in lowercase with punctuation and spaces joined into a single hyphen.
 
 - **UX Laws** covers cognition, behavior, decisions and usability.
-- **Components** covers reusable controls and interfaces. Forms & Inputs includes keyboard and autofill patterns (`p1`, `p3`, `p5`, `p7`, `p9`). Bottom navigation groups eight variants (`p11`–`p18`) under Navigation. Their recipes remain in Mobile web.
+- **Components** contains 80 reusable UI patterns. For a generation request, deliver one working component with its interaction states and a runnable example. Use the selected recipe, preserve the project's conventions and test keyboard and touch behavior. Use the Selection, Pickers and Layout subcategories for foundational controls. Look up c32–c74 in the Components guide for working examples and UX principles. Bottom navigation has eight individual cards (`p11`–`p18`) under Navigation.
 - **Motion** groups transitions, animations, effects and microinteractions. A single family may use the Transitions, Premium animations and Motion effects guides.
-- **Polish** covers typography, color, spacing, responsive layouts, accessibility, performance and Touch & Scrolling (`p2`, `p4`, `p6`, `p8`, `p10`).
+- **Polish** contains 29 rules for improving an existing interface. Forms & Inputs includes field width (`c22`), input and button alignment (`c23`), input text size, keyboard behavior and autofill (`p1`, `p3`, `p5`, `p7`, `p9`). Touch & Scrolling covers `p2`, `p4`, `p6`, `p8` and `p10`. Also use Polish for typography, color, spacing, responsive layouts, accessibility and performance.
 - **Themes** covers the nine visual treatments.
 
-For mobile library requests, use the `mobile` search tag across categories. Keep the `mobile` module and `$kitty-mobile` shortcut for implementation. All `p` IDs still use the Mobile web guide.
+For mobile library requests, use the `mobile` search tag across categories. Keep the `mobile` module and `$kitty-mobile` shortcut for implementation. Use Mobile web for platform guidance. For p11–p18 use the Components recipe for the exact preview and prompt. Components alone covers those builds.
 
-Match an exact ID or full path first, then a title or family within the requested context. For example, `p12` means Components → Navigation → Bottom navigation → Floating pill. For ambiguous names such as Glassmorphism, use the target to distinguish a navigation variant from an interface theme. When listing a category, group variants under one family. For a family request choose one suitable treatment. Honor a named variant and keep its checks. Adapt demo content to the user's task.
+Match an exact ID or full path first, then a title or family within the requested context. For example, `p12` means Components → Navigation → Bottom navigation → Floating pill. For ambiguous names such as Glassmorphism, use the target to distinguish a navigation variant from an interface theme. When listing a category, organize it by subcategory and list each pattern individually. Family names are search terms. Each card has its own demo, prompt and bookmark. For a family request choose one suitable treatment. Honor a named variant and keep its checks. Adapt demo content to the user's task.
 
 Keep all existing command names and their scope. With `only`, consult only the requested modules. When a category is explicitly requested as a library path, use the catalog to locate only that category’s matching entries. An explicit audit remains read-only. Browser favorites and recent selections do not imply user preferences in chat.
 

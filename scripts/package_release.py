@@ -15,7 +15,7 @@ NAMES = ["kitty"] + ["kitty-" + command for command in COMMANDS]
 HINTS = {
     "kitty": "[module] [audit|redesign] [paw|purr|roar] [task]",
     "kitty-ux": "[flow or form]",
-    "kitty-components": "[component and task]",
+    "kitty-components": "[build|prompt|audit] [component ID or name] [optional target]",
     "kitty-transitions": "[control and state change]",
     "kitty-animations": "[interaction to animate]",
     "kitty-motion": "[page or effect]",

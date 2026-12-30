@@ -4,6 +4,22 @@ Inspect rendered edges, type, tokens, interaction states and layout stability. C
 
 Numbers match the original matrix. Use the checks for the selected entries.
 
+## Forms & Inputs
+
+Apply these rules to the existing form. Preserve labels, validation, submitted values and user edits. The original IDs remain searchable.
+
+| ID | Rule | Why | Apply | Check |
+| --- | --- | --- | --- | --- |
+| c22 | **Field width** | The width of a field can hint at how much to type. | Stack labeled street, phone and postal code fields in descending widths. Let street fill the row, use a medium telephone field and a compact postal field. Use address autofill and allow letters where postcodes need them. Let each field shrink on phones. | Keep room for long values, local formats and zoom. |
+| c23 | **Input and button alignment** | Matching heights make the field and its action feel connected. | Put a persistent Promo code label above an input and Apply button. Use a shared minimum height near 48px. Show a helpful message below, accept Enter and keep invalid entries editable. For a local demo let KITTY save $5 once on a $32 order. | Keep the row aligned when feedback wraps and stack it if space runs out. |
+| p1 | **16px inputs** | Small text may trigger focus zoom. | Use at least 16px for editable text on phones. | Focus the field and confirm pinch zoom still works. |
+| p3 | **Numeric inputmode** | The keyboard should fit the entry. | Use inputmode="numeric" for digits and preserve leading zeros where meaningful. | Try typing and pasting on a phone. |
+| p5 | **OTP autofill** | Code suggestions can save typing. | Use one labeled text input with autocomplete="one-time-code". | Test paste, leading zeros and manual entry without suggestions. |
+| p7 | **Email input type** | The email keyboard makes @ easier to reach. | Use type="email" and autocomplete="email" for contact addresses. | Check the keyboard and preserve input on errors. |
+| p9 | **Enter key hint** | A keyboard action label sets expectations. | Match enterkeyhint to the form action. | Verify that the keyboard and visible button perform the same action. |
+
+See [Mobile web](mobile-web.md) for device-specific checks.
+
 ## Alignment, Layout & Mobile Stability
 
 | # | Pattern | Symptom | Apply and avoid | Check |

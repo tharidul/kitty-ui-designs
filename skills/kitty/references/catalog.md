@@ -1,6 +1,6 @@
 # Kitty pattern catalog
 
-165 patterns across 125 cards. A bold family groups alternatives. Choose the named variant or recommend the simplest fit. Use its letter to find the guide. Look up the title for named effects without a numbered row.
+208 individual cards in 5 categories and 37 subcategories. Each entry has its own preview and prompt. Choose the named variant or recommend the simplest fit. Use its letter to find the guide, except c22 and c23 in Design polish. Look up the title for named effects without a numbered row.
 
 **u** [ux-laws](ux-laws.md) · **c** [components](components.md) · **t** [transitions](transitions.md) · **a** [premium-animations](premium-animations.md) · **m** [motion-effects](motion-effects.md) · **p** [mobile-web](mobile-web.md) · **q** [design-polish](design-polish.md) · **s** [themes](themes.md)
 
@@ -45,44 +45,59 @@
 
 ## Components
 
-### Navigation
-
-- **Bottom navigation** — Minimal clean (`p11`) · Floating pill (`p12`) · Pill highlight (`p13`) · Center action button (`p14`) · Glassmorphism (`p15`) · Tab indicator (`p16`) · iOS dock (`p17`) · Dark + expanding label (`p18`)
-- **Navigation menus** — Mega menu (`c5`) · Hamburger menu (`c8`)
-- Breadcrumbs (`c16`)
-- Pagination (`c18`)
-
 ### Buttons & Actions
 
 - Profile actions (`c25`)
 - Segmented control (`c11`)
-- Toggle switch (`c12`)
 - Chips (`c15`)
+- Primary button (`c32`)
+- Secondary button (`c33`)
+- Ghost button (`c34`)
+- Destructive button (`c35`)
+- Icon button (`c36`)
+- Loading button (`c37`)
+- Split button (`c38`)
 
 ### Forms & Inputs
 
 - Input field states (`c21`)
-- Field width (`c22`)
-- Input and button alignment (`c23`)
+- Text input (`c39`)
+- Password input (`c40`)
+- Search input (`c41`)
+- Textarea (`c42`)
+- Verification code input (`c43`)
+- Phone input (`c44`)
+- Number input (`c45`)
 - Stepper (`c10`)
+
+### Selection
+
+- Toggle switch (`c12`)
 - Range slider (`c14`)
-- 16px inputs (`p1`)
-- Numeric inputmode (`p3`)
-- OTP autofill (`p5`)
-- Email input type (`p7`)
-- Enter key hint (`p9`)
+- Checkbox (`c46`)
+- Radio group (`c47`)
+- Select (`c48`)
+- Multiselect (`c49`)
+- Combobox (`c50`)
+- Slider (`c51`)
 
-### Cards & Content
+### Navigation
 
-- Interactive data card (`c26`)
-- Accordion with flipping chevron (`c9`)
-- Carousel (`c13`)
-- Story viewer (`c31`)
-
-### Overlays & Dialogs
-
-- **Panels & dialogs** — Bottom sheet (`c1`) · Drawer (`c2`) · Modal dialog (`c3`)
-- **Contextual help** — Popover (`c6`) · Tooltip (`c7`)
+- Minimal clean (`p11`) · Bottom navigation
+- Floating pill (`p12`) · Bottom navigation
+- Pill highlight (`p13`) · Bottom navigation
+- Center action button (`p14`) · Bottom navigation
+- Glassmorphism (`p15`) · Bottom navigation
+- Tab indicator (`p16`) · Bottom navigation
+- iOS dock (`p17`) · Bottom navigation
+- Dark + expanding label (`p18`) · Bottom navigation
+- Mega menu (`c5`) · Navigation menus
+- Hamburger menu (`c8`) · Navigation menus
+- Breadcrumbs (`c16`)
+- Pagination (`c18`)
+- Tabs (`c52`)
+- Navigation bar (`c53`)
+- Sidebar (`c54`)
 
 ### Feedback & Status
 
@@ -91,11 +106,52 @@
 - Badges (`c19`)
 - Empty state (`c20`)
 - Device status (`c27`)
+- Inline alert (`c55`)
+- Progress bar (`c56`)
+- Loading spinner (`c57`)
+
+### Overlays & Dialogs
+
+- Bottom sheet (`c1`) · Panels & dialogs
+- Drawer (`c2`) · Panels & dialogs
+- Modal dialog (`c3`) · Panels & dialogs
+- Popover (`c6`) · Contextual help
+- Tooltip (`c7`) · Contextual help
+- Context menu (`c58`)
 
 ### Data Display
 
 - Storage breakdown (`c24`)
 - Transaction history (`c30`)
+- Sortable table (`c59`)
+- Avatar (`c60`)
+- List (`c61`)
+
+### Pickers
+
+- Date picker (`c62`)
+- Time picker (`c63`)
+- Color picker (`c64`)
+- Date range picker (`c65`)
+- File upload (`c66`)
+
+### Cards & Content
+
+- Interactive data card (`c26`)
+- Accordion with flipping chevron (`c9`)
+- Carousel (`c13`)
+- Story viewer (`c31`)
+- Product card (`c67`)
+- Pricing card (`c68`)
+- Notification card (`c69`)
+- Statistics card (`c70`)
+
+### Layout
+
+- Divider (`c71`)
+- Toolbar (`c72`)
+- Button group (`c73`)
+- Collapsible panel (`c74`)
 
 ### Commerce
 
@@ -107,18 +163,25 @@
 
 ### Microinteractions
 
-- **Toggle motion** — Squash and stretch (`t30`) · Overshoot toggle (`m18`)
-- **Checkbox motion** — Checkbox check (`t20`) · Ring to checkbox (`t36`)
-- **Button hover** — Rim glow button (`a3`) · Learn more hover (`t19`)
-- **Icon changes** — Icon swap (`t6`) · Morphing icons (`m8`)
+- Squash and stretch (`t30`) · Toggle motion
+- Overshoot toggle (`m18`) · Toggle motion
+- Checkbox check (`t20`) · Checkbox motion
+- Ring to checkbox (`t36`) · Checkbox motion
+- Rim glow button (`a3`) · Button hover
+- Learn more hover (`t19`) · Button hover
+- Icon swap (`t6`) · Icon changes
+- Morphing icons (`m8`) · Icon changes
 - Input clear with dissolve (`t11`)
 - Traveling tooltip (`a7`)
 - Diagonal badge pop (`t25`)
 
 ### State Transitions
 
-- **Action menus** — Staggered fan (`t32`) · Gooey plus reveal (`t5`) · Dropdown menu morph (`t16`)
-- **Validation feedback** — Success check (`t7`) · Error state shake (`t10`)
+- Staggered fan (`t32`) · Action menus
+- Gooey plus reveal (`t5`) · Action menus
+- Dropdown menu morph (`t16`) · Action menus
+- Success check (`t7`) · Validation feedback
+- Error state shake (`t10`) · Validation feedback
 - Icon to search bar (`t35`)
 - Ease-out resize (`t26`)
 - Flip (`m15`)
@@ -126,29 +189,46 @@
 
 ### Entrance & Exit
 
-- **Page transitions** — Blurred page slide (`a2`) · Zoom through (`m1`) · Liquid transition (`m3`) · Mask transition (`m6`) · Shape transition (`m12`)
-- **Content entrances** — Staggered fade-in (`a6`) · Pop-in (`m2`)
-- **Dismissal effects** — Genie effect (`t33`) · Gravity dissolve (`a10`)
+- Blurred page slide (`a2`) · Page transitions
+- Zoom through (`m1`) · Page transitions
+- Liquid transition (`m3`) · Page transitions
+- Mask transition (`m6`) · Page transitions
+- Shape transition (`m12`) · Page transitions
+- Staggered fade-in (`a6`) · Content entrances
+- Pop-in (`m2`) · Content entrances
+- Genie effect (`t33`) · Dismissal effects
+- Gravity dissolve (`a10`) · Dismissal effects
 - Fast-exit modal (`a5`)
 - Toast open/close (`t17`)
 - Bending photo zoom (`a1`)
 
 ### Loading & Progress
 
-- **Loading indicators** — Dot matrix loaders (`a8`) · Edge glow (`t28`) · Organic shimmer (`t15`)
-- **Loading reveals** — Skeleton loader and reveal (`t12`) · Dot field reveal (`t27`)
+- Dot matrix loaders (`a8`) · Loading indicators
+- Edge glow (`t28`) · Loading indicators
+- Organic shimmer (`t15`) · Loading indicators
+- Skeleton loader and reveal (`t12`) · Loading reveals
+- Dot field reveal (`t27`) · Loading reveals
 - Reasoning scroll (`t23`)
 
 ### Text & Numbers
 
-- **Number changes** — Number pop-in (`t2`) · Odometer (`t34`) · Count-up (`m4`)
-- **Label changes** — Text state swaps (`t3`) · Text morph (`t31`)
-- **Text animation** — Text reveal (`t13`) · Shimmer text (`t14`) · Kinetic typography (`m7`) · Typewriter (`m13`)
+- Number pop-in (`t2`) · Number changes
+- Odometer (`t34`) · Number changes
+- Count-up (`m4`) · Number changes
+- Text state swaps (`t3`) · Label changes
+- Text morph (`t31`) · Label changes
+- Text reveal (`t13`) · Text animation
+- Shimmer text (`t14`) · Text animation
+- Kinetic typography (`m7`) · Text animation
+- Typewriter (`m13`) · Text animation
 
 ### Gestures & Physics
 
-- **Drag and reorder** — Physics drag and drop (`t21`) · Gap-opening reorder (`a9`)
-- **Group hover** — Avatar group hover (`t8`) · Card stack hover (`t9`)
+- Physics drag and drop (`t21`) · Drag and reorder
+- Gap-opening reorder (`a9`) · Drag and reorder
+- Avatar group hover (`t8`) · Group hover
+- Card stack hover (`t9`) · Group hover
 - Magnetic slider (`a4`)
 - Arc motion (`t29`)
 - 3D tilt (`t1`)
@@ -156,12 +236,14 @@
 
 ### Celebrations & Reactions
 
-- **Reaction bursts** — Like button (`t18`) · Burst (`m11`)
+- Like button (`t18`) · Reaction bursts
+- Burst (`m11`) · Reaction bursts
 - Confetti burst (`t4`)
 
 ### Visual Effects
 
-- **Color & light** — Hue rotation (`t22`) · Light sweep (`m19`)
+- Hue rotation (`t22`) · Color & light
+- Light sweep (`m19`) · Color & light
 - Particles (`m5`)
 - Parallax (`m9`)
 - Glitch (`m10`)
@@ -190,6 +272,16 @@
 
 - Fewer alignment lines (`q1`)
 - Buttons on one line (`q5`)
+
+### Forms & Inputs
+
+- Field width (`c22`)
+- Input and button alignment (`c23`)
+- 16px inputs (`p1`)
+- Numeric inputmode (`p3`)
+- OTP autofill (`p5`)
+- Email input type (`p7`)
+- Enter key hint (`p9`)
 
 ### Touch & Scrolling
 
@@ -220,11 +312,14 @@
 
 ### Minimal
 
-- **Minimal themes** — Monochrome Minimalism (`s5`) · Rounded Blue Minimalism (`s9`) · Frosted Minimalism (`s2`)
+- Monochrome Minimalism (`s5`) · Minimal themes
+- Rounded Blue Minimalism (`s9`) · Minimal themes
+- Frosted Minimalism (`s2`) · Minimal themes
 
 ### Glassmorphism
 
-- **Glass themes** — Soft Glassmorphism (`s1`) · Immersive Glass (`s7`)
+- Soft Glassmorphism (`s1`) · Glass themes
+- Immersive Glass (`s7`) · Glass themes
 
 ### Dark
 
@@ -246,7 +341,7 @@
 
 Search for `mobile` to find these patterns across categories.
 
-c1 c8 c10 c12 c13 c14 c21 c31 t21 t32 t35 a4 a9 q12 q15 u22 p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18
+c43 c44 c45 c48 c51 c62 c63 c65 c66 c67 c1 c8 c10 c12 c13 c14 c21 c31 t21 t32 t35 a4 a9 q12 q15 u22 p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18
 
 ## Device compatibility
 

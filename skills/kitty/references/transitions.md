@@ -106,7 +106,7 @@ Center Save draft and Save changes in a fixed button. Keep Save mounted. Measure
 
 ### Staggered fan
 
-Place three labeled actions around an expandable button. Animate each from the center over 160ms with 35ms between starts. Measure all destinations before starting motion. Cancel pending animations on collapse. Keep tab order aligned with the arc. Collapse on selection or Escape and restore focus to the trigger. Can you reach each shortcut with Tab and skip all closed actions?
+Stack three illustrated tiles behind a dark Attach button. On activation, fan Photo, File and Email into a shallow arc with visible labels. Rotate the plus into a close icon. Animate transforms over 340ms with a 32ms stagger. Fold the tiles back in reverse over 220ms. Let a second tap reverse the motion smoothly. After selection, show the chosen tile above Change and announce the selection. Keep closed options inert, follow the arc in tab order and return focus to the trigger on selection or Escape. Skip transitions for reduced motion. Can you reach each shortcut with Tab and skip all closed actions?
 
 ### Genie effect
 

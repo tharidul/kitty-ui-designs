@@ -1,4 +1,4 @@
-[![Kitty UI Designs — Explore 165 interactive patterns](assets/kitty.png)](https://tharidul.github.io/kitty-ui-designs/#library)
+[![Kitty UI Designs — Explore 208 interactive patterns](assets/kitty.png)](https://tharidul.github.io/kitty-ui-designs/#library)
 
 **Kitty helps your coding agent review, fix, and redesign web interfaces** using your existing framework and design system.
 
@@ -22,20 +22,20 @@ Try `$kitty themes apply Warm Pastel Glass to the contact drawer` or `/kitty the
 
 Search the [library](https://tharidul.github.io/kitty-ui-designs/#library) for **Gift card redemption**, **Input field states** or **Hick's law**. Switch between Before and After, then try the improved design. Copy the prompt from the card or open its title to read it first.
 
-Copy a prompt from a card or its detail view to get the same instructions. Pattern prompts include a verification step. Theme prompts apply the chosen style while preserving your content and interactions.
+Copy a prompt from a card or its detail view to get the same instructions. Every prompt and Kitty implementation command prioritizes applicable project instructions such as `AGENTS.md`, then design guidance such as `DESIGN.md` and theme tokens, then existing components and global styles (`globals.css` or `global.css`). Example styling fills gaps. Pattern prompts include a verification step. Theme prompts apply the chosen style while preserving your content and interactions.
 
 ## Browse the library
 
-Choose a category above or below the cards. **All** shows all 165 patterns on 125 cards. Related variants share a card. Search by title, family, ID or tag. Select a variant with the arrows or dropdown. The preview, bookmark, guidance and copy button follow that variant. Favorites are local to the browser.
+Each of the 208 patterns has its own card, preview, bookmark and copy button. Choose a category to reveal its subcategories. Scroll the second row horizontally on small screens. The URL keeps the category, subcategory and page when you refresh or share a link. Search by title, family, ID or tag. Favorites are local to the browser.
 
 <!-- catalog -->
-| Category | Patterns | Cards | Sections |
-| --- | ---: | ---: | --- |
-| [UX Laws](https://tharidul.github.io/kitty-ui-designs/?category=ux#library) | 24 | 24 | Cognitive psychology · User behavior · Decision making · Usability laws |
-| [Components](https://tharidul.github.io/kitty-ui-designs/?category=components#library) | 44 | 33 | Navigation · Buttons & Actions · Forms & Inputs · Cards & Content · Overlays & Dialogs · Feedback & Status · Data Display · Commerce |
-| [Motion](https://tharidul.github.io/kitty-ui-designs/?category=motion#library) | 66 | 40 | Microinteractions · State Transitions · Entrance & Exit · Loading & Progress · Text & Numbers · Gestures & Physics · Celebrations & Reactions · Visual Effects |
-| [Polish](https://tharidul.github.io/kitty-ui-designs/?category=polish#library) | 22 | 22 | Typography · Colors & Contrast · Spacing & Layout · Touch & Scrolling · Responsive Design · Accessibility · Performance & Polish |
-| [Themes](https://tharidul.github.io/kitty-ui-designs/?category=themes#library) | 9 | 6 | Minimal · Glassmorphism · Dark · Soft & Pastel · Gradients · Neumorphism |
+| Category | Patterns | Subcategories |
+| --- | ---: | --- |
+| [UX Laws](https://tharidul.github.io/kitty-ui-designs/?category=ux#library) | 24 | [Cognitive psychology](https://tharidul.github.io/kitty-ui-designs/?category=ux&section=cognitive-psychology#library) · [User behavior](https://tharidul.github.io/kitty-ui-designs/?category=ux&section=user-behavior#library) · [Decision making](https://tharidul.github.io/kitty-ui-designs/?category=ux&section=decision-making#library) · [Usability laws](https://tharidul.github.io/kitty-ui-designs/?category=ux&section=usability-laws#library) |
+| [Components](https://tharidul.github.io/kitty-ui-designs/?category=components#library) | 80 | [Buttons & Actions](https://tharidul.github.io/kitty-ui-designs/?category=components&section=buttons-actions#library) · [Forms & Inputs](https://tharidul.github.io/kitty-ui-designs/?category=components&section=forms-inputs#library) · [Selection](https://tharidul.github.io/kitty-ui-designs/?category=components&section=selection#library) · [Navigation](https://tharidul.github.io/kitty-ui-designs/?category=components&section=navigation#library) · [Feedback & Status](https://tharidul.github.io/kitty-ui-designs/?category=components&section=feedback-status#library) · [Overlays & Dialogs](https://tharidul.github.io/kitty-ui-designs/?category=components&section=overlays-dialogs#library) · [Data Display](https://tharidul.github.io/kitty-ui-designs/?category=components&section=data-display#library) · [Pickers](https://tharidul.github.io/kitty-ui-designs/?category=components&section=pickers#library) · [Cards & Content](https://tharidul.github.io/kitty-ui-designs/?category=components&section=cards-content#library) · [Layout](https://tharidul.github.io/kitty-ui-designs/?category=components&section=layout#library) · [Commerce](https://tharidul.github.io/kitty-ui-designs/?category=components&section=commerce#library) |
+| [Motion](https://tharidul.github.io/kitty-ui-designs/?category=motion#library) | 66 | [Microinteractions](https://tharidul.github.io/kitty-ui-designs/?category=motion&section=microinteractions#library) · [State Transitions](https://tharidul.github.io/kitty-ui-designs/?category=motion&section=state-transitions#library) · [Entrance & Exit](https://tharidul.github.io/kitty-ui-designs/?category=motion&section=entrance-exit#library) · [Loading & Progress](https://tharidul.github.io/kitty-ui-designs/?category=motion&section=loading-progress#library) · [Text & Numbers](https://tharidul.github.io/kitty-ui-designs/?category=motion&section=text-numbers#library) · [Gestures & Physics](https://tharidul.github.io/kitty-ui-designs/?category=motion&section=gestures-physics#library) · [Celebrations & Reactions](https://tharidul.github.io/kitty-ui-designs/?category=motion&section=celebrations-reactions#library) · [Visual Effects](https://tharidul.github.io/kitty-ui-designs/?category=motion&section=visual-effects#library) |
+| [Polish](https://tharidul.github.io/kitty-ui-designs/?category=polish#library) | 29 | [Typography](https://tharidul.github.io/kitty-ui-designs/?category=polish&section=typography#library) · [Colors & Contrast](https://tharidul.github.io/kitty-ui-designs/?category=polish&section=colors-contrast#library) · [Spacing & Layout](https://tharidul.github.io/kitty-ui-designs/?category=polish&section=spacing-layout#library) · [Forms & Inputs](https://tharidul.github.io/kitty-ui-designs/?category=polish&section=forms-inputs#library) · [Touch & Scrolling](https://tharidul.github.io/kitty-ui-designs/?category=polish&section=touch-scrolling#library) · [Responsive Design](https://tharidul.github.io/kitty-ui-designs/?category=polish&section=responsive-design#library) · [Accessibility](https://tharidul.github.io/kitty-ui-designs/?category=polish&section=accessibility#library) · [Performance & Polish](https://tharidul.github.io/kitty-ui-designs/?category=polish&section=performance-polish#library) |
+| [Themes](https://tharidul.github.io/kitty-ui-designs/?category=themes#library) | 9 | [Minimal](https://tharidul.github.io/kitty-ui-designs/?category=themes&section=minimal#library) · [Glassmorphism](https://tharidul.github.io/kitty-ui-designs/?category=themes&section=glassmorphism#library) · [Dark](https://tharidul.github.io/kitty-ui-designs/?category=themes&section=dark#library) · [Soft & Pastel](https://tharidul.github.io/kitty-ui-designs/?category=themes&section=soft-pastel#library) · [Gradients](https://tharidul.github.io/kitty-ui-designs/?category=themes&section=gradients#library) · [Neumorphism](https://tharidul.github.io/kitty-ui-designs/?category=themes&section=neumorphism#library) |
 <!-- /catalog -->
 
 Choose **Components → Bottom navigation → Floating pill** or search for `p12`. Search for `mobile` across categories. Keyboard and input patterns live in **Components**, and touch and scrolling patterns live in **Polish**. The [skill catalog](skills/kitty/references/catalog.md) lists every variant and its implementation guide.
@@ -83,13 +83,27 @@ Use `$kitty` or `/kitty` to let Kitty choose the right modules.
 | `$kitty-audit` | `/kitty-audit` | Read-only reviews, including [accessibility](skills/kitty/references/accessibility.md) |
 | `$kitty-redesign` | `/kitty-redesign` | Screen and flow redesigns |
 | `$kitty-ux` | `/kitty-ux` | [Forms and user flows](skills/kitty/references/ux-laws.md) |
-| `$kitty-components` | `/kitty-components` | [Controls and navigation](skills/kitty/references/components.md) |
+| `$kitty-components` | `/kitty-components` | [Build, audit or get a component prompt by ID or name](skills/kitty/references/components.md) |
 | `$kitty-transitions` | `/kitty-transitions` | [State changes and feedback](skills/kitty/references/transitions.md) |
 | `$kitty-animations` | `/kitty-animations` | [Modal exits and media zoom](skills/kitty/references/premium-animations.md) |
 | `$kitty-motion` | `/kitty-motion` | [Page and chart effects](skills/kitty/references/motion-effects.md) |
 | `$kitty-mobile` | `/kitty-mobile` | [Touch, scrolling, and keyboards](skills/kitty/references/mobile-web.md) |
 | `$kitty-polish` | `/kitty-polish` | [Color, type, and alignment](skills/kitty/references/design-polish.md) |
 | `$kitty-help` | `/kitty-help` | Syntax and examples |
+
+</details>
+
+<details>
+<summary><strong>Use a gallery component</strong></summary>
+
+Open a component and expand **Use with Kitty**. Paste the command into your assistant. Use `$` for Codex or `/` for Claude Code and Antigravity.
+
+- `$kitty-components build c58` returns a working file context menu. Add a target to integrate it into a specific screen.
+- `/kitty-components prompt c58` returns just the website prompt.
+- `$kitty-components audit c58 file list` checks an existing implementation without edits.
+- `/kitty components build p14` builds bottom navigation with a center action menu.
+
+All 80 [component recipes](skills/kitty/references/components.md#component-recipes) support these tasks. Titles also work. Use an ID to select a specific style.
 
 </details>
 
