@@ -602,24 +602,21 @@ article {
   align-items: center;
   padding-right: 12px;
 }
-.about {
+.pattern-info {
+  position: relative;
+  flex: 1;
   min-width: 0;
-  text-align: left;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: 100%;
-  padding: 16px 8px 16px 19px;
-  gap: 10px;
+  padding: 10px 3px 12px 15px;
   min-height: 82px;
+  display: grid;
+  align-content: center;
+  grid-template-columns: minmax(0, 1fr);
 }
-.about:focus-visible {
-  outline-offset: -5px;
-  border-radius: 12px;
-}
-.about .title-end {
-  white-space: nowrap;
-}
+.pattern-title { display: flex; align-items: center; }
+.about { display: flex; align-items: center; min-width: 0; text-align: left; }
+.about .ico { flex: none; }
+.about::after { content: ""; position: absolute; inset: 0; }
+.about:focus-visible { outline-offset: 2px; border-radius: 4px; }
 .about .ico {
   width: 16px;
   height: 16px;
@@ -627,10 +624,12 @@ article {
   vertical-align: baseline;
 }
 .about b {
-  font: 700 21px/1.15 Display;
-  letter-spacing: -0.005em;
+  font: 650 17px/1.25 Body, Arial, sans-serif;
+  letter-spacing: -0.025em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
 }
-.about small {
+.pattern-info small {
   display: block;
   font-size: 13px;
   font-weight: 500;
@@ -2044,7 +2043,7 @@ details p code {
     animation: none !important;
   }
 }
-.copy-icon, .copy-prompt {
+:is(.copy-icon,.copy-name), .copy-prompt {
   display: inline-flex;
   justify-content: center;
   align-items: center;
@@ -2053,12 +2052,12 @@ details p code {
   min-height: 44px;
   border-radius: 12px;
 }
-.copy-icon {
+:is(.copy-icon,.copy-name) {
   position: relative;
   width: 44px;
   color: var(--gray);
 }
-.copy-icon::before {
+:is(.copy-icon,.copy-name)::before {
   content: attr(data-tip);
   position: absolute;
   right: 0;
@@ -2072,15 +2071,26 @@ details p code {
   pointer-events: none;
   visibility: hidden;
 }
-.copy-icon:focus-visible::before, .copy-icon.copied::before {
+:is(.copy-icon,.copy-name):focus-visible::before, :is(.copy-icon,.copy-name).copied::before {
   visibility: visible;
 }
 @media (hover: hover) {
-  .copy-icon:hover::before { visibility: visible; }
-  .copy-icon:hover { background: var(--pink); color: var(--ink); }
+  :is(.copy-icon,.copy-name):hover::before { visibility: visible; }
+  :is(.copy-icon,.copy-name):hover { background: var(--pink); color: var(--ink); }
   .copy-prompt:hover { background: #403c40; }
 }
-.copy-icon.copied { background: #e2f3eb; color: #14593b; }
+:is(.copy-icon,.copy-name).copied { background: #e2f3eb; color: #14593b; }
+.pattern-title .copy-name {
+  width: 30px;
+  min-height: 30px;
+  border-radius: 8px;
+  margin-left: 2px;
+}
+.copy-name .ico { width: 14px; height: 14px; }
+.pattern-info small { margin-top: 1px; }
+@media (pointer:coarse) {
+  .pattern-title .copy-name { width: 36px; min-height: 40px; }
+}
 .prompt-box {
   margin-block: 20px 24px;
   padding: 16px 18px 18px;
@@ -2914,7 +2924,7 @@ details p code {
 [data-key="s9"] .theme button span { border-radius:50%; border-width:2px }
 [data-key="s9"] .theme button:hover { background:#edf5ff }
 [data-key="s9"] .theme section { background:#e3edfa }
-article:has(.theme) .about .title-end { white-space:normal; overflow-wrap:anywhere }
+
 @media(max-width:360px) { .theme { width:94%; padding:12px } }
 /* Live component examples */
 .destination { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 12px; font-size: 13px; }
@@ -3479,9 +3489,7 @@ dialog.storyCinema { padding:18px; width:min(94vw,480px); height:min(90dvh,700px
 .save-pattern { color:var(--gray); }
 .save-pattern[aria-pressed=true] { color:#ad2056; }
 #grid .pattern-actions { padding-right:6px; }
-#grid .about { padding:15px 3px 15px 15px; }
-#grid .about b { font-size:18px; overflow-wrap:anywhere; }
-#grid .about small { font-size:12px; line-height:1.4; }
+#grid .pattern-info small { font-size:12px; line-height:1.4; }
 #grid .about .ico { vertical-align:middle; }
 #grid { gap:20px; }
 @media(max-width:660px) {
@@ -3524,7 +3532,7 @@ dialog.storyCinema { padding:18px; width:min(94vw,480px); height:min(90dvh,700px
 #library .pages button { border-color:#e4dfe2; border-radius:11px; font-weight:550; font-size:14px; }
 #library .pages button:enabled:hover { color:#89214c; background:#fff0f5; }
 #library .pages button:disabled { opacity:.48; }
-#grid .about small { line-height:1.35; }
+#grid .pattern-info small { line-height:1.35; }
 .demo-picker-label { display:grid; gap:5px; font-size:13px; font-weight:600; min-width:0; }
 .demo-picker-label .picker-trigger { min-height:46px; border-color:#ccc6cf; }
 .currency-picker { flex:0 0 84px; }
@@ -4688,10 +4696,11 @@ async function writeClipboard(text, path) {
 }
 
 function copyFeedback(button, copied) {
-  const quick = button.classList.contains("copy-icon");
+  const nameOnly = button.classList.contains("copy-name");
+  const quick = nameOnly || button.classList.contains("copy-icon");
   const label = copied ? "Copied" : "Copy";
   button.classList.toggle("copied", copied);
-  if (quick) button.dataset.tip = copied ? "Copied" : "Copy prompt";
+  if (quick) button.dataset.tip = copied ? "Copied" : nameOnly ? "Copy name" : "Copy prompt";
   button.innerHTML = icon(copied ? "check" : "copy") + (quick ? "" : label);
 }
 
@@ -4712,6 +4721,13 @@ async function copyText(button, text, pattern) {
   clearTimeout(button.copyTimeout);
   if (!copied) {
     copyFeedback(button, false);
+    if (button.classList.contains("copy-name")) {
+      window.getSelection().selectAllChildren(button.parentElement.querySelector("b"));
+      status.textContent = "Copy blocked. Name selected for manual copying.";
+      button.dataset.tip = "Name selected";
+      button.copyTimeout = setTimeout(() => copyFeedback(button, false), 2000);
+      return;
+    }
     if (pattern && !inDialog) detail(pattern);
     const source = path || id("prompt-text");
     source.scrollIntoView({block: "nearest"});
@@ -4728,7 +4744,9 @@ async function copyText(button, text, pattern) {
   }
   if (pattern && inDialog) id("copy-help").hidden = true;
   copyFeedback(button, true);
-  status.textContent = pattern ? "Prompt copied for " + pattern.title : path?.id === "install-command" ? "Install command copied" : "Component command copied";
+  if (button.classList.contains("copy-name")) status.textContent = "Name copied: " + text;
+  else if (pattern) status.textContent = "Prompt copied for " + pattern.title;
+  else status.textContent = path?.id === "install-command" ? "Install command copied" : "Component command copied";
   button.copyTimeout = setTimeout(() => copyFeedback(button, false), 1700);
 }
 
@@ -8712,7 +8730,13 @@ function showCard(card,d) {
   const label = d.title;
   card.innerHTML=`<div class="scene"></div>
     <div class="pattern-actions">
-      <button class="about" aria-label="View ${d.title} guidance"><span><b>${label}${icon("arrow-up-right")}</b><small>${categoryLabel(d)} · ${d.family.section}</small></span></button>
+      <div class="pattern-info">
+        <div class="pattern-title">
+          <button class="about" aria-label="View ${d.title} guidance"><b>${label}</b>${icon("arrow-up-right")}</button>
+          <button class="copy-name" data-tip="Copy name" aria-label="Copy name of ${label}">${icon("copy")}</button>
+        </div>
+        <small>${categoryLabel(d)} · ${d.family.section}</small>
+      </div>
       <button class="save-pattern"></button>
       <button class="copy-icon" data-tip="Copy prompt" aria-label="Copy prompt for ${d.title}">${icon("copy")}</button>
     </div>`;
@@ -8721,6 +8745,7 @@ function showCard(card,d) {
   updateFavorite(save,d);
   save.onclick=()=>toggleFavorite(save,d);
   card.querySelector(".about").onclick=()=>detail(d,{...navState});
+  card.querySelector(".copy-name").onclick=e=>copyText(e.currentTarget,d.title,d);
   card.querySelector(".copy-icon").onclick=e=>copyText(e.currentTarget,promptText(d),d);
 }
 function render() {
