@@ -1,0 +1,21 @@
+{
+  "key": "c42",
+  "i": 1,
+  "title": "Textarea",
+  "section": "Forms & Inputs",
+  "aliases": "",
+  "info": {
+    "Good for": "Writing a short profile bio.",
+    "UX principle": "Goal-gradient effect — Show how much space remains while the author writes.",
+    "How to do it": "Provide a labeled multiline Bio field with an example, an 80-character limit and a remaining counter. Preserve line breaks and allow vertical resizing.",
+    "Check": "Typing and pasting must update the same counter.",
+    "Layout": "Start with three lines of text and keep the 80-character counter outside the editable area. Update the count on each edit."
+  },
+  "category": "components",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 4,
+  "renderer": "c42",
+  "instructionField": "How to do it",
+  "panel": true
+}

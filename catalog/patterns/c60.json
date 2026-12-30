@@ -1,0 +1,21 @@
+{
+  "key": "c60",
+  "i": 1,
+  "title": "Avatar",
+  "section": "Data Display",
+  "aliases": "",
+  "info": {
+    "Good for": "Identifying a teammate at a glance.",
+    "UX principle": "Recognition over recall — Keep the account name next to both the photo and the initials.",
+    "How to do it": "Show a landscape avatar alongside the account name and a status dot with a text equivalent. Offer an initials fallback and a way to restore the image.",
+    "Check": "Keep the name available with either representation.",
+    "Layout": "Use a 48px circular avatar with centered initials. Place the presence dot beside Online under the name. Offer a switch between the photo and initials."
+  },
+  "category": "components",
+  "group": "Data Display",
+  "family": "",
+  "order": 3,
+  "renderer": "c60",
+  "instructionField": "How to do it",
+  "panel": true
+}

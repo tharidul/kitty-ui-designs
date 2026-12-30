@@ -1,0 +1,19 @@
+{
+  "key": "a10",
+  "i": 3,
+  "title": "Gravity dissolve",
+  "section": "Streaming, Loaders & Destruction",
+  "info": {
+    "Good for": "Removing a photo or dismissing a design preview.",
+    "Avoid": "Routine actions like deleting rows from a table.",
+    "What you see": "The picture breaks into pieces that fall faster as they drop.",
+    "How to do it": "Use a temporary copy for the pieces. Keep them inside the preview and fade them out as they fall.",
+    "Check": "Keep Undo easy to reach. Remove all the pieces when they finish falling."
+  },
+  "category": "motion",
+  "group": "Entrance & Exit",
+  "family": "Dismissal effects",
+  "order": 8,
+  "renderer": "a10",
+  "instructions": "On confirmed removal, break a decorative copy into a six-by-four grid. Let fragments fall up to 105px with varied rotation and opacity over 640ms. Preserve the actual removal and recovery behavior."
+}

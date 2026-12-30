@@ -1,0 +1,19 @@
+{
+  "key": "m10",
+  "i": 4,
+  "title": "Glitch",
+  "section": "Interactive Surfaces, Depth & Backgrounds",
+  "info": {
+    "Good for": "Game titles, album covers or playful lettering.",
+    "Avoid": "Payment screens, health information or other sensitive tasks.",
+    "What you see": "The letters briefly shift sideways and split into colors.",
+    "How to do it": "Start the effect only when someone asks for it. Keep it brief and avoid flashing.",
+    "Check": "Can you still read the word while it moves?"
+  },
+  "category": "motion",
+  "group": "Visual Effects",
+  "family": "",
+  "order": 4,
+  "renderer": "m10",
+  "instructions": "On deliberate activation, briefly offset clipped color copies of the text by a few pixels and settle within 350ms. Keep the original readable, avoid flashing or looping and hide duplicates from assistive technology."
+}

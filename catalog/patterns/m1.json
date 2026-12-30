@@ -1,0 +1,19 @@
+{
+  "key": "m1",
+  "i": 4,
+  "title": "Zoom through",
+  "section": "Page & Section Transitions",
+  "info": {
+    "Good for": "A portfolio opening or a short visual story.",
+    "Avoid": "Dashboards and pages people open many times a day.",
+    "What you see": "The picture grows as if you’re moving into the scene.",
+    "How to do it": "Scale the foreground more than distant layers. Use a reversible zoom control or a short section of native scrolling.",
+    "Check": "Is the full destination visible and usable with motion turned off?"
+  },
+  "category": "motion",
+  "group": "Entrance & Exit",
+  "family": "Page transitions",
+  "order": 1,
+  "renderer": "m1",
+  "instructions": "Zoom toward the selected region as the destination replaces the current view over 520ms. Anchor the transform to the source and reverse for return navigation. Keep the destination usable without the transition."
+}

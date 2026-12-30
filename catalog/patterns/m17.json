@@ -1,0 +1,19 @@
+{
+  "key": "m17",
+  "i": 4,
+  "title": "Line draw",
+  "section": "Typography, Data & Streaming",
+  "info": {
+    "Good for": "A route on a map, a simple chart or a signature.",
+    "Avoid": "Charts with many overlapping lines.",
+    "What you see": "The line appears as if a pen is drawing it.",
+    "How to do it": "Start with the line hidden and reveal it from one end to the other.",
+    "Check": "Keep the numbers readable. Show the whole line when motion is off."
+  },
+  "category": "motion",
+  "group": "Visual Effects",
+  "family": "",
+  "order": 7,
+  "renderer": "m17",
+  "instructions": "Reveal the chart stroke using its measured path length and animate the dash offset to zero over 1050ms. Keep data labels and the accessible summary available throughout."
+}

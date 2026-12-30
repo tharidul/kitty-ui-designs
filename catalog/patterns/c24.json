@@ -1,0 +1,18 @@
+{
+  "key": "c24",
+  "i": 1,
+  "title": "Storage breakdown",
+  "section": "Product interfaces",
+  "info": {
+    "Main idea": "Show what takes up space and how much is left.",
+    "Example": "Cloud storage meter",
+    "Check": "Make the values readable without color and include free space in the scale.",
+    "Layout": "Use an 11px rounded meter with proportional segments and a label for each. Align amounts along the trailing edge of the legend."
+  },
+  "category": "components",
+  "group": "Data Display",
+  "family": "",
+  "order": 0,
+  "renderer": "c24",
+  "instructions": "Show 80 of 100 GB used. Draw a segmented horizontal meter for Photos 48 GB, Video 24 GB and Docs 8 GB. Keep the remaining 20 GB visible. Select a labeled category to show its size and file count, with a clear selected state. Make the values readable without color and include free space in the scale."
+}

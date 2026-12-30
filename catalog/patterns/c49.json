@@ -1,0 +1,21 @@
+{
+  "key": "c49",
+  "i": 1,
+  "title": "Multiselect",
+  "section": "Selection",
+  "aliases": "multi select multiple",
+  "info": {
+    "Good for": "Picking more than one topic.",
+    "UX principle": "Progressive disclosure — Reveal the full checklist on demand while keeping the selected topics visible.",
+    "How to do it": "Build a Topics dropdown containing three independent checkboxes. Reflect choices in the trigger and keep it open for multiple selections. Include Done.",
+    "Check": "Retain choices on dismissal and allow keyboard toggling.",
+    "Layout": "Keep the selection summary visible above Art, Music and Travel. Align the checkbox rows and separate Done from the last choice."
+  },
+  "category": "components",
+  "group": "Selection",
+  "family": "",
+  "order": 5,
+  "renderer": "c49",
+  "instructionField": "How to do it",
+  "panel": true
+}

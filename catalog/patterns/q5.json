@@ -1,0 +1,17 @@
+{
+  "key": "q5",
+  "i": 6,
+  "title": "Buttons on one line",
+  "section": "Alignment, Layout & Mobile Stability",
+  "info": {
+    "Problem": "A long button label breaks onto two lines and pushes the buttons out of line.",
+    "How to fix it": "Use a short, clear label like “Pay now”. Let it wrap if space is tight.",
+    "Check": "Try a narrow phone, larger text and a longer translation. Can you see the whole label?"
+  },
+  "category": "polish",
+  "group": "Spacing & Layout",
+  "family": "",
+  "order": 1,
+  "renderer": "q5",
+  "instructions": "Keep short button labels on one line when space allows. Give the action room before compressing its text. Stack adjacent controls or let long labels wrap when necessary. Avoid clipping, shrinking type or forcing horizontal scrolling."
+}

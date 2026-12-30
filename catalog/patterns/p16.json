@@ -1,0 +1,21 @@
+{
+  "key": "p16",
+  "i": 5,
+  "title": "Tab indicator",
+  "section": "Bottom navigation",
+  "aliases": "bottom nav tab bar navbar mobile navigation",
+  "info": {
+    "Good for": "Screens where location needs a precise cue.",
+    "Avoid": "Shifting icons to accommodate the marker.",
+    "What you see": "A short blue line follows the current destination.",
+    "How to do it": "Center a thin marker above the current icon. Reserve its space and mirror its position in RTL. Skip movement with reduced motion.",
+    "Check": "Does the marker stay centered after resizing or reversing direction?",
+    "Layout": "Center a 3px blue indicator across half the active slot at the top edge. Move it in 180ms, mirror in RTL and skip travel for reduced motion."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "Bottom navigation",
+  "order": 5,
+  "renderer": "p16",
+  "instructions": "Build mobile bottom navigation. A short blue line follows the current destination. Center a thin marker above the current icon. Reserve its space and mirror its position in RTL. Skip movement with reduced motion."
+}

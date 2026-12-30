@@ -1,0 +1,21 @@
+{
+  "key": "c70",
+  "i": 1,
+  "title": "Statistics card",
+  "section": "Cards & Content",
+  "aliases": "stats KPI",
+  "info": {
+    "Good for": "Monitoring one metric over time.",
+    "UX principle": "Law of Prägnanz — Use one prominent total and a simple chart for the trend.",
+    "How to do it": "Show Visits with a large value, a short comparison and a compact bar chart. Switch between 7 and 30 days and update all three elements.",
+    "Check": "Label the time window and describe the trend in text.",
+    "Layout": "Keep Visits and its value above a 54px chart. Use the same plot area for the 7-day and 30-day views."
+  },
+  "category": "components",
+  "group": "Cards & Content",
+  "family": "",
+  "order": 7,
+  "renderer": "c70",
+  "instructionField": "How to do it",
+  "panel": true
+}

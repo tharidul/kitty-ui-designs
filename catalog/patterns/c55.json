@@ -1,0 +1,21 @@
+{
+  "key": "c55",
+  "i": 1,
+  "title": "Inline alert",
+  "section": "Feedback & Status",
+  "aliases": "",
+  "info": {
+    "Good for": "Explaining a recoverable failure where it occurred.",
+    "UX principle": "Law of proximity — Keep the retry action next to the explanation of the problem.",
+    "How to do it": "Show a local sync warning with a short explanation and Retry. Replace it with a success confirmation and allow replay.",
+    "Check": "Use words and an icon for each state and announce the result.",
+    "Layout": "Group the status icon with Sync paused and its explanation. Leave a separate action row for Retry or Replay and keep feedback in place."
+  },
+  "category": "components",
+  "group": "Feedback & Status",
+  "family": "",
+  "order": 5,
+  "renderer": "c55",
+  "instructionField": "How to do it",
+  "panel": true
+}

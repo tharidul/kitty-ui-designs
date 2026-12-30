@@ -1,0 +1,18 @@
+{
+  "key": "u14",
+  "i": 0,
+  "title": "Occam's razor",
+  "section": "Cognitive Load & Simplification",
+  "info": {
+    "Main idea": "When two designs do the same job, prefer the simpler one.",
+    "When it helps": "Several promotions lead to the same collection.",
+    "Example": "Compare the two layouts. Shop summer opens the collection in one step.",
+    "Check": "Verify that all legitimate outcomes remain reachable with fewer decisions."
+  },
+  "category": "ux",
+  "group": "Decision making",
+  "family": "",
+  "order": 1,
+  "renderer": "u14",
+  "instructions": "Remove duplicate choices, redundant labels and unnecessary steps that serve no distinct purpose. Preserve context, required safeguards and recovery paths."
+}

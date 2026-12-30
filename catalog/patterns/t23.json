@@ -1,0 +1,19 @@
+{
+  "key": "t23",
+  "i": 2,
+  "title": "Reasoning scroll",
+  "section": "Task progress",
+  "info": {
+    "Good for": "Showing short progress updates while a task runs.",
+    "Avoid": "Private reasoning or made-up status messages in a real app.",
+    "What you see": "Older updates slide up two lines at a time and fade at the edges.",
+    "How to do it": "Keep the latest update clear. Let people pause or look back at the full list.",
+    "Check": "Can you pause, resume and read every update without losing your place?"
+  },
+  "category": "motion",
+  "group": "Loading & Progress",
+  "family": "",
+  "order": 5,
+  "renderer": "t23",
+  "instructions": "As public task updates arrive, follow the newest entry only while the reader is at the end. Pause automatic scrolling when they scroll away and offer a return to the latest update. Preserve selection and avoid repeated announcements."
+}

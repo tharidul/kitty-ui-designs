@@ -1,0 +1,19 @@
+{
+  "key": "t16",
+  "i": 2,
+  "title": "Dropdown menu morph",
+  "section": "Buttons, Menus & Interactive Controls",
+  "info": {
+    "Good for": "A short menu like Create new.",
+    "Avoid": "Wide menus or the browser’s built-in list of choices.",
+    "What you see": "The menu seems to grow out of the button.",
+    "How to do it": "Start small at the corner closest to the button. Fade in and settle with a slight bounce.",
+    "Check": "Open it with the keyboard near a screen edge. Can you reach every choice?"
+  },
+  "category": "motion",
+  "group": "State Transitions",
+  "family": "Action menus",
+  "order": 2,
+  "renderer": "t16",
+  "instructions": "Expand the menu from its trigger, moving from 78% scale and 4px offset to its anchored position in 240ms. Match the transform origin to actual placement and restore focus on Escape."
+}

@@ -1,0 +1,21 @@
+{
+  "key": "c10",
+  "i": 1,
+  "title": "Stepper",
+  "section": "Controls & Inputs",
+  "info": {
+    "What it does": "Minus and plus buttons change a number one step at a time.",
+    "Good for": "Changing a quantity or moving through a short set of steps.",
+    "Avoid": "A single choice or a large number that’s faster to type.",
+    "Try this": "Give the new number a small bounce when it changes.",
+    "Check": "Can people tell the current value and limits? Disable a button when it can’t change the value.",
+    "Layout": "Use two equal 44px controls around a fixed-width tabular count. Keep both controls stationary as the number changes."
+  },
+  "category": "components",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 8,
+  "renderer": "c10",
+  "instructions": "Show a minus button, a live quantity starting at 1 and a plus button. Limit the value to 0–99 and disable each control at its limit.",
+  "example": "Adjust the number of totes in a shopping bag."
+}

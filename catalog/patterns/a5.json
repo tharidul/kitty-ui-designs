@@ -1,0 +1,19 @@
+{
+  "key": "a5",
+  "i": 3,
+  "title": "Fast-exit modal",
+  "section": "Navigation, Modals & Media",
+  "info": {
+    "Good for": "A dialog that opens with a short animation.",
+    "Avoid": "Sidebars that stay open or panels that fill the screen.",
+    "What you see": "The dialog closes faster than it opens.",
+    "How to do it": "Start at 95% size and grow to full size in 280 ms. Shrink slightly and fade out in about 150 ms.",
+    "Check": "Close it right away. Does the dim background disappear and focus return to the opening button?"
+  },
+  "category": "motion",
+  "group": "Entrance & Exit",
+  "family": "",
+  "order": 9,
+  "renderer": "a5",
+  "instructions": "Open the modal from 95% scale and a 12px offset in 280ms. Exit in 150ms with the backdrop fading in sync. Keep the background inert until dismissal and return focus to the opener."
+}

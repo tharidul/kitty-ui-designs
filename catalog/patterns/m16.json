@@ -1,0 +1,19 @@
+{
+  "key": "m16",
+  "i": 4,
+  "title": "Liquid motion",
+  "section": "Interactive Surfaces, Depth & Backgrounds",
+  "info": {
+    "Good for": "A photo in an art gallery or portfolio.",
+    "Avoid": "Small profile photos or a busy product list.",
+    "What you see": "A ripple briefly bends the image.",
+    "How to do it": "Bend the image slightly, then let it settle. Show the original if the effect isn’t supported.",
+    "Check": "Stop when the pointer leaves. Does the rest of the page stay smooth?"
+  },
+  "category": "motion",
+  "group": "Visual Effects",
+  "family": "",
+  "order": 6,
+  "renderer": "m16",
+  "instructions": "On pointer movement, apply a localized, low-amplitude displacement to the image layer. Clip to the frame, settle within 960ms and remove the filter at rest. Leave text and controls undistorted."
+}

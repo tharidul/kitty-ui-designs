@@ -1,0 +1,19 @@
+{
+  "key": "t31",
+  "i": 2,
+  "title": "Text morph",
+  "section": "Named effects",
+  "info": {
+    "Good for": "Short labels with a shared word.",
+    "Avoid": "Unrelated labels or long translations.",
+    "What you see": "The word Save slides as the rest of the label changes.",
+    "How to do it": "Center Save draft and Save changes in a fixed button. Keep Save mounted. Measure its position before and after the update and translate it from the old position. Crossfade only the changing words over 180ms. Cancel stale fades on repeat taps. Hide outgoing text from assistive technology.",
+    "Check": "Is the active name correct even during a rapid reversal?"
+  },
+  "category": "motion",
+  "group": "Text & Numbers",
+  "family": "Label changes",
+  "order": 4,
+  "renderer": "t31",
+  "instructions": "When a label changes, retain shared words, measure their old and new positions and move them between those positions over 180ms. Crossfade only the changed words and expose one current accessible name."
+}

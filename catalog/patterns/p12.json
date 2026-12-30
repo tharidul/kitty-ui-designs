@@ -1,0 +1,21 @@
+{
+  "key": "p12",
+  "i": 5,
+  "title": "Floating pill",
+  "section": "Bottom navigation",
+  "aliases": "bottom nav tab bar navbar mobile navigation",
+  "info": {
+    "Good for": "An inset bar above a scrolling feed.",
+    "Avoid": "Covering the last item in a list.",
+    "What you see": "A white capsule floats above the bottom edge.",
+    "How to do it": "Inset the capsule on both sides. Use a soft shadow and reserve space for the bar, its gap and the safe area.",
+    "Check": "Scroll to the end. Is the final action fully reachable?",
+    "Layout": "Inset the white pill by 8px with 6px padding, 40px corners and a soft shadow. Keep the outer destinations clear of the curve."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "Bottom navigation",
+  "order": 1,
+  "renderer": "p12",
+  "instructions": "Build mobile bottom navigation. A white capsule floats above the bottom edge. Inset the capsule on both sides. Use a soft shadow and reserve space for the bar, its gap and the safe area."
+}

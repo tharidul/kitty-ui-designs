@@ -1,0 +1,19 @@
+{
+  "key": "m7",
+  "i": 4,
+  "title": "Kinetic typography",
+  "section": "Typography, Data & Streaming",
+  "info": {
+    "Good for": "A short headline or brand name.",
+    "Avoid": "Paragraphs and labels people need to read quickly.",
+    "What you see": "Letters move into place one after another.",
+    "How to do it": "Give each letter a brief movement. Keep the whole phrase together for screen readers.",
+    "Check": "Does the text wrap naturally? Can a screen reader read it as one phrase?"
+  },
+  "category": "motion",
+  "group": "Text & Numbers",
+  "family": "Text animation",
+  "order": 7,
+  "renderer": "m7",
+  "instructions": "Reveal the changed phrase with a small per-letter rise and rotation over 420ms at 55ms intervals. Respect grapheme boundaries, limit the total delay and retain a single accessible phrase."
+}

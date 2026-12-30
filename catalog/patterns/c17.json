@@ -1,0 +1,21 @@
+{
+  "key": "c17",
+  "i": 1,
+  "title": "Skeleton screen",
+  "section": "Content, Status & Feedback",
+  "info": {
+    "What it does": "Simple shapes hold space while the real content loads.",
+    "Good for": "Profiles, cards or lists that take time to appear.",
+    "Avoid": "Content that’s ready right away.",
+    "Try this": "Move a soft light across the shapes and stop it before the content appears.",
+    "Check": "Does the page stay still when loading ends? Screen readers should skip the shapes.",
+    "Layout": "Reserve a 48px avatar and two lines of text. Loading and loaded content occupy the same space."
+  },
+  "category": "components",
+  "group": "Feedback & Status",
+  "family": "",
+  "order": 1,
+  "renderer": "c17",
+  "instructions": "Show a profile skeleton with an avatar circle and two text bars. Set aria-busy while pending and hide decorative shapes from assistive technology. Replace it in place when data arrives.",
+  "example": "Reload a team profile."
+}

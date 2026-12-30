@@ -1,0 +1,18 @@
+{
+  "key": "u21",
+  "i": 0,
+  "title": "Hick's law",
+  "section": "Decision making & memory",
+  "info": {
+    "Main idea": "Decisions can take longer as the number of similar choices grows.",
+    "When it helps": "A long format list slows down a routine export.",
+    "Example": "Choose PNG or JPG, or open More formats to select PDF.",
+    "Check": "Verify that a less common option can still be found, chosen and recognized afterward."
+  },
+  "category": "ux",
+  "group": "Decision making",
+  "family": "",
+  "order": 3,
+  "renderer": "u21",
+  "instructions": "Reduce competing decisions by grouping related options and prioritizing the common path. Keep alternatives discoverable, show the current selection and avoid hiding required choices."
+}

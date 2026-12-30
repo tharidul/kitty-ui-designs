@@ -1,0 +1,19 @@
+{
+  "key": "t6",
+  "i": 2,
+  "title": "Icon swap",
+  "section": "Buttons, Menus & Interactive Controls",
+  "info": {
+    "Good for": "Buttons that switch between Play and Pause, Copy and Done, or Menu and Close.",
+    "Avoid": "Icons that always mean the same thing.",
+    "What you see": "One icon shrinks as the next comes into view.",
+    "How to do it": "Fade between the two sizes over 150–200 ms. Add a little blur if needed.",
+    "Check": "Tap twice quickly. Do the icon and screen reader label still match the action?"
+  },
+  "category": "motion",
+  "group": "Microinteractions",
+  "family": "Icon changes",
+  "order": 6,
+  "renderer": "t6",
+  "instructions": "Swap the current control icon when its action changes. Shrink the outgoing glyph to 50% and bring the next through 118% to rest in 180ms. Update the accessible name immediately."
+}

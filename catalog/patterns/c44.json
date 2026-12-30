@@ -1,0 +1,21 @@
+{
+  "key": "c44",
+  "i": 1,
+  "title": "Phone input",
+  "section": "Forms & Inputs",
+  "aliases": "telephone",
+  "info": {
+    "Good for": "Pairing an international calling code with a local number.",
+    "UX principle": "Law of proximity — Keep the prefix and local number together so their relationship stays clear.",
+    "How to do it": "Put a calling-code picker beside a telephone input. Show a formatted preview using the chosen prefix. Allow punctuation and preserve the typed number when switching countries.",
+    "Check": "Label both controls and keep leading zeros.",
+    "Layout": "Offer +1, +44 and +94. Align the prefix and number at the same height and wrap the pair on narrow screens. Place the preview below both."
+  },
+  "category": "components",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 6,
+  "renderer": "c44",
+  "instructionField": "How to do it",
+  "panel": true
+}

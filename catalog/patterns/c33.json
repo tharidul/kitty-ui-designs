@@ -1,0 +1,26 @@
+{
+  "key": "c33",
+  "i": 1,
+  "title": "Secondary button",
+  "section": "Buttons & Actions",
+  "aliases": "",
+  "info": {
+    "Good for": "Offering a reversible alternative to a primary action.",
+    "UX principle": "Law of proximity — Keep the secondary action visually distinct from an adjacent primary action.",
+    "How to do it": "Show a quiet outlined action. Call the preview handler without submitting a form.",
+    "Check": "Check that Preview never invokes the primary action.",
+    "Layout": "Use a white surface, a thin #847f99 outline and a leading eye icon. Size to content."
+  },
+  "category": "components",
+  "group": "Buttons & Actions",
+  "family": "",
+  "order": 4,
+  "renderer": "c33",
+  "instructionField": "How to do it",
+  "example": "Preview an excerpt before publishing.",
+  "control": {
+    "label": "Preview",
+    "icon": "eye",
+    "tone": "#342955"
+  }
+}

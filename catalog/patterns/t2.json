@@ -1,0 +1,19 @@
+{
+  "key": "t2",
+  "i": 2,
+  "title": "Number pop-in",
+  "section": "Loading, Text & Numbers",
+  "info": {
+    "Good for": "Prices, totals, badges and page numbers.",
+    "Avoid": "A timer that changes several times a second.",
+    "What you see": "The digits appear one after another.",
+    "How to do it": "Leave 25–40 ms between changing digits. Use numbers that all take up the same width.",
+    "Check": "Does the number stay in place? Can a screen reader read the final value?"
+  },
+  "category": "motion",
+  "group": "Text & Numbers",
+  "family": "Number changes",
+  "order": 0,
+  "renderer": "t2",
+  "instructions": "When a numeric value appears, reveal digits from 12px below over 300ms with a 35ms stagger. Reserve the formatted width and expose the final value immediately as one accessible string."
+}

@@ -1,0 +1,19 @@
+{
+  "key": "t11",
+  "i": 2,
+  "title": "Input clear with dissolve",
+  "section": "Forms, Validation & Feedback",
+  "info": {
+    "Good for": "Search and filter fields with a clear button.",
+    "Avoid": "Passwords, private information or very short entries.",
+    "What you see": "The words seem to dissolve as the field clears.",
+    "How to do it": "Empty the field right away. For public text, you can fade out a temporary copy with soft shadows.",
+    "Check": "Can you start typing again immediately? Never make a copy of private text."
+  },
+  "category": "motion",
+  "group": "Microinteractions",
+  "family": "",
+  "order": 8,
+  "renderer": "t11",
+  "instructions": "When Clear is activated, empty the field immediately and restore input focus. Dissolve a decorative mask with up to 6px blur over 320ms, without copying the entered value or obscuring new input."
+}

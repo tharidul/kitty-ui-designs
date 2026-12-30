@@ -1,0 +1,17 @@
+{
+  "key": "q3",
+  "i": 6,
+  "title": "24 fps or more",
+  "section": "Accessibility, Metadata & Performance",
+  "info": {
+    "Problem": "A jerky animation can make the whole page feel slow.",
+    "How to fix it": "For a progress bar, stretch the fill from the left edge instead of changing its width every frame. Below 24 frames per second is a warning sign. Aim higher.",
+    "Check": "Try the animation on the device people use. Does it skip or make nearby items move?"
+  },
+  "category": "polish",
+  "group": "Performance & Polish",
+  "family": "",
+  "order": 0,
+  "renderer": "q3",
+  "instructions": "Profile the slow animation before changing it. Remove repeated layout reads, minimize repaint area and favor transforms and opacity. Aim for the display refresh rate and treat sustained rates below 24 fps as a warning. Respect reduced motion."
+}

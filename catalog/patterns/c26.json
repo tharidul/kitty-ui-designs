@@ -1,0 +1,18 @@
+{
+  "key": "c26",
+  "i": 1,
+  "title": "Interactive data card",
+  "section": "Product interfaces",
+  "info": {
+    "Main idea": "A total makes more sense when people can inspect its parts.",
+    "Example": "Monthly spending breakdown",
+    "Check": "Make the numbers add up and expose the same values without a chart.",
+    "Layout": "Align a 65px ring with the spending total. Keep category names and amounts in stable columns while the selected segment changes."
+  },
+  "category": "components",
+  "group": "Cards & Content",
+  "family": "",
+  "order": 0,
+  "renderer": "c26",
+  "instructions": "Pair a flat ring chart with March spending of $800. Let people select Rent $480, Food $200 or Travel $120 to see its percentage and amount. Keep the total in view, highlight the chosen segment and announce the new value. Make the numbers add up and expose the same values without a chart."
+}

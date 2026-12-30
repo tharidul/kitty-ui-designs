@@ -1,0 +1,17 @@
+{
+  "key": "q7",
+  "i": 6,
+  "title": "Slashed zeros in code",
+  "section": "Typography & Readability",
+  "info": {
+    "Problem": "People mix up the number 0 and the letter O in codes.",
+    "How to fix it": "Choose a font that puts a slash through zero. Use that style only where the difference matters.",
+    "Check": "Can you tell 0 and O apart? Copy the code and check that the characters stay the same."
+  },
+  "category": "polish",
+  "group": "Typography",
+  "family": "",
+  "order": 0,
+  "renderer": "q7",
+  "instructions": "Where codes mix letters and digits, enable slashed zeros with font-variant-numeric or a compatible font. Preserve the underlying characters, leading zeros and clipboard value."
+}

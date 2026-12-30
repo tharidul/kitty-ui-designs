@@ -1,0 +1,21 @@
+{
+  "key": "c1",
+  "i": 1,
+  "title": "Bottom sheet",
+  "section": "Overlays & Panels",
+  "info": {
+    "What it does": "A panel slides up from the bottom of the screen.",
+    "Good for": "Quick choices on a phone, like picking a size or viewing a place on a map.",
+    "Avoid": "Long desktop tasks. Use a full page for those.",
+    "Try this": "Open the sheet, choose a size and dismiss it with Escape or Cancel.",
+    "Check": "Can you close it with a button? When you scroll inside, does the page behind it stay still?",
+    "Layout": "Constrain the sheet to 410px, round its top corners to 22px and leave room for the bottom safe area. Keep the size choices together above the full-width action. Give every size, close and action control a target of at least 44px. Allow actions to wrap."
+  },
+  "category": "components",
+  "group": "Overlays & Dialogs",
+  "family": "Panels & dialogs",
+  "order": 0,
+  "renderer": "c1",
+  "instructions": "Use a single Choose size trigger. Center the down chevron and label vertically in a horizontal row with an 8px gap and a minimum height of 44px. Slide a rounded sheet up from the bottom over a dim backdrop in 280ms. Include a close button, heading, helper text, XS through XL radios with M selected, Cancel and Add to bag. Slide out in 150ms. On success show the chosen size and Undo. Keep focus inside, support Escape and outside dismissal, restore focus, lock background scrolling and respect safe areas.",
+  "example": "Choose a size from a product card."
+}

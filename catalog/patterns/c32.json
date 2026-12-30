@@ -1,0 +1,26 @@
+{
+  "key": "c32",
+  "i": 1,
+  "title": "Primary button",
+  "section": "Buttons & Actions",
+  "aliases": "",
+  "info": {
+    "Good for": "Completing the main step in a flow.",
+    "UX principle": "Von Restorff effect — Give the main action the strongest contrast.",
+    "How to do it": "Use a single high-contrast action with a decorative paper plane before the label. Call the supplied action once per activation.",
+    "Check": "Verify Enter, Space and pointer activation. Disabled controls must ignore activation.",
+    "Layout": "Use a violet fill with white text and a subtle inset edge. Keep a 150px minimum width where space permits. Show a check and Published for 1.6 seconds on successful activation. Suppress duplicate activation during confirmation."
+  },
+  "category": "components",
+  "group": "Buttons & Actions",
+  "family": "",
+  "order": 3,
+  "renderer": "c32",
+  "instructionField": "How to do it",
+  "example": "Publish a newsletter draft and undo publication.",
+  "control": {
+    "label": "Publish",
+    "icon": "send",
+    "tone": "#593adc"
+  }
+}

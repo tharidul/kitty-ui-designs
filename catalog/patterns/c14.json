@@ -1,0 +1,20 @@
+{
+  "key": "c14",
+  "i": 1,
+  "title": "Range slider",
+  "section": "Controls & Inputs",
+  "info": {
+    "What it does": "Two sliders set the lowest and highest values.",
+    "Good for": "Choosing a price range or narrowing a list by size.",
+    "Avoid": "Exact amounts unless people can type them too.",
+    "Try this": "Make the part you drag grow slightly while you hold it.",
+    "Check": "Label both ends and check that the minimum can’t go above the maximum.",
+    "Layout": "Give each thumb a separate 44px interaction row. Align the track endpoints and use tabular digits for the shared readout."
+  },
+  "category": "components",
+  "group": "Selection",
+  "family": "",
+  "order": 1,
+  "renderer": "c14",
+  "instructions": "Stack two labeled sliders from 0 to 100 below a shared “25 – 75” readout. Start at 25 and 75. Update both displayed values during input and prevent either limit from crossing the other. Support precise arrow-key changes and touch dragging. Keep the lower and upper controls clearly distinguished. Show the number of matching products or a hint to widen the range."
+}

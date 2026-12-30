@@ -1,0 +1,17 @@
+{
+  "key": "q8",
+  "i": 6,
+  "title": "Fade overlaps as a group",
+  "section": "Color, Gradients & Shadows",
+  "info": {
+    "Problem": "Fading overlapping shapes separately makes the places where they meet look darker.",
+    "How to fix it": "Group the shapes and fade the whole group at once.",
+    "Check": "Pause halfway through. Are the overlapping parts the same shade as the rest?"
+  },
+  "category": "polish",
+  "group": "Colors & Contrast",
+  "family": "",
+  "order": 2,
+  "renderer": "q8",
+  "instructions": "Apply opacity to the shared wrapper of overlapping graphic elements so their intersections fade evenly. Keep unrelated text, controls and focus indicators outside that fading layer."
+}

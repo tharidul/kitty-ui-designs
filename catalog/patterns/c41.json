@@ -1,0 +1,22 @@
+{
+  "key": "c41",
+  "i": 1,
+  "title": "Search input",
+  "section": "Forms & Inputs",
+  "aliases": "",
+  "info": {
+    "Good for": "Finding an item in a short collection.",
+    "UX principle": "Recognition over recall — Keep the search label visible as people type.",
+    "How to do it": "Build a Search prints field with a leading search icon and a labeled clear action. Show clear only when the value is nonempty. Clear restores focus and reports the empty query to the caller.",
+    "Check": "Check clearing by keyboard and retaining focus.",
+    "Layout": "Keep both icons inside one outline. Reserve space at the right edge for the clear action."
+  },
+  "category": "components",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 3,
+  "renderer": "c41",
+  "instructionField": "How to do it",
+  "panel": true,
+  "example": "Search a collection of prints."
+}

@@ -1,0 +1,19 @@
+{
+  "key": "s9",
+  "i": 7,
+  "title": "Rounded Blue Minimalism",
+  "section": "Visual style",
+  "aliases": "visual style theme social media rounded blue white",
+  "info": {
+    "What you see": "Set opaque white panels on cool #f1f3f6 with 28px corners, faint grey edges and a shallow shadow. Leave backgrounds unblurred.",
+    "How to do it": "Use bold #1261cc sans headings, near-black labels and slate metadata. Give icon actions circular pale blue surfaces and repeat blue on selected controls. Round existing media corners to 16px.",
+    "Check": "Check that unselected outlines remain clear on white and that selected actions have a visible mark.",
+    "Try this": "Select Visual design and watch the progress change from 1 of 3 to 2 of 3."
+  },
+  "category": "themes",
+  "group": "Minimal",
+  "family": "Minimal themes",
+  "order": 1,
+  "renderer": "s9",
+  "instructions": "Set opaque white panels on cool #f1f3f6 with 28px corners, faint grey edges and a shallow shadow. Leave backgrounds unblurred. Use bold #1261cc sans headings, near-black labels and slate metadata. Give icon actions circular pale blue surfaces and repeat blue on selected controls. Round existing media corners to 16px."
+}

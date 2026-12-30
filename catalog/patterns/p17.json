@@ -1,0 +1,21 @@
+{
+  "key": "p17",
+  "i": 5,
+  "title": "iOS dock",
+  "section": "Bottom navigation",
+  "aliases": "bottom nav tab bar navbar mobile navigation",
+  "info": {
+    "Good for": "A subdued inset navigation surface.",
+    "Avoid": "Assuming a fixed home indicator height.",
+    "What you see": "A softly rounded translucent dock groups the destinations.",
+    "How to do it": "Use a pale neutral tint, continuous rounded corners and a subtle border. Keep clear of the gesture area and fall back to a solid surface.",
+    "Check": "Check home indicator clearance in portrait and landscape.",
+    "Layout": "Inset a translucent neutral dock with 20px corners. Align the five icon and label stacks and leave the home indicator unobstructed."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "Bottom navigation",
+  "order": 6,
+  "renderer": "p17",
+  "instructions": "Build mobile bottom navigation. A softly rounded translucent dock groups the destinations. Use a pale neutral tint, continuous rounded corners and a subtle border. Keep clear of the gesture area and fall back to a solid surface."
+}

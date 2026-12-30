@@ -18,6 +18,8 @@ sha256sum kitty-ui-designs-VERSION.zip
 
 On macOS use `shasum -a 256` and on Windows use `Get-FileHash -Algorithm SHA256`. Stop if the digest differs. A checksum included alongside an untrusted archive cannot establish who published it. See [Security](SECURITY.md).
 
+Open the extracted `index.html` locally to see the gallery for that skill version. Keep the gallery and skills from the same archive. The installed skills work without Node or the catalog sources. See [maintenance](MAINTENANCE.md) to verify the generated files.
+
 ## Install a reviewed snapshot with npx
 
 From your target project, replace the path below with the absolute path to the verified copy. This uses local skill files and can still download the CLI from npm. For a fully offline install, skip this command and copy the folders manually.

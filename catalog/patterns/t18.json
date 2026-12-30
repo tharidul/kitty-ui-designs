@@ -1,0 +1,20 @@
+{
+  "key": "t18",
+  "i": 2,
+  "title": "Like button",
+  "section": "Buttons, Menus & Interactive Controls",
+  "info": {
+    "Good for": "Likes, favorites and bookmarks.",
+    "Avoid": "Approvals, checkboxes or account settings.",
+    "What you see": "A soft ring opens around the heart as three smaller hearts and glints rise.",
+    "How to do it": "Fill the heart immediately and let it spring from 82% through 129% to rest over 330ms. Expand a fine rose ring and float three hearts of different sizes along separate arcs, with a few warm glints. Let the tallest heart arrive last. Cancel the burst on unfavorite. Preserve pressed state and recover on save failure.",
+    "Check": "Tap quickly and try a failed save. Does the heart show what was actually saved?"
+  },
+  "aliases": "bursts burst animations celebration reactions",
+  "category": "motion",
+  "group": "Celebrations & Reactions",
+  "family": "Reaction bursts",
+  "order": 0,
+  "renderer": "t18",
+  "instructions": "On favorite, fill the heart immediately and spring it from 82% through 129% to rest over 330ms. Expand a fine ring and float three hearts along different arcs with a few warm glints. Cancel on unfavorite and roll back failed saves."
+}

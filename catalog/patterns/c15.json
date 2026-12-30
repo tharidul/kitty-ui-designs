@@ -1,0 +1,21 @@
+{
+  "key": "c15",
+  "i": 1,
+  "title": "Chips",
+  "section": "Controls & Inputs",
+  "info": {
+    "What it does": "Small buttons let people turn filters on or off.",
+    "Good for": "Choosing several topics or adding tags.",
+    "Avoid": "Moving between the main pages of a site.",
+    "Try this": "Select two filters, then clear both.",
+    "Check": "Check multiple selections and clearing the last filter.",
+    "Layout": "Wrap white pills with 8px gaps and a 44px height. Fill selected pills with #242326 and use white text."
+  },
+  "category": "components",
+  "group": "Selection",
+  "family": "",
+  "order": 115,
+  "renderer": "c15",
+  "instructions": "Show Art, Travel and Food as independent pill buttons with Art initially active. Toggle aria-pressed, retain focus and allow any number of selections. Notify the caller of changes.",
+  "example": "Filter saved guides by topic."
+}

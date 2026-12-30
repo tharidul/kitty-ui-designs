@@ -1,0 +1,19 @@
+{
+  "key": "m4",
+  "i": 4,
+  "title": "Count-up",
+  "section": "Typography, Data & Streaming",
+  "info": {
+    "Good for": "Showing a total like visits, sales or money raised.",
+    "Avoid": "Live prices that change many times a second.",
+    "What you see": "The number rises smoothly to the final total.",
+    "How to do it": "Count up using the reader’s number format. Use digits of equal width to avoid jumps.",
+    "Check": "Can a screen reader announce the final amount once, including any decimal places?"
+  },
+  "category": "motion",
+  "group": "Text & Numbers",
+  "family": "Number changes",
+  "order": 2,
+  "renderer": "m4",
+  "instructions": "Animate from the current numeric value to the new value with a short ease-out. Keep locale formatting, precision and units intact, use tabular digits and retarget from the current display on updates."
+}

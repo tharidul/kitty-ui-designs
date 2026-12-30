@@ -1,0 +1,18 @@
+{
+  "key": "u13",
+  "i": 0,
+  "title": "Pareto principle",
+  "section": "Cognitive Load & Simplification",
+  "info": {
+    "Main idea": "A small set of tools may account for much of the work.",
+    "When it helps": "A crowded toolbar slows down frequent edits.",
+    "Example": "Try Crop and Brightness, then open More to find Flip, Cut and Color.",
+    "Check": "Can people reach common tasks faster while still finding every secondary action?"
+  },
+  "category": "ux",
+  "group": "Decision making",
+  "family": "",
+  "order": 0,
+  "renderer": "u13",
+  "instructions": "Use available evidence to give frequent, high-value actions direct access. Keep less frequent options discoverable. If frequency is unknown, state the assumption before changing priorities."
+}

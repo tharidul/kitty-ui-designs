@@ -1,0 +1,21 @@
+{
+  "key": "c18",
+  "i": 1,
+  "title": "Pagination",
+  "section": "Navigation & Structure",
+  "info": {
+    "What it does": "Numbered buttons let people jump to a page of results.",
+    "Good for": "Long tables, invoices or search results.",
+    "Avoid": "A feed people want to browse without stopping.",
+    "Try this": "Slide the highlight to the current page number.",
+    "Check": "Can you tell which page you’re on? Do filters stay in place when you switch pages?",
+    "Layout": "Place a 10-item range summary above four evenly spaced 44px controls. Use a filled current page and a separate focus outline."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "",
+  "order": 11,
+  "renderer": "c18",
+  "instructions": "Show four numbered page buttons with page one selected. Update aria-current and a polite range summary as each page changes. Preserve the active filters.",
+  "example": "Browse four pages of invoices."
+}

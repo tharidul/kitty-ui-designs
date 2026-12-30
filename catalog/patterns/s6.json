@@ -1,0 +1,19 @@
+{
+  "key": "s6",
+  "i": 7,
+  "title": "Aurora Gradients",
+  "section": "Visual style",
+  "aliases": "visual style theme Blend mint, violet and pink across the backdrop and progress fills. Keep panels opaque #fcfbff with 22px corners, a light border, no blur and a violet shadow.",
+  "info": {
+    "What you see": "Blend mint, violet and pink across the backdrop and progress fills. Keep panels opaque #fcfbff with 22px corners, a light border, no blur and a violet shadow.",
+    "How to do it": "Use bold sans headings and #5636ba accents with deep navy body text.",
+    "Check": "Keep text on solid surfaces and check the full gradient at narrow widths.",
+    "Try this": "Select Visual design and watch the progress change from 1 of 3 to 2 of 3."
+  },
+  "category": "themes",
+  "group": "Gradients",
+  "family": "",
+  "order": 0,
+  "renderer": "s6",
+  "instructions": "Blend mint, violet and pink across the backdrop and progress fills. Keep panels opaque #fcfbff with 22px corners, a light border, no blur and a violet shadow. Use bold sans headings and #5636ba accents with deep navy body text."
+}

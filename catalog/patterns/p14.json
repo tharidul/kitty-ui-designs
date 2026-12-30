@@ -1,0 +1,21 @@
+{
+  "key": "p14",
+  "i": 5,
+  "title": "Center action button",
+  "section": "Bottom navigation",
+  "aliases": "bottom nav tab bar navbar mobile navigation",
+  "info": {
+    "Good for": "Apps where adding content is a frequent action.",
+    "Avoid": "Using the plus button as a fifth page.",
+    "What you see": "Tap the raised plus to see quick actions for the current page.",
+    "How to do it": "Place a named Create button between two pairs of links. Open a compact group of labeled actions above the bar. Offer Add print, New album and Save pair in the gallery demo. Only open a picker after Add print. Keep the current page selected and return focus to the plus on dismissal. Support a second tap and Escape.",
+    "Check": "Can you choose an action or close the options without changing pages or opening the keyboard?",
+    "Layout": "Raise the circular blue 48px plus by 22px. Keep the action menu clear of the other destinations. Never open a text field on the first tap."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "Bottom navigation",
+  "order": 3,
+  "renderer": "p14",
+  "instructions": "Build mobile bottom navigation. Tap the raised plus to see quick actions for the current page. Place a named Create button between two pairs of links. Open a compact group of labeled actions above the bar. Offer Add print, New album and Save pair in the gallery demo. Only open a picker after Add print. Keep the current page selected and return focus to the plus on dismissal. Support a second tap and Escape."
+}

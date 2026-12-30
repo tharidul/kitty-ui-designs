@@ -1,0 +1,22 @@
+{
+  "key": "c51",
+  "i": 1,
+  "title": "Slider",
+  "section": "Selection",
+  "aliases": "",
+  "info": {
+    "Good for": "Adjusting one continuous value.",
+    "UX principle": "Fitts's law — Make the full track draggable with enough vertical space for a fingertip.",
+    "How to do it": "Connect a Zoom range input to a live percentage. Start at 115%, allow 100% to 180% in steps of 5%, and emit each new value.",
+    "Check": "Check that arrow keys update the readout.",
+    "Layout": "Place the Zoom label above the range and the percentage below it."
+  },
+  "category": "components",
+  "group": "Selection",
+  "family": "",
+  "order": 7,
+  "renderer": "c51",
+  "instructionField": "How to do it",
+  "panel": true,
+  "example": "Zoom a landscape print."
+}

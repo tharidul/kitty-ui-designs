@@ -1,0 +1,21 @@
+{
+  "key": "c59",
+  "i": 1,
+  "title": "Sortable table",
+  "section": "Data Display",
+  "aliases": "data table",
+  "info": {
+    "Good for": "Comparing small numeric datasets.",
+    "UX principle": "Law of similarity — Align values of the same kind so readers can scan down a column.",
+    "How to do it": "Use a semantic table with three print names and sales. Make both column headers buttons. Sort text alphabetically and quantities numerically with a visible direction marker.",
+    "Check": "Set aria-sort on the active column only.",
+    "Layout": "Align print names to the start and numeric sales to the end. Reserve space for the sort arrow inside each sortable heading."
+  },
+  "category": "components",
+  "group": "Data Display",
+  "family": "",
+  "order": 2,
+  "renderer": "c59",
+  "instructionField": "How to do it",
+  "panel": true
+}

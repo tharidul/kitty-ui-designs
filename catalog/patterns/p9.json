@@ -1,0 +1,17 @@
+{
+  "key": "p9",
+  "i": 5,
+  "title": "Enter key hint",
+  "section": "Inputs & Virtual Keyboards",
+  "info": {
+    "Problem": "The keyboard says Return when the action is really Search, Send or Next.",
+    "How to fix it": "Set enterkeyhint to match the action. Make sure pressing the key also runs that action.",
+    "Check": "Press the key once. Does the promised action happen exactly once?"
+  },
+  "category": "polish",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 6,
+  "renderer": "p9",
+  "instructions": "Match enterkeyhint to the actual next action. Connect the keyboard action to the existing focus or submit handler, preserving multiline entry and avoiding duplicate submission."
+}

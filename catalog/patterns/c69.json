@@ -1,0 +1,21 @@
+{
+  "key": "c69",
+  "i": 1,
+  "title": "Notification card",
+  "section": "Cards & Content",
+  "aliases": "",
+  "info": {
+    "Good for": "Reviewing a recent update.",
+    "UX principle": "Law of proximity — Keep the read action inside the message it affects.",
+    "How to do it": "Show a sender, a shared-file message, relative time and read status. Provide a reversible Mark read control and distinguish unread content with a dot and text.",
+    "Check": "Update both the visual cue and action label.",
+    "Layout": "Align the unread dot with the sender. Let the shared file name wrap and put the read action below the message and timestamp."
+  },
+  "category": "components",
+  "group": "Cards & Content",
+  "family": "",
+  "order": 6,
+  "renderer": "c69",
+  "instructionField": "How to do it",
+  "panel": true
+}

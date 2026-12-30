@@ -1,0 +1,19 @@
+{
+  "key": "t12",
+  "i": 2,
+  "title": "Skeleton loader and reveal",
+  "section": "Loading, Text & Numbers",
+  "info": {
+    "Good for": "A profile or card that takes time to load.",
+    "Avoid": "Tiny labels or updates that appear right away.",
+    "What you see": "The blank shapes fade as the real content appears.",
+    "How to do it": "Save enough space for the finished card. Fade the shapes out as you bring the content into focus.",
+    "Check": "Try a slow connection. Does the rest of the page stay in place?"
+  },
+  "category": "motion",
+  "group": "Loading & Progress",
+  "family": "Loading reveals",
+  "order": 3,
+  "renderer": "t12",
+  "instructions": "During loading, match skeleton dimensions to the final content. Once ready, fade the placeholders and reveal content from a 4px offset over 260ms. Expose loading status once and handle errors without leaving skeletons running."
+}

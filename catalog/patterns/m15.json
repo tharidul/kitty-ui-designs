@@ -1,0 +1,19 @@
+{
+  "key": "m15",
+  "i": 4,
+  "title": "Flip",
+  "section": "Interactive Surfaces, Depth & Backgrounds",
+  "info": {
+    "Good for": "Flashcards or a preview with a front and back.",
+    "Avoid": "Long text that won’t fit on the card.",
+    "What you see": "The card turns over to show the other side.",
+    "How to do it": "Turn the card halfway, change the content, then finish the turn.",
+    "Check": "Can you flip it with the keyboard? Only the visible side should be readable or clickable."
+  },
+  "category": "motion",
+  "group": "State Transitions",
+  "family": "",
+  "order": 7,
+  "renderer": "m15",
+  "instructions": "Rotate the two faces around the vertical axis over 350ms using perspective and hidden backfaces. Expose only the active face to interaction and move focus safely before hiding content."
+}

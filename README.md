@@ -38,7 +38,7 @@ Every prompt and Kitty implementation command prioritizes applicable project ins
 
 ## Browse the library
 
-Each of the 208 patterns has its own card, preview, bookmark and copy button. Choose a category to reveal its subcategories. Scroll the second row horizontally on small screens. The URL keeps the category, subcategory and page when you refresh or share a link. Search by title, family, ID or tag. Favorites are local to the browser.
+Each of the 208 patterns has its own card, preview, bookmark and copy button. Choose a category to reveal its subcategories. On smaller screens, choose a subcategory from the dropdown. The URL keeps the category, subcategory and page when you refresh or share a link. Search by title, family, ID or tag. Favorites are local to the browser.
 
 <!-- catalog -->
 | Category | Patterns | Subcategories |
@@ -52,7 +52,9 @@ Each of the 208 patterns has its own card, preview, bookmark and copy button. Ch
 
 Choose **Components → Bottom navigation → Floating pill** or search for `p12`. Search for `mobile` across categories. Keyboard and input patterns live in **Components**, and touch and scrolling patterns live in **Polish**. The [skill catalog](skills/kitty/references/catalog.md) lists every variant and its implementation guide.
 
-When maintaining the library, edit the pattern records, `tree` and `catalogTags` in `index.html`. Run `python3 scripts/catalog.py` to refresh this table and the skill index, then `python3 -m unittest discover -s tests` to check consistency.
+Each [pattern record](catalog/patterns) drives its preview data, copied prompt and skill instructions. Select a component title to open its guidance and copy its name. The Copy button on the card copies the full prompt. Where available, expand **Usage example** to try the control in context. The copied prompt keeps the reusable control separate.
+
+Edit a record or [shared rule](catalog/rules.json), then run `python3 scripts/catalog.py`. Follow the [maintenance and review checklist](MAINTENANCE.md) before packaging either edition.
 
 ## Install
 
@@ -110,6 +112,7 @@ Use `$kitty` or `/kitty` to let Kitty choose the right modules.
 
 Open a component and expand **Use with Kitty**. Paste the command into your assistant. Use `$` for Codex or `/` for Claude Code and Antigravity.
 
+- `$kitty-components fix the primary button here` repairs the current button in place. Kitty consults relevant guidance as needed and may suggest one related improvement. Use `$kitty-components only fix the primary button here` to stay within Components and skip suggestions.
 - `$kitty-components build c58` returns a working file context menu. Add a target to integrate it into a specific screen.
 - `/kitty-components prompt c58` returns just the website prompt.
 - `$kitty-components audit c58 file list` checks an existing implementation without edits.

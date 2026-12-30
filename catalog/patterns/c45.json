@@ -1,0 +1,22 @@
+{
+  "key": "c45",
+  "i": 1,
+  "title": "Number input",
+  "section": "Forms & Inputs",
+  "aliases": "numeric",
+  "info": {
+    "Good for": "Entering a precise quantity by typing or tapping.",
+    "UX principle": "Fitts's law — Give the step controls large targets on either side of the number.",
+    "How to do it": "Build a labeled Seats field with a numeric input and large minus and plus buttons. Enforce integers from one to ten and explain invalid entries.",
+    "Check": "Try 1, 10, an empty value and a fraction.",
+    "Layout": "Center the value between equal controls. Disable unavailable steps and put validation beneath the field."
+  },
+  "category": "components",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 7,
+  "renderer": "c45",
+  "instructionField": "How to do it",
+  "panel": true,
+  "example": "Calculate a total for reserved seats."
+}

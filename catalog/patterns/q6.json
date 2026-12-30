@@ -1,0 +1,17 @@
+{
+  "key": "q6",
+  "i": 6,
+  "title": "Eased gradients",
+  "section": "Color, Gradients & Shadows",
+  "info": {
+    "Problem": "A sharp line appears where a dark shade fades over a photo.",
+    "How to fix it": "Add a few lighter shades between the dark and clear parts for a smoother fade.",
+    "Check": "Can you read the caption over both bright and dark photos?"
+  },
+  "category": "polish",
+  "group": "Colors & Contrast",
+  "family": "",
+  "order": 1,
+  "renderer": "q6",
+  "instructions": "Smooth abrupt gradient transitions with intermediate stops. For text over imagery, concentrate the overlay behind the text and fade toward the unobscured image. Preserve contrast at every breakpoint."
+}

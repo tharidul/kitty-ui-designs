@@ -1,0 +1,17 @@
+{
+  "key": "q15",
+  "i": 6,
+  "title": "Full screens in svh",
+  "section": "Alignment, Layout & Mobile Stability",
+  "info": {
+    "Problem": "A full-screen section changes height when the phone’s address bar appears or disappears.",
+    "How to fix it": "Use min-height: 100svh so the section fits when the browser controls are visible. Let it grow for longer text.",
+    "Check": "Scroll until the address bar hides, then turn the phone sideways. Can you still reach the main button?"
+  },
+  "category": "polish",
+  "group": "Responsive Design",
+  "family": "",
+  "order": 1,
+  "renderer": "q15",
+  "instructions": "Use min-height: 100svh with a suitable fallback for sections that must fit with browser chrome visible. Allow content to grow, account for safe areas and keep actions reachable when the keyboard opens."
+}

@@ -1,0 +1,19 @@
+{
+  "key": "t9",
+  "i": 2,
+  "title": "Card stack hover",
+  "section": "Cards, Media & Surfaces",
+  "info": {
+    "Good for": "Stacks of photos or cards you can browse.",
+    "Avoid": "Plain lists and tables people need to read closely.",
+    "What you see": "The cards fan out and settle with a small bounce.",
+    "How to do it": "Move the back cards apart one at a time. Let them move just past their resting point and settle back.",
+    "Check": "Can you still read the labels? Does the stack close when you move away?"
+  },
+  "category": "motion",
+  "group": "Gestures & Physics",
+  "family": "Group hover",
+  "order": 3,
+  "renderer": "t9",
+  "instructions": "Fan the rear cards from a resting tilt of about 10 degrees toward opposite 22-degree angles and 30% offsets over 400ms. Trigger on hover or focus within and restore when both leave. Keep touch actions directly available."
+}

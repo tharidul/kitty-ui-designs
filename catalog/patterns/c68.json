@@ -1,0 +1,21 @@
+{
+  "key": "c68",
+  "i": 1,
+  "title": "Pricing card",
+  "section": "Cards & Content",
+  "aliases": "",
+  "info": {
+    "Good for": "Comparing billing periods for one plan.",
+    "UX principle": "Default effect — Display the initial billing period and its full price before confirmation.",
+    "How to do it": "Create a Studio plan with Monthly and Yearly options. Display the price for the entire billing period, one benefit and a confirmation action for the selected plan.",
+    "Check": "State the billing period explicitly and make no real purchase.",
+    "Layout": "Emphasize the Studio price below the billing selector. Keep $12 per month and $120 per year on the same baseline when switching."
+  },
+  "category": "components",
+  "group": "Cards & Content",
+  "family": "",
+  "order": 5,
+  "renderer": "c68",
+  "instructionField": "How to do it",
+  "panel": true
+}

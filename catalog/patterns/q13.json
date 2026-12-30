@@ -1,0 +1,17 @@
+{
+  "key": "q13",
+  "i": 6,
+  "title": "No thin small text",
+  "section": "Typography & Readability",
+  "info": {
+    "Problem": "Small, thin letters can be hard to read.",
+    "How to fix it": "Choose a regular or medium font weight for small labels, usually 400 or 500.",
+    "Check": "Read a caption at normal size and zoomed in. Is every word clear?"
+  },
+  "category": "polish",
+  "group": "Typography",
+  "family": "",
+  "order": 1,
+  "renderer": "q13",
+  "instructions": "Identify small labels and captions that lose definition. Increase their weight or size using the nearest readable text style and maintain sufficient contrast in each theme."
+}

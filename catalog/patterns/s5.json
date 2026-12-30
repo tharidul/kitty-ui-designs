@@ -1,0 +1,19 @@
+{
+  "key": "s5",
+  "i": 7,
+  "title": "Monochrome Minimalism",
+  "section": "Visual style",
+  "aliases": "visual style theme Use white planes on #f6f6f4, 1px ink borders, 5px corners and square controls. Omit blur and shadows.",
+  "info": {
+    "What you see": "Use white planes on #f6f6f4, 1px ink borders, 5px corners and square controls. Omit blur and shadows.",
+    "How to do it": "Use bold compact sans headings, regular #121212 text and solid black selections with white marks.",
+    "Check": "Check that weight, outlines and marks distinguish states in greyscale.",
+    "Try this": "Select Visual design and watch the progress change from 1 of 3 to 2 of 3."
+  },
+  "category": "themes",
+  "group": "Minimal",
+  "family": "Minimal themes",
+  "order": 0,
+  "renderer": "s5",
+  "instructions": "Use white planes on #f6f6f4, 1px ink borders, 5px corners and square controls. Omit blur and shadows. Use bold compact sans headings, regular #121212 text and solid black selections with white marks."
+}

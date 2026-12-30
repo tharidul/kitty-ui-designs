@@ -1,0 +1,17 @@
+{
+  "key": "q14",
+  "i": 6,
+  "title": "Urgency in words",
+  "section": "Accessibility, Metadata & Performance",
+  "info": {
+    "Problem": "A date in red alone doesn’t tell everyone that a payment is late.",
+    "How to fix it": "Say “Past due” and offer a clear action like “Pay now”.",
+    "Check": "Hide the icon and color. Is it still clear what happened and what to do?"
+  },
+  "category": "polish",
+  "group": "Accessibility",
+  "family": "",
+  "order": 1,
+  "renderer": "q14",
+  "instructions": "Express urgency and the next step in concise text. Pair it with existing visual signals and reserve interruptive alerts for time-critical events. Avoid announcing the same message twice."
+}

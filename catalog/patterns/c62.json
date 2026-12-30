@@ -1,0 +1,21 @@
+{
+  "key": "c62",
+  "i": 1,
+  "title": "Date picker",
+  "section": "Pickers",
+  "aliases": "",
+  "info": {
+    "Good for": "Scheduling a single calendar day.",
+    "UX principle": "Jakob's law — Use the platform calendar so people can use familiar date controls.",
+    "How to do it": "Pair a labeled native date control with a localized written date and a Today shortcut. Keep the selected day in local time.",
+    "Check": "Clear the field and check the empty state without shifting dates.",
+    "Layout": "Start on tomorrow in local time. Leave a full row gap before Today and show the written date below the button."
+  },
+  "category": "components",
+  "group": "Pickers",
+  "family": "",
+  "order": 0,
+  "renderer": "c62",
+  "instructionField": "How to do it",
+  "panel": true
+}

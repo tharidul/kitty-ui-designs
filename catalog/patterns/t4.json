@@ -1,0 +1,20 @@
+{
+  "key": "t4",
+  "i": 2,
+  "title": "Confetti burst",
+  "section": "Buttons, Menus & Interactive Controls",
+  "info": {
+    "Good for": "Finishing setup, publishing a project or reaching a milestone.",
+    "Avoid": "Everyday tasks like saving a small edit.",
+    "What you see": "Two sprays of folded paper and ribbons tumble past the published card.",
+    "How to do it": "After success, keep the label sharp and give the check a small spring. Launch two staggered fans of folded paper, dots and winding ribbon from the button edges. Vary launch angle and height independently. Let the pieces spin, turn edge-on and drift down under gravity over about a second. Keep text clear. Cancel old particles on repeat taps.",
+    "Check": "Can you still click through the confetti? Do all the pieces disappear?"
+  },
+  "aliases": "bursts burst animations celebration reactions",
+  "category": "motion",
+  "group": "Celebrations & Reactions",
+  "family": "",
+  "order": 2,
+  "renderer": "t4",
+  "instructions": "On confirmed completion of a meaningful action, spring the success mark and launch two staggered fans of folded paper, dots and ribbon from the action edges. Vary spin, height and drift under gravity for about a second. Keep the label clear and remove old particles on repeat."
+}

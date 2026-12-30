@@ -1,0 +1,19 @@
+{
+  "key": "m19",
+  "i": 4,
+  "title": "Light sweep",
+  "section": "Interactive Surfaces, Depth & Backgrounds",
+  "info": {
+    "Good for": "A membership card or a badge on a dark background.",
+    "Avoid": "Simple, flat designs where a shine would draw too much attention.",
+    "What you see": "A soft diagonal streak of light crosses the surface.",
+    "How to do it": "Slide a faint band of light across the item and keep it inside the edges.",
+    "Check": "Can you read the label throughout? Stop the shine when it’s no longer needed."
+  },
+  "category": "motion",
+  "group": "Visual Effects",
+  "family": "Color & light",
+  "order": 1,
+  "renderer": "m19",
+  "instructions": "Move one narrow, soft highlight across the existing surface on hover, focus or activation. Clip to the silhouette, preserve text contrast and avoid continuous replay."
+}

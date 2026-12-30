@@ -1,0 +1,21 @@
+{
+  "key": "c54",
+  "i": 1,
+  "title": "Sidebar",
+  "section": "Navigation",
+  "aliases": "",
+  "info": {
+    "Good for": "Navigating a workspace with a persistent side rail.",
+    "UX principle": "Law of common region — Group the destinations in a persistent rail beside the changing content.",
+    "How to do it": "Create a compact vertical navigation rail beside a workspace preview. Use named icons for Projects, Files and Team. Show the active item and update its adjacent content.",
+    "Check": "Expose the current page and provide keyboard focus.",
+    "Layout": "Keep a vertical rail of 44px square icon targets 12px from the content. Let the content shrink and wrap before reducing the rail."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "",
+  "order": 14,
+  "renderer": "c54",
+  "instructionField": "How to do it",
+  "panel": true
+}

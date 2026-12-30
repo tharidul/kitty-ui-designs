@@ -1,0 +1,22 @@
+{
+  "key": "c74",
+  "i": 1,
+  "title": "Collapsible panel",
+  "section": "Layout",
+  "aliases": "disclosure",
+  "info": {
+    "Good for": "Revealing secondary settings.",
+    "UX principle": "Progressive disclosure — Show the advanced settings only when requested and retain edits when closed.",
+    "How to do it": "Use a native details element with an Advanced settings summary, directional chevron and editable export preferences. Preserve changes when collapsed.",
+    "Check": "Verify Enter and Space on the summary and hide closed settings from Tab.",
+    "Layout": "Align the Advanced settings label and chevron in one disclosure row. Leave 4px above the expanded options and align the two checkbox labels."
+  },
+  "category": "components",
+  "group": "Layout",
+  "family": "",
+  "order": 3,
+  "renderer": "c74",
+  "instructionField": "How to do it",
+  "panel": true,
+  "example": "Edit preferences for an exported print."
+}

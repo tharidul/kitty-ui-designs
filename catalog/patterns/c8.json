@@ -1,0 +1,21 @@
+{
+  "key": "c8",
+  "i": 1,
+  "title": "Hamburger menu",
+  "section": "Navigation & Structure",
+  "info": {
+    "What it does": "A button with three lines opens or closes a menu.",
+    "Good for": "Phone navigation or a sidebar people can hide.",
+    "Avoid": "Hiding a few links that already fit on the screen.",
+    "Try this": "Turn the three lines into a close icon as the menu opens.",
+    "Check": "Can a screen reader tell if the menu is open? Keep key links visible when space allows.",
+    "Layout": "Use a full-height side panel with a separate close control and generously spaced 30px navigation links. Allow scrolling on short screens. On short screens reduce link type to 23px and vertical padding to 10px. Give Close a 44px target."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "Navigation menus",
+  "order": 9,
+  "renderer": "c8",
+  "instructions": "Open a full-height navigation panel from the right with prominent Work, About and Contact links and a labeled close button. Notify the caller of the selected destination and return focus to the menu trigger on dismissal. Support Escape and outside clicks.",
+  "example": "Explore a studio portfolio."
+}

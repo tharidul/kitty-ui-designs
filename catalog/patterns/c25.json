@@ -1,0 +1,18 @@
+{
+  "key": "c25",
+  "i": 1,
+  "title": "Profile actions",
+  "section": "Product interfaces",
+  "info": {
+    "Main idea": "Put the person’s name and availability next to the actions people need.",
+    "Example": "Contact profile",
+    "Check": "Respect privacy settings and keep a text fallback for missing photos.",
+    "Layout": "Use a 48px circular avatar beside two lines of identity text. Put actions below with an 8px gap and allow long names to wrap."
+  },
+  "category": "components",
+  "group": "Cards & Content",
+  "family": "",
+  "order": 125,
+  "renderer": "c25",
+  "instructions": "Show an avatar with initials fallback, name and availability. Offer labeled Message and Details actions. Open an editable local draft or show the contact’s role and time zone. Retain the draft when switching. Never send anything from the demo. Respect privacy settings and keep a text fallback for missing photos."
+}

@@ -1,0 +1,19 @@
+{
+  "key": "t24",
+  "i": 2,
+  "title": "Stacking banners",
+  "section": "Notifications",
+  "info": {
+    "Good for": "A few updates that arrive close together.",
+    "Avoid": "Urgent errors or actions that must stay visible.",
+    "What you see": "The newest message sits in front. Older ones shrink and fade behind it.",
+    "How to do it": "Show only a few layers. Bring the next message forward when you close one.",
+    "Check": "Can you dismiss a message and still reach the ones behind it?"
+  },
+  "category": "motion",
+  "group": "State Transitions",
+  "family": "",
+  "order": 8,
+  "renderer": "t24",
+  "instructions": "Stack incoming banners with small depth offsets. Animate the remaining items into place when one is dismissed and keep actions on exposed banners reachable. Preserve a logical reading and focus order."
+}

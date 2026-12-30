@@ -1,0 +1,17 @@
+{
+  "key": "q9",
+  "i": 6,
+  "title": "Highlights stick out",
+  "section": "Alignment, Layout & Mobile Stability",
+  "info": {
+    "Problem": "Choosing a menu item makes its text and icon jump sideways.",
+    "How to fix it": "Keep the same space around every row. Extend the highlight beyond the label without moving it.",
+    "Check": "Switch between rows. Do the icons line up and the keyboard outlines stay visible?"
+  },
+  "category": "polish",
+  "group": "Colors & Contrast",
+  "family": "",
+  "order": 3,
+  "renderer": "q9",
+  "instructions": "Extend selection highlights into the surrounding gutter without shifting icons, labels or hit targets. Use a background layer that leaves focus outlines and adjacent rows visible."
+}

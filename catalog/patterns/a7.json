@@ -1,0 +1,19 @@
+{
+  "key": "a7",
+  "i": 3,
+  "title": "Traveling tooltip",
+  "section": "Controls, Toolbars & Lists",
+  "info": {
+    "Good for": "A row of nearby tools like Pen, Text and Layers.",
+    "Avoid": "Buttons far apart on the page.",
+    "What you see": "One label slides from tool to tool.",
+    "How to do it": "Move the same label above the active button. Fade between names without stretching the label.",
+    "Check": "Tab across the tools. Does the label follow and stay fully on screen?"
+  },
+  "category": "motion",
+  "group": "Microinteractions",
+  "family": "",
+  "order": 9,
+  "renderer": "a7",
+  "instructions": "Reuse one tooltip across related controls. Measure the active trigger, slide the tooltip into place over 250ms and update its label immediately. Clamp to the viewport and support focus, hover and Escape."
+}

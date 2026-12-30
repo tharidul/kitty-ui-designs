@@ -1,0 +1,18 @@
+{
+  "key": "c30",
+  "i": 1,
+  "title": "Transaction history",
+  "section": "Product interfaces",
+  "info": {
+    "Main idea": "Plain names and signed amounts make money in and out easier to scan.",
+    "Example": "Bank activity list",
+    "Check": "Keep dates and amounts clear without color. Preserve tables where column comparison matters.",
+    "Layout": "Pair each merchant with a muted date underneath. Allow the name to wrap and keep signed tabular amounts right-aligned on one line."
+  },
+  "category": "components",
+  "group": "Data Display",
+  "family": "",
+  "order": 1,
+  "renderer": "c30",
+  "instructions": "Show recent activity as rows with a plain merchant name above the date and a right-aligned signed currency amount. Show two purchases of $14.10 and $22.50 and a $100 credit. Let people expand the list and collapse it again. Use tabular digits. Keep dates and amounts clear without color. Preserve tables where column comparison matters."
+}

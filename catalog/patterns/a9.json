@@ -1,0 +1,19 @@
+{
+  "key": "a9",
+  "i": 3,
+  "title": "Gap-opening reorder",
+  "section": "Controls, Toolbars & Lists",
+  "info": {
+    "Good for": "Putting tasks, songs or priorities in a new order.",
+    "Avoid": "Lists that people can’t rearrange.",
+    "What you see": "Items move aside to show where the one you’re dragging will land.",
+    "How to do it": "Leave a gap the size of the moving item and slide the nearby rows out of the way.",
+    "Check": "Test keyboard moves, cancellation and whether the order follows the project’s persistence rules."
+  },
+  "category": "motion",
+  "group": "Gestures & Physics",
+  "family": "Drag and reorder",
+  "order": 1,
+  "renderer": "a9",
+  "instructions": "During reorder, reserve the dragged row’s measured height and animate neighbors aside as the insertion point changes. Commit through the existing reorder handler, support keyboard moves and restore order on cancel."
+}

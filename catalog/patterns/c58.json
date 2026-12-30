@@ -1,0 +1,21 @@
+{
+  "key": "c58",
+  "i": 1,
+  "title": "Context menu",
+  "section": "Overlays & Dialogs",
+  "aliases": "",
+  "info": {
+    "Good for": "Acting on one file in a list.",
+    "UX principle": "Recognition over recall — Expose the same file actions through a visible button and the context menu.",
+    "How to do it": "Offer a visible More actions control and right-click on a named sample file. Open an anchored menu with Rename and Duplicate. Show an editable name or the duplicate locally.",
+    "Check": "Support keyboard opening, arrow navigation, Escape and focus return.",
+    "Layout": "Align a file icon, Cover.pdf and a 44px More actions button with 8px gaps. Align the 184px menu to the right edge of the trigger with 8px clearance, flipping or shifting to fit the viewport. Use 8px inner padding and 4px between 44px rows. Left-align Rename and Duplicate with pencil and copy icons, 12px horizontal padding and a 10px icon gap. Keep the keyboard focus outline inside each row. For Rename, put File name 6px above the field. Leave 12px below the field before equal-width Cancel and Save buttons spaced 8px apart. Trim the name, reject blank input inline and limit it to 30 characters. Enter saves. Cancel or Escape keeps the prior name and returns focus to the trigger. Put the duplicate below a divider with 12px clearance and announce the result."
+  },
+  "category": "components",
+  "group": "Overlays & Dialogs",
+  "family": "",
+  "order": 5,
+  "renderer": "c58",
+  "instructionField": "How to do it",
+  "panel": true
+}

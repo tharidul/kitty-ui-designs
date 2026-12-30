@@ -1,0 +1,19 @@
+{
+  "key": "t36",
+  "i": 2,
+  "title": "Ring to checkbox",
+  "section": "Named effects",
+  "info": {
+    "Good for": "Completing a task.",
+    "Avoid": "An indeterminate loading state.",
+    "What you see": "A ring fills and a check draws across it.",
+    "How to do it": "Keep a native labeled checkbox. On change fill a decorative ring from its center, then draw the check with SVG stroke offset. On uncheck erase the mark before shrinking the fill. Preserve a visible focus ring and a native fallback for forced colors. Show the final mark immediately with reduced motion.",
+    "Check": "Test Space, focus visibility and rapid changes. Is the state clear without color?"
+  },
+  "category": "motion",
+  "group": "Microinteractions",
+  "family": "Checkbox motion",
+  "order": 3,
+  "renderer": "t36",
+  "instructions": "On selection, fill the decorative ring from the center and draw the check. Reverse on deselection and retain the labeled native checkbox and immediate checked state."
+}

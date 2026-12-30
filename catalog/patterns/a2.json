@@ -1,0 +1,19 @@
+{
+  "key": "a2",
+  "i": 3,
+  "title": "Blurred page slide",
+  "section": "Navigation, Modals & Media",
+  "info": {
+    "Good for": "Moving between steps or opening a settings panel inside another panel.",
+    "Avoid": "Switching between full web pages.",
+    "What you see": "The next panel slides in and comes into focus.",
+    "How to do it": "Slide the panel about 40px over 250 ms. Start with up to 4px of blur and finish sharp.",
+    "Check": "Does Back move in the opposite direction? Can Tab skip the hidden panel?"
+  },
+  "category": "motion",
+  "group": "Entrance & Exit",
+  "family": "Page transitions",
+  "order": 0,
+  "renderer": "a2",
+  "instructions": "When navigating between related panels, slide the incoming view 40px with up to 4px blur fading to sharp over 250ms. Mirror direction for Back and RTL. Move focus to the live view."
+}

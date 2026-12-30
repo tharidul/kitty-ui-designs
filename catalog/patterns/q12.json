@@ -1,0 +1,17 @@
+{
+  "key": "q12",
+  "i": 6,
+  "title": "Nothing scrolls sideways",
+  "section": "Alignment, Layout & Mobile Stability",
+  "info": {
+    "Problem": "A long link, code sample or wide card makes the whole page scroll sideways.",
+    "How to fix it": "Let long text wrap and wide items shrink. Keep scrolling inside a table or gallery when needed.",
+    "Check": "Test long links and narrow viewports. Verify the page fits and any intentional scroller still works."
+  },
+  "category": "polish",
+  "group": "Responsive Design",
+  "family": "",
+  "order": 0,
+  "renderer": "q12",
+  "instructions": "Find the element widening the page. Fix rigid widths, grid minimums, long strings and oversized media at their source. Keep intentional horizontal scrolling local and preserve visible focus outlines."
+}

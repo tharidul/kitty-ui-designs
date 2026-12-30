@@ -1,0 +1,19 @@
+{
+  "key": "a8",
+  "i": 3,
+  "title": "Dot matrix loaders",
+  "section": "Streaming, Loaders & Destruction",
+  "info": {
+    "Good for": "A small space where you need to show work is in progress.",
+    "Avoid": "A whole page waiting to load. Show the shape of the page instead.",
+    "What you see": "A small grid of dots lights up in a repeating pattern.",
+    "How to do it": "Arrange the dots in three or four rows and columns. Fade different groups in and out.",
+    "Check": "Include a short message like “Loading”. Stop the dots when the task ends."
+  },
+  "category": "motion",
+  "group": "Loading & Progress",
+  "family": "Loading indicators",
+  "order": 0,
+  "renderer": "a8",
+  "instructions": "Animate a three-by-three matrix of dots in staggered waves between 18% and full opacity. Keep a stable footprint and provide a single accessible loading status independent of the dots."
+}

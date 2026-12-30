@@ -1,0 +1,19 @@
+{
+  "key": "t33",
+  "i": 2,
+  "title": "Genie effect",
+  "section": "Named effects",
+  "info": {
+    "Good for": "Minimizing a postcard into its launcher.",
+    "Avoid": "Destructive dismissal or text people are still reading.",
+    "What you see": "The card narrows toward the button as it folds away.",
+    "How to do it": "Measure the postcard and launcher. Move a noninteractive copy toward the launcher over 320ms, tapering the near edge with a polygon clip while shrinking the rest. Keep the button available to reopen the original. Reverse the running animation on a second tap. Keep the original space reserved to prevent layout shifts.",
+    "Check": "Check the landing point after resize and verify that minimized content cannot receive focus."
+  },
+  "category": "motion",
+  "group": "Entrance & Exit",
+  "family": "Dismissal effects",
+  "order": 7,
+  "renderer": "t33",
+  "instructions": "Measure the surface and launcher at activation. Taper and shrink a noninteractive visual copy toward the launcher over 320ms. Reverse on restore and move focus to the active destination."
+}

@@ -1,0 +1,26 @@
+{
+  "key": "c37",
+  "i": 1,
+  "title": "Loading button",
+  "section": "Buttons & Actions",
+  "aliases": "",
+  "info": {
+    "Good for": "Submitting work once while waiting for a response.",
+    "UX principle": "Law of similarity — Show progress where the action began.",
+    "How to do it": "Use an async button. Show Save changes, then a spinner and Saving…, then a check and Saved. For the demo simulate 900ms of work, then restore the initial state after 1200ms of success feedback. Announce changes politely, guard against repeat activation during the operation and allow retry on error.",
+    "Check": "Check that repeated input starts one operation and the width stays fixed.",
+    "Layout": "Use a dark fill, white text and a cloud upload icon when idle. Hold the width at 182px or the available width on smaller screens."
+  },
+  "category": "components",
+  "group": "Buttons & Actions",
+  "family": "",
+  "order": 8,
+  "renderer": "c37",
+  "instructionField": "How to do it",
+  "example": "Save profile settings.",
+  "control": {
+    "label": "Save changes",
+    "icon": "cloud-upload",
+    "tone": "#31294c"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "u10",
+  "i": 0,
+  "title": "Goal-gradient effect",
+  "section": "Motivation & Emotional Finish",
+  "info": {
+    "Main idea": "People may feel more motivated as they get closer to a goal.",
+    "When it helps": "A rewards program says what you can earn but hides how close you are.",
+    "Example": "Add the fifth coffee and check when the reward becomes available.",
+    "Check": "Check that the count, remaining work and completion state agree after changes."
+  },
+  "category": "ux",
+  "group": "User behavior",
+  "family": "",
+  "order": 2,
+  "renderer": "u10",
+  "instructions": "Show progress toward a real goal using verified completion data. State what remains and provide the next available action. Avoid fake progress and artificial urgency."
+}

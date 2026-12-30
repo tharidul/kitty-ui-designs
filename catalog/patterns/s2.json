@@ -1,0 +1,19 @@
+{
+  "key": "s2",
+  "i": 7,
+  "title": "Frosted Minimalism",
+  "section": "Visual style",
+  "aliases": "visual style theme Use pale blue-grey planes, 72% white surfaces, 24px blur, 16px corners, thin white edges and a faint cool shadow.",
+  "info": {
+    "What you see": "Use pale blue-grey planes, 72% white surfaces, 24px blur, 16px corners, thin white edges and a faint cool shadow.",
+    "How to do it": "Use medium-weight sans headings, navy text and restrained #176079 accents.",
+    "Check": "Check that adjacent surfaces stay distinct when blur is off.",
+    "Try this": "Select Visual design and watch the progress change from 1 of 3 to 2 of 3."
+  },
+  "category": "themes",
+  "group": "Minimal",
+  "family": "Minimal themes",
+  "order": 2,
+  "renderer": "s2",
+  "instructions": "Use pale blue-grey planes, 72% white surfaces, 24px blur, 16px corners, thin white edges and a faint cool shadow. Use medium-weight sans headings, navy text and restrained #176079 accents."
+}

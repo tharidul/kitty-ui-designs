@@ -1,0 +1,21 @@
+{
+  "key": "c57",
+  "i": 1,
+  "title": "Loading spinner",
+  "section": "Feedback & Status",
+  "aliases": "",
+  "info": {
+    "Good for": "Waiting for a short operation of unknown duration.",
+    "UX principle": "Aesthetic-usability effect — Pair the moving indicator with a steady text label that also works without motion.",
+    "How to do it": "Display an indeterminate spinner beside Loading… in a polite status region. Keep the text visible and stop rotation for reduced motion.",
+    "Check": "Ensure the status remains readable when rotation is paused.",
+    "Layout": "Center an 18px ring with a 2px stroke and a 7px gap before its label. Rotate once every 700ms while pending."
+  },
+  "category": "components",
+  "group": "Feedback & Status",
+  "family": "",
+  "order": 7,
+  "renderer": "c57",
+  "instructionField": "How to do it",
+  "example": "Wait for a print preview to load."
+}

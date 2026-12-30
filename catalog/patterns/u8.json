@@ -1,0 +1,18 @@
+{
+  "key": "u8",
+  "i": 0,
+  "title": "Progressive disclosure",
+  "section": "Cognitive Load & Simplification",
+  "info": {
+    "Main idea": "Show essential choices first and reveal optional details on request.",
+    "When it helps": "Scheduling a simple event requires scanning too many fields.",
+    "Example": "Open More options, add a location, then hide and reopen the options.",
+    "Check": "Reopen the disclosure and verify that values, focus and validation remain usable."
+  },
+  "category": "ux",
+  "group": "Usability laws",
+  "family": "",
+  "order": 1,
+  "renderer": "u8",
+  "instructions": "Keep essential controls visible and move optional details behind a descriptive disclosure. Expose expanded state, preserve entered values and surface errors even when the affected group is collapsed."
+}

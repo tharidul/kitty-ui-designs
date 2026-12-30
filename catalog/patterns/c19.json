@@ -1,0 +1,21 @@
+{
+  "key": "c19",
+  "i": 1,
+  "title": "Badges",
+  "section": "Content, Status & Feedback",
+  "info": {
+    "What it does": "A small number or dot beside an icon shows an update.",
+    "Good for": "Unread messages or the number of items in a bag.",
+    "Avoid": "Long labels. Give those their own space.",
+    "Try this": "Let the number grow slightly and settle when it changes.",
+    "Check": "Can people tell what the number means without seeing its color?",
+    "Layout": "Use a dark bell on a 48px white button. Anchor the red badge at its upper right and use white tabular digits."
+  },
+  "category": "components",
+  "group": "Feedback & Status",
+  "family": "",
+  "order": 2,
+  "renderer": "c19",
+  "instructions": "Show a compact count badge beside a notification bell. Start at three unread, update the accessible name as the count changes and hide the badge at zero.",
+  "example": "Mark individual inbox messages as read."
+}

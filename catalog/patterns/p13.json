@@ -1,0 +1,21 @@
+{
+  "key": "p13",
+  "i": 5,
+  "title": "Pill highlight",
+  "section": "Bottom navigation",
+  "aliases": "bottom nav tab bar navbar mobile navigation",
+  "info": {
+    "Good for": "Frequent switching between sections.",
+    "Avoid": "Resizing the row on selection.",
+    "What you see": "A soft blue shape surrounds the active icon and label.",
+    "How to do it": "Keep equal columns and move the tint to the current item. Pair it with a heavier label and icon.",
+    "Check": "Do labels stay still during rapid changes?",
+    "Layout": "Use a pale blue active tile with 14px corners behind both icon and label. Change tint over 140ms without resizing the tab."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "Bottom navigation",
+  "order": 2,
+  "renderer": "p13",
+  "instructions": "Build mobile bottom navigation. A soft blue shape surrounds the active icon and label. Keep equal columns and move the tint to the current item. Pair it with a heavier label and icon."
+}

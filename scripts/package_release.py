@@ -7,6 +7,11 @@ import re
 import stat
 from zipfile import ZipFile, ZipInfo
 
+if __package__:
+    from . import catalog
+else:
+    import catalog
+
 SOURCE = Path(__file__).resolve().parents[1] / "skills"
 COMMANDS = "ux components transitions animations motion mobile polish audit redesign help".split()
 NAMES = ["kitty"] + ["kitty-" + command for command in COMMANDS]
@@ -15,7 +20,7 @@ NAMES = ["kitty"] + ["kitty-" + command for command in COMMANDS]
 HINTS = {
     "kitty": "[module] [paw|purr|roar] [prompt|apply|build|audit|redesign] [task]",
     "kitty-ux": "[apply|prompt|audit] [pattern ID or name] [flow or form]",
-    "kitty-components": "[build|prompt|audit] [component ID or name] [optional target]",
+    "kitty-components": "[fix|build|prompt|audit] [component ID or name] [optional target]",
     "kitty-transitions": "[apply|prompt|audit] [pattern ID or name] [control and state change]",
     "kitty-animations": "[apply|prompt|audit] [pattern ID or name] [interaction to animate]",
     "kitty-motion": "[apply|prompt|audit] [pattern ID or name] [page or effect]",
@@ -56,12 +61,17 @@ def skill_files(name):
 def package(version, output, *, claude_code=False):
     if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+(?:-[a-z0-9.]+)?", version):
         raise ValueError("Expected a version such as 1.0.0 or 1.0.0-rc.1")
+    stale = catalog.stale_files()
+    if stale:
+        raise ValueError("Regenerate stale outputs: " + ", ".join(stale))
     files = [Path(name) for name in (
         "README.md", "INSTALL.md", "SECURITY.md", "index.html",
         "accessibility.html", "faq.html", "privacy.html", "assets/info.css", "assets/scrollbars.css", "sitemap.xml",
         "assets/kitty.png", "assets/og.png", "assets/paw.svg", "assets/purr.svg", "assets/roar.svg",
         "scripts/package_release.py", "scripts/catalog.py", "tests/test_pack.py",
+        "catalog/rules.json", "tests/gallery.cjs", "tests/interactions.cjs", "tests/checkout.html", "MAINTENANCE.md",
     )]
+    files.extend(Path("catalog/patterns") / (d["key"] + ".json") for d in catalog.load()[0])
     for name in NAMES:
         files.extend(Path("skills") / name / path for path in skill_files(name))
     for path in files:

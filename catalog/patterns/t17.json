@@ -1,0 +1,19 @@
+{
+  "key": "t17",
+  "i": 2,
+  "title": "Toast open/close",
+  "section": "Forms, Validation & Feedback",
+  "info": {
+    "Good for": "Brief messages like “Changes saved” or “Copied”.",
+    "Avoid": "A dialog that needs an answer or a banner that stays visible.",
+    "What you see": "The message leaves faster than it arrives.",
+    "How to do it": "Slide and fade it in over about 350 ms and out over 180 ms.",
+    "Check": "Give people time to read it. A screen reader should announce it once."
+  },
+  "category": "motion",
+  "group": "Entrance & Exit",
+  "family": "",
+  "order": 10,
+  "renderer": "t17",
+  "instructions": "When feedback arrives, slide the toast in 15px over 350ms and exit in 180ms. Avoid stealing focus, pause dismissal during interaction and retain actionable errors until resolved."
+}

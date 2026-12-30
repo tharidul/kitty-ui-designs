@@ -1,0 +1,22 @@
+{
+  "key": "c53",
+  "i": 1,
+  "title": "Navigation bar",
+  "section": "Navigation",
+  "aliases": "navbar",
+  "info": {
+    "Good for": "Moving between top-level destinations.",
+    "UX principle": "Jakob's law — Keep the navigation in a fixed position within the preview as pages change.",
+    "How to do it": "Place Home, Prints and Studio links in a horizontal navigation landmark. Mark the current page visually and with aria-current. Let the caller handle navigation.",
+    "Check": "Keep navigation visible while content changes.",
+    "Layout": "Align three links in one row and underline the active link. Keep focus visually distinct from selection."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "",
+  "order": 13,
+  "renderer": "c53",
+  "instructionField": "How to do it",
+  "panel": true,
+  "example": "Switch between studio pages."
+}

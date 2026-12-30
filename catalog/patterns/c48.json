@@ -1,0 +1,21 @@
+{
+  "key": "c48",
+  "i": 1,
+  "title": "Select",
+  "section": "Selection",
+  "aliases": "dropdown",
+  "info": {
+    "Good for": "Picking one known option.",
+    "UX principle": "Recognition over recall — Display the selected day when the list is closed.",
+    "How to do it": "Use a labeled Delivery day select with three weekdays and a clearly marked current value. Use an anchored dropdown, preserve native fallback and confirm the scheduled day below.",
+    "Check": "Support typeahead, arrows, Escape and keyboard selection.",
+    "Layout": "Use a full-width trigger with a trailing chevron. Anchor the Monday, Wednesday and Friday list to it, distinguishing keyboard focus from the selected checkmark."
+  },
+  "category": "components",
+  "group": "Selection",
+  "family": "",
+  "order": 4,
+  "renderer": "c48",
+  "instructionField": "How to do it",
+  "panel": true
+}

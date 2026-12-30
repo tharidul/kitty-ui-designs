@@ -1,0 +1,21 @@
+{
+  "key": "c71",
+  "i": 1,
+  "title": "Divider",
+  "section": "Layout",
+  "aliases": "",
+  "info": {
+    "Good for": "Separating related groups.",
+    "UX principle": "Law of proximity — Use more space between link groups than between links in a group.",
+    "How to do it": "Build two groups of workspace links separated by a semantic horizontal rule. Provide a compact spacing toggle to show the effect on both groups.",
+    "Check": "Keep the separator visible and leave the links usable.",
+    "Layout": "Use a 1px horizontal rule between related groups. Maintain equal spacing on both sides of the rule when compact mode changes."
+  },
+  "category": "components",
+  "group": "Layout",
+  "family": "",
+  "order": 0,
+  "renderer": "c71",
+  "instructionField": "How to do it",
+  "panel": true
+}

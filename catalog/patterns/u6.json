@@ -1,0 +1,18 @@
+{
+  "key": "u6",
+  "i": 0,
+  "title": "Law of Prägnanz",
+  "section": "Cognitive Load & Simplification",
+  "info": {
+    "Main idea": "People tend to see the simplest coherent shape in a complex image.",
+    "When it helps": "Perspective makes a chart harder to compare at a glance.",
+    "Example": "Compare the tilted chart with the flat ring. Both show 72% used.",
+    "Check": "Can someone interpret the result accurately without guessing what the shapes represent?"
+  },
+  "category": "ux",
+  "group": "Cognitive psychology",
+  "family": "",
+  "order": 3,
+  "renderer": "u6",
+  "instructions": "Simplify the visual structure around the primary information. Remove decorative layers and redundant marks while keeping necessary labels, values and relationships visible."
+}

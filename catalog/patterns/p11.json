@@ -1,0 +1,21 @@
+{
+  "key": "p11",
+  "i": 5,
+  "title": "Minimal clean",
+  "section": "Bottom navigation",
+  "aliases": "bottom nav tab bar navbar mobile navigation",
+  "info": {
+    "Good for": "Content-heavy screens.",
+    "Avoid": "Competing decoration.",
+    "What you see": "A full-width white bar with a fine divider.",
+    "How to do it": "Stack each outline icon above a short label. Use blue, a heavier stroke and bold text for the current destination.",
+    "Check": "Can you identify the current page without color?",
+    "Layout": "Separate the white bar from content with a hairline. Center each icon 4px above a 12px label and use a bold blue current label."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "Bottom navigation",
+  "order": 0,
+  "renderer": "p11",
+  "instructions": "Build mobile bottom navigation. A full-width white bar with a fine divider. Stack each outline icon above a short label. Use blue, a heavier stroke and bold text for the current destination."
+}

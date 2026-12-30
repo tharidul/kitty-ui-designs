@@ -1,5 +1,7 @@
-"""Generate the skill index, component recipes and README table from the gallery."""
+"""Generate the offline gallery, skill guides and README table from catalog records."""
+import argparse
 import json
+from functools import lru_cache
 import re
 from pathlib import Path
 
@@ -9,14 +11,60 @@ GUIDES = dict(u="ux-laws", c="components", t="transitions", a="premium-animation
               m="motion-effects", p="mobile-web", q="design-polish", s="themes")
 
 
+CATALOG = ROOT / "catalog"
+
+
+@lru_cache(maxsize=None)
 def read(name):
-    html = (ROOT / "index.html").read_text(encoding="utf8")
-
-    return json.JSONDecoder().raw_decode(html.split(f"const {name} = ", 1)[1])[0]
+    return json.loads((CATALOG / "rules.json").read_text(encoding="utf8"))[name]
 
 
+@lru_cache(maxsize=1)
 def load():
-    return read("data"), read("tree"), read("catalogTags")
+    categories = read("categories")
+    tree = {slug: {"name": group["name"], "sections": {s: [] for s in group["sections"]}}
+            for slug, group in categories.items()}
+    records = []
+    for path in sorted((CATALOG / "patterns").glob("*.json")):
+        d = json.loads(path.read_text(encoding="utf8"))
+        key = d["key"]
+        if key != path.stem or not re.fullmatch(r"[a-z][0-9]+", key) or d["renderer"] != key:
+            raise ValueError(f"Invalid pattern or renderer in {path}")
+        if ("instructions" in d) == ("instructionField" in d):
+            raise ValueError(f"Provide exactly one instruction source for {key}")
+        if d["category"] == "components" and not d["info"].get("Layout"):
+            raise ValueError(f"Missing component layout for {key}")
+        body = d["info"][d["instructionField"]] if "instructionField" in d else d["instructions"]
+        if not body.strip() or not d["info"]["Check"].strip():
+            raise ValueError(f"Missing guidance for {key}")
+        if "control" in d:
+            style = read("buttonStyle")
+            tone = d["control"]["tone"]
+            paint = "text and icon" if key in ("c33", "c34", "c36") else "fill"
+            layout = f" Use {tone} for the {paint}." + (" Use {radius}px corners, a {height}px minimum height, {fontSize}px semibold type"
+                      " and a {focus}px focus ring.").format(**style)
+            if key != "c36":
+                layout += " Use {padding}px horizontal padding and a {gap}px icon gap.".format(**style)
+            d["info"]["Layout"] += layout
+        d["prompt"] = d["title"] + "\n\n" + body
+        records.append(d)
+    if len(records) != 208:
+        raise ValueError(f"Expected 208 patterns, got {len(records)}")
+    positions = set()
+    for d in sorted(records, key=lambda item: item["order"]):
+        position = (d["category"], d["group"], d["order"])
+        if position in positions:
+            raise ValueError(f"Duplicate section position: {position}")
+        positions.add(position)
+        entries = tree[d["category"]]["sections"][d["group"]]
+        family = d["family"]
+        if not family:
+            entries.append(d["key"])
+        elif entries and isinstance(entries[-1], list) and entries[-1][0] == family:
+            entries[-1][1] += " " + d["key"]
+        else:
+            entries.append([family, d["key"]])
+    return records, tree, read("catalogTags")
 
 
 def groups(tree):
@@ -71,13 +119,16 @@ def generate():
 
 
 def component_prompt(d, rules, checks):
-    """Mirror promptText for the plain Markdown copy distributed to skill hosts."""
+    """Build one prompt for both the browser and offline skill."""
     info, key = d["info"], d["key"]
     nav = d["section"] == "Bottom navigation"
     title = ("Bottom navigation — " if nav else "") + d["title"]
     recipe = d["prompt"].split("\n\n", 1)[1].strip()
     parts = [rules["opening"].format(title=title), recipe, info["Layout"]]
-    if key.startswith("c") and int(key[1:]) >= 32:
+    if "control" in d:
+        control = d["control"]
+        parts.insert(1, f'Use “{control["label"]}” as the default label. Render the control alone.')
+    if d.get("panel"):
         parts.append(rules["foundation"])
     if "UX principle" in info:
         parts.append(info["UX principle"])
@@ -89,10 +140,18 @@ def component_prompt(d, rules, checks):
     return "\n\n".join(parts)
 
 
+def prompt_text(d):
+    rules = read("promptDefaults")
+    if d["category"] == "components":
+        return component_prompt(d, rules, read("navChecks"))
+    return "\n\n".join([d["title"], rules["intent"][d["category"]],
+                          d["prompt"].split("\n\n", 1)[1].strip(),
+                          d["info"]["Check"], rules["projectDesign"]])
+
+
 def application_prompts():
     """Keep each non-component gallery prompt addressable by stable ID."""
     records, tree, _ = load()
-    rules = read("promptDefaults")
     by_key = {d["key"]: d for d in records}
     lines = ["# Gallery prompts", "",
              "Return the text under the matching ID for a prompt lookup. For component IDs use the component recipes instead.", ""]
@@ -105,15 +164,12 @@ def application_prompts():
             previous = slug
         for key in keys:
             d = by_key[key]
-            title, body = d["prompt"].split("\n\n", 1)
-            lines.extend([f"### {key}", "", title, "", rules["intent"][slug], "",
-                          body.strip(), "", d["info"]["Check"], "", rules["projectDesign"], ""])
+            lines.extend([f"### {key}", "", prompt_text(d), ""])
     return "\n".join(lines)
 
 
 def component_recipes():
     records, tree, _ = load()
-    rules, checks = read("promptDefaults"), read("navChecks")
     by_key = {d["key"]: d for d in records}
     lines = ["## Component recipes", "",
              "Find the heading by ID or title. For a prompt request return only the text below the command line up to the next heading.", ""]
@@ -125,25 +181,84 @@ def component_recipes():
             title = (family + " — " if family else "") + d["title"]
             lines.extend([f"### {title} (`{key}`)", "",
                           f"`$kitty-components build {key}` · `/kitty-components build {key}`", "",
-                          component_prompt(d, rules, checks), ""])
+                          prompt_text(d), ""])
     return "\n".join(lines)
 
 
-if __name__ == "__main__":
+def web_catalog():
+    records, tree, tags = load()
+    cards = []
+    for d in records:
+        card = {k: v for k, v in d.items() if k not in {
+            "order", "category", "family", "group", "instructions", "instructionField", "panel"}}
+        card["prompt"] = prompt_text(d)
+        cards.append(card)
+    html = (ROOT / "index.html").read_text(encoding="utf8")
+    for name, value in [("data", cards), ("tree", tree), ("catalogTags", tags),
+                        ("navChecks", read("navChecks")), ("buttonStyle", read("buttonStyle"))]:
+        start = html.index(f"const {name} = ") + len(f"const {name} = ")
+        _, size = json.JSONDecoder().raw_decode(html[start:])
+        if name == "data":
+            raw = "[\n  " + ",\n  ".join(json.dumps(c, ensure_ascii=False) for c in cards) + "\n]"
+        else:
+            raw = json.dumps(value, ensure_ascii=False, indent=2)
+        html = html[:start] + raw.replace("<", "\\u003c") + html[start + size:]
+    return html
+
+
+def outputs():
+    index, table = generate()
+    yield ROOT / "index.html", web_catalog()
     core = INDEX.parents[1] / "SKILL.md"
     text = core.read_text(encoding="utf8")
     start = text.index("<!-- project-design -->") + len("<!-- project-design -->")
     end = text.index("<!-- /project-design -->", start)
-    rule = read("promptDefaults")["projectDesign"]
-    core.write_text(text[:start] + "\n" + rule + "\n" + text[end:], encoding="utf8")
-    index, table = generate()
-    INDEX.write_text(index, encoding="utf8")
-    INDEX.with_name("prompts.md").write_text(application_prompts(), encoding="utf8")
+    yield core, text[:start] + "\n" + read("promptDefaults")["projectDesign"] + "\n" + text[end:]
+    yield INDEX, index
+    yield INDEX.with_name("prompts.md"), application_prompts()
+    laws = INDEX.with_name("ux-laws.md")
+    records, _, _ = load()
+    rows = {}
+    for law in records:
+        if law["i"] != 0:
+            continue
+        info = law["info"]
+        number = law["key"][1:]
+        cells = [number, "**" + law["title"] + "**", info["Main idea"],
+                 info["When it helps"], law["prompt"].split("\n\n", 1)[1], info["Check"]]
+        rows["| " + number + " |"] = "| " + " | ".join(cells) + " |"
+    lines = laws.read_text(encoding="utf8").splitlines()
+    for i, line in enumerate(lines):
+        key = line.partition(" |")[0] + " |"
+        if key in rows:
+            lines[i] = rows.pop(key)
+    if rows:
+        raise ValueError(f"Missing UX law table rows: {list(rows)}")
+    yield laws, "\n".join(lines) + "\n"
     guide = INDEX.with_name("components.md")
     intro = guide.read_text(encoding="utf8").split("## Component recipes", 1)[0]
-    guide.write_text(intro.rstrip() + "\n\n" + component_recipes(), encoding="utf8")
+    yield guide, intro.rstrip() + "\n\n" + component_recipes()
     path = ROOT / "README.md"
     readme = path.read_text(encoding="utf8")
     start = readme.index("<!-- catalog -->") + len("<!-- catalog -->")
     end = readme.index("<!-- /catalog -->", start)
-    path.write_text(readme[:start] + "\n" + table + "\n" + readme[end:], encoding="utf8")
+    yield path, readme[:start] + "\n" + table + "\n" + readme[end:]
+
+
+def stale_files():
+    return [str(path.relative_to(ROOT)) for path, content in outputs()
+            if not path.is_file() or path.read_text(encoding="utf8") != content]
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Fail on stale files without writing")
+    args = parser.parse_args()
+    if args.check:
+        stale = stale_files()
+        if stale:
+            raise SystemExit("Regenerate with python3 scripts/catalog.py: " + ", ".join(stale))
+    else:
+        for path, content in list(outputs()):
+            if not path.is_file() or path.read_text(encoding="utf8") != content:
+                path.write_text(content, encoding="utf8")

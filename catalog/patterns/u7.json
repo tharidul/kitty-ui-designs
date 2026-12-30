@@ -1,0 +1,18 @@
+{
+  "key": "u7",
+  "i": 0,
+  "title": "Serial position effect",
+  "section": "Navigation, Memory & Speed",
+  "info": {
+    "Main idea": "People often remember the first and last items in a sequence best.",
+    "When it helps": "A key destination gets lost in the middle of a menu.",
+    "Example": "Compare the position of Home and Upgrade. Choose a destination to preview it.",
+    "Check": "Check that keyboard navigation follows the visible sequence at each breakpoint."
+  },
+  "category": "ux",
+  "group": "User behavior",
+  "family": "",
+  "order": 1,
+  "renderer": "u7",
+  "instructions": "Put the most useful starting point first and a meaningful final action at the end. Keep related choices together and preserve a logical reading and focus order."
+}

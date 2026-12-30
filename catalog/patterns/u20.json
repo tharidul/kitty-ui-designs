@@ -1,0 +1,18 @@
+{
+  "key": "u20",
+  "i": 0,
+  "title": "Peak-end rule",
+  "section": "Motivation & Emotional Finish",
+  "info": {
+    "Main idea": "A memorable moment and the ending can shape how people remember an experience.",
+    "When it helps": "A one-word payment confirmation leaves the customer uncertain.",
+    "Example": "Check the amount, then open the receipt or find help.",
+    "Check": "Check that success, pending and failure states communicate what happened and what to do next."
+  },
+  "category": "ux",
+  "group": "User behavior",
+  "family": "",
+  "order": 5,
+  "renderer": "u20",
+  "instructions": "Identify the most difficult moment and the end of the flow. Reduce friction at the difficult step and give a clear, truthful outcome with a useful next step or recovery option."
+}

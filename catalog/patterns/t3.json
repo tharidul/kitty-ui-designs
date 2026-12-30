@@ -1,0 +1,19 @@
+{
+  "key": "t3",
+  "i": 2,
+  "title": "Text state swaps",
+  "section": "Loading, Text & Numbers",
+  "info": {
+    "Good for": "A button that changes from Save to Saved.",
+    "Avoid": "Long paragraphs or headings that stay the same.",
+    "What you see": "The old label fades as the new one comes into focus.",
+    "How to do it": "Put both labels in the same space. Fade between them with a small upward shift and up to 4px of blur.",
+    "Check": "Keep the width steady. Screen readers should hear only the current label."
+  },
+  "category": "motion",
+  "group": "Text & Numbers",
+  "family": "Label changes",
+  "order": 3,
+  "renderer": "t3",
+  "instructions": "When a control’s state changes, fade the outgoing label up 4px toward 94% scale while the new label enters from 4px below over 250ms. Keep focus on the same control."
+}

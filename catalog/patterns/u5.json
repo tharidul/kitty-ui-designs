@@ -1,0 +1,18 @@
+{
+  "key": "u5",
+  "i": 0,
+  "title": "Tesler's law",
+  "section": "Cognitive Load & Simplification",
+  "info": {
+    "Main idea": "Some work is unavoidable. The app can take on the part it already knows how to do.",
+    "When it helps": "Choosing a time zone from a long list takes effort.",
+    "Example": "Check the suggested time zone. Open the list to change it.",
+    "Check": "Test a missing or incorrect suggestion and verify that a manual choice wins."
+  },
+  "category": "ux",
+  "group": "Usability laws",
+  "family": "",
+  "order": 0,
+  "renderer": "u5",
+  "instructions": "Move avoidable effort into the system using reliable information already available. Explain suggested values, honor saved choices, allow correction and retain a manual fallback."
+}

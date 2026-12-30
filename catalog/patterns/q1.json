@@ -1,0 +1,17 @@
+{
+  "key": "q1",
+  "i": 6,
+  "title": "Fewer alignment lines",
+  "section": "Alignment, Layout & Mobile Stability",
+  "info": {
+    "Problem": "Headings, icons and buttons start at different points, making the page hard to scan.",
+    "How to fix it": "Line up related items along the same edge. Adjust icons slightly if they look off center.",
+    "Check": "Compare the edges on mobile and desktop with longer labels and larger text."
+  },
+  "category": "polish",
+  "group": "Spacing & Layout",
+  "family": "",
+  "order": 0,
+  "renderer": "q1",
+  "instructions": "Find unnecessary alignment lines in the existing layout. Align related headings, descriptions, fields and actions to shared edges. Use consistent gaps and container padding while preserving intentional indentation and visual hierarchy."
+}

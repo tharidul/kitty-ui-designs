@@ -1,0 +1,19 @@
+{
+  "key": "a1",
+  "i": 3,
+  "title": "Bending photo zoom",
+  "section": "Navigation, Modals & Media",
+  "info": {
+    "Good for": "Opening a small photo in a larger viewer.",
+    "Avoid": "A busy gallery where the pointer moves quickly between photos.",
+    "What you see": "The photo bends slightly as it grows, then straightens.",
+    "How to do it": "Grow the photo from its original spot. Tilt it a little halfway through and finish level.",
+    "Check": "Does the photo keep its shape and return to the same spot when closed?"
+  },
+  "category": "motion",
+  "group": "Entrance & Exit",
+  "family": "",
+  "order": 11,
+  "renderer": "a1",
+  "instructions": "On zoom, expand from the image’s measured bounds over 350ms with a slight bend that settles flat. Reverse to the source on close and keep the underlying image aspect ratio intact."
+}

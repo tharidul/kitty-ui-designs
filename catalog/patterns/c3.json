@@ -1,0 +1,21 @@
+{
+  "key": "c3",
+  "i": 1,
+  "title": "Modal dialog",
+  "section": "Overlays & Panels",
+  "info": {
+    "What it does": "A window opens over a dimmed page and waits for a response.",
+    "Good for": "Confirming a decision, sharing a file or filling in a short form.",
+    "Avoid": "Routine updates or browsing several items on a phone.",
+    "Try this": "Fade the background as the window grows slightly into place.",
+    "Check": "Give it a clear title. Tab should stay inside until you close it, then focus should return to the opener.",
+    "Layout": "Center a dialog up to 410px wide. Use a 23px heading, a short summary and a separate action row with Cancel first. Stack actions if they would clip. Give the close and action buttons at least 44px of target size."
+  },
+  "category": "components",
+  "group": "Overlays & Dialogs",
+  "family": "Panels & dialogs",
+  "order": 2,
+  "renderer": "c3",
+  "instructions": "Use a single Publish draft trigger. Center the upload icon and label vertically in a horizontal row with an 8px gap and a minimum height of 44px. Open a centered rounded modal with a close button, “Publish your draft?”, the document name and who will see it. Focus Cancel first and offer Publish. Dim the background, contain focus and scrolling, and support Escape and outside dismissal. On success show Draft published and Undo. On cancel return focus without changing the draft.",
+  "example": "Confirm a publication from a draft card."
+}

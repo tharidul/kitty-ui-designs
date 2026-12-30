@@ -1,0 +1,21 @@
+{
+  "key": "c64",
+  "i": 1,
+  "title": "Color picker",
+  "section": "Pickers",
+  "aliases": "",
+  "info": {
+    "Good for": "Choosing a brand accent.",
+    "UX principle": "Aesthetic-usability effect — Keep a large preview in sync with both ways of entering a color.",
+    "How to do it": "Pair a native color control with an editable hexadecimal value and a matching swatch. Show an inline correction for invalid values.",
+    "Check": "Keep the last valid color visible during edits.",
+    "Layout": "Pair a 62px color swatch with the editable hex value. Keep the last valid swatch visible while the value is incomplete."
+  },
+  "category": "components",
+  "group": "Pickers",
+  "family": "",
+  "order": 2,
+  "renderer": "c64",
+  "instructionField": "How to do it",
+  "panel": true
+}

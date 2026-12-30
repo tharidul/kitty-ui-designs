@@ -1,0 +1,19 @@
+{
+  "key": "m13",
+  "i": 4,
+  "title": "Typewriter",
+  "section": "Typography, Data & Streaming",
+  "info": {
+    "Good for": "A live reply or a short command on screen.",
+    "Avoid": "Long articles or headings people can already read.",
+    "What you see": "Letters appear as if someone is typing.",
+    "How to do it": "Show text as it arrives. Add a cursor if useful, but don’t slow down a real reply.",
+    "Check": "Can people select the full text? Make sure a screen reader doesn’t repeat each update."
+  },
+  "category": "motion",
+  "group": "Text & Numbers",
+  "family": "Text animation",
+  "order": 8,
+  "renderer": "m13",
+  "instructions": "Reveal the text at about 55ms per grapheme. Let the reader skip to the full text, avoid announcing individual characters and stop the cursor when the reveal finishes."
+}

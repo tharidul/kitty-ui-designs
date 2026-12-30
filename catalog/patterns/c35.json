@@ -1,0 +1,26 @@
+{
+  "key": "c35",
+  "i": 1,
+  "title": "Destructive button",
+  "section": "Buttons & Actions",
+  "aliases": "",
+  "info": {
+    "Good for": "Removing an item with a chance to reconsider.",
+    "UX principle": "Jakob's law — Use familiar deletion and recovery conventions.",
+    "How to do it": "Use a destructive action with a decorative trash icon and an explicit label. Request confirmation through a handler before removing data.",
+    "Check": "Cancellation preserves data and restores focus. Offer recovery when possible.",
+    "Layout": "Use a deep red fill with white text and a leading trash icon. Use a red confirmation action, with 44px minimum targets in the confirmation dialog."
+  },
+  "category": "components",
+  "group": "Buttons & Actions",
+  "family": "",
+  "order": 6,
+  "renderer": "c35",
+  "instructionField": "How to do it",
+  "example": "Confirm deletion of a local draft and undo it.",
+  "control": {
+    "label": "Delete draft",
+    "icon": "trash-2",
+    "tone": "#bd2348"
+  }
+}

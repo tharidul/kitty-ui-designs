@@ -1,0 +1,19 @@
+{
+  "key": "m3",
+  "i": 4,
+  "title": "Liquid transition",
+  "section": "Page & Section Transitions",
+  "info": {
+    "Good for": "Switching between product colors or photos.",
+    "Avoid": "Pages full of text or tables.",
+    "What you see": "A curved edge sweeps across the old image to reveal the new one.",
+    "How to do it": "Move a wave across the picture as the choice changes.",
+    "Check": "Change selection rapidly and confirm that the last requested state is displayed."
+  },
+  "category": "motion",
+  "group": "Entrance & Exit",
+  "family": "Page transitions",
+  "order": 2,
+  "renderer": "m3",
+  "instructions": "On a change of visual state, reveal the next layer behind a softly undulating mask over 620ms. Clip to the target and cancel stale transitions when a newer selection arrives."
+}

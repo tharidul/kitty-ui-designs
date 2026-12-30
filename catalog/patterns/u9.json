@@ -1,0 +1,18 @@
+{
+  "key": "u9",
+  "i": 0,
+  "title": "Law of common region",
+  "section": "Visual Hierarchy & Grouping",
+  "info": {
+    "Main idea": "A shared boundary makes controls look like a group.",
+    "When it helps": "It is unclear which tools affect the file list.",
+    "Example": "Try PDFs only, Compact and Grid in the shaded toolbar.",
+    "Check": "Can people tell which items each action affects?"
+  },
+  "category": "ux",
+  "group": "Cognitive psychology",
+  "family": "",
+  "order": 4,
+  "renderer": "u9",
+  "instructions": "Group controls with the content they affect using a shared boundary or background. Keep unrelated actions outside it and avoid adding extra boxes where spacing already makes scope clear."
+}

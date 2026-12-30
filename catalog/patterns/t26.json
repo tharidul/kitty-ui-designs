@@ -1,0 +1,19 @@
+{
+  "key": "t26",
+  "i": 2,
+  "title": "Ease-out resize",
+  "section": "Cards & layout",
+  "info": {
+    "Good for": "A card that expands to show more details.",
+    "Avoid": "Stretching the letters or making someone wait for the controls.",
+    "What you see": "The card changes size quickly at first and slows as it comes to rest.",
+    "How to do it": "Measure both sizes. Move the card edges and keep the text at its normal size.",
+    "Check": "Try closing halfway through and check that nothing jumps or gets cut off."
+  },
+  "category": "motion",
+  "group": "State Transitions",
+  "family": "",
+  "order": 6,
+  "renderer": "t26",
+  "instructions": "On expansion or collapse, measure the current and target content heights and ease between them over 300ms. Restore automatic sizing afterward and retarget from the current height on interruption."
+}

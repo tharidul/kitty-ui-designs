@@ -1,0 +1,18 @@
+{
+  "key": "u17",
+  "i": 0,
+  "title": "Paradox of the active user",
+  "section": "Navigation, Memory & Speed",
+  "info": {
+    "Main idea": "People often start using a product before reading instructions.",
+    "When it helps": "A mandatory tour delays the first useful action.",
+    "Example": "Choose New task and enter a short title. Cancel or save it.",
+    "Check": "Can someone complete the first task without a tour or prior training?"
+  },
+  "category": "ux",
+  "group": "User behavior",
+  "family": "",
+  "order": 4,
+  "renderer": "u17",
+  "instructions": "Make the first useful action immediately available. Replace unnecessary introductory steps with brief contextual guidance and keep optional help available later."
+}

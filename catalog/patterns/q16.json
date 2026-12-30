@@ -1,0 +1,17 @@
+{
+  "key": "q16",
+  "i": 6,
+  "title": "Tint shadows on color",
+  "section": "Color, Gradients & Shadows",
+  "info": {
+    "Problem": "A black shadow can look muddy on a colorful card.",
+    "How to fix it": "Use a soft, darker shade of the card’s color for the shadow.",
+    "Check": "Does the card still stand out in light and dark modes?"
+  },
+  "category": "polish",
+  "group": "Colors & Contrast",
+  "family": "",
+  "order": 4,
+  "renderer": "q16",
+  "instructions": "Replace muddy shadows on colored surfaces with a subtle tint derived from the backdrop. Keep the existing elevation hierarchy and add an edge where shadow alone lacks contrast."
+}

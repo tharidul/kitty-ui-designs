@@ -1,0 +1,21 @@
+{
+  "key": "c61",
+  "i": 1,
+  "title": "List",
+  "section": "Data Display",
+  "aliases": "",
+  "info": {
+    "Good for": "Tracking individual tasks.",
+    "UX principle": "Law of proximity — Keep each checkbox and its title in one tappable row.",
+    "How to do it": "Use a semantic list of three project tasks. Each row toggles completion using a labeled checkbox. Update the completed count and strike through completed titles.",
+    "Check": "Keep rows stable when a task is completed.",
+    "Layout": "Align all three checkbox rows on a shared axis. Let names wrap within their rows and keep the completion count separate."
+  },
+  "category": "components",
+  "group": "Data Display",
+  "family": "",
+  "order": 4,
+  "renderer": "c61",
+  "instructionField": "How to do it",
+  "panel": true
+}

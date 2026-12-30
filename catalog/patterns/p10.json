@@ -1,0 +1,17 @@
+{
+  "key": "p10",
+  "i": 5,
+  "title": "Scroll snap",
+  "section": "Scrolling & Containers",
+  "info": {
+    "Problem": "A row of cards stops halfway between two items.",
+    "How to fix it": "Let the browser line up a card after a swipe. Only force cards into place if each one fits. Leave wide tables free to scroll.",
+    "Check": "Can you read the first and last cards and still scroll the page up and down?"
+  },
+  "category": "polish",
+  "group": "Touch & Scrolling",
+  "family": "",
+  "order": 4,
+  "renderer": "p10",
+  "instructions": "Add horizontal proximity snapping to the existing carousel. Match scroll padding to its gutters, align cards to the logical start and leave room to reach both ends. Preserve normal vertical scrolling."
+}

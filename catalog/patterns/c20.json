@@ -1,0 +1,20 @@
+{
+  "key": "c20",
+  "i": 1,
+  "title": "Empty state",
+  "section": "Content, Status & Feedback",
+  "info": {
+    "What it does": "A message explains why there’s nothing to show and what to do next.",
+    "Good for": "A new account, an empty inbox or a search with no matches.",
+    "Avoid": "Content that’s still loading. Show a loading preview instead.",
+    "Try this": "Bring the message into view with one clear action.",
+    "Check": "Offer Create project for a new workspace or Clear filters for a search with no matches.",
+    "Layout": "Center the folder above the title and supporting line. Leave 12px before the action and maintain the same gap below the project name field. Use a 16px input and minimum 44px targets in the creation dialog."
+  },
+  "category": "components",
+  "group": "Feedback & Status",
+  "family": "",
+  "order": 3,
+  "renderer": "c20",
+  "instructions": "Show an open folder icon, “No projects yet”, a short invitation and Create project. Ask for a project name in a dialog, defaulting to Untitled project. After creation replace the empty view with a folder row showing the chosen name, a creation time and a Remove action. Return to the empty state when the final item is removed. Preserve real deletion safeguards and move focus to the next usable action."
+}

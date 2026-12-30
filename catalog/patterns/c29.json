@@ -1,0 +1,18 @@
+{
+  "key": "c29",
+  "i": 1,
+  "title": "Gift card redemption",
+  "section": "Product interfaces",
+  "info": {
+    "Main idea": "At checkout people need the balance and a code they can present quickly.",
+    "Example": "Gift card balance and barcode",
+    "Check": "Use fictional data for previews and keep redemption details hidden until requested.",
+    "Layout": "Use a 32px balance on the red card and reserve 49px for the revealed barcode. Keep the readable code separate from the bars."
+  },
+  "category": "components",
+  "group": "Commerce",
+  "family": "",
+  "order": 1,
+  "renderer": "c29",
+  "instructions": "Lead with $63.40 remaining of $100 on a deep red gift card. Offer Show code and Activity. Reveal a high-contrast barcode with clear margins and a grouped number with a copy action. Let people hide it again. Use a clearly labeled sample in the demo and the project’s approved barcode source in production. Keep existing reload and supported wallet actions available. Use fictional data for previews and keep redemption details hidden until requested."
+}

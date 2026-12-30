@@ -1,0 +1,20 @@
+{
+  "key": "m8",
+  "i": 4,
+  "title": "Morphing icons",
+  "section": "Tactile Feedback & Physics",
+  "info": {
+    "Good for": "A menu icon that turns into a close button, or Play changing to Pause.",
+    "Avoid": "Detailed pictures with very different shapes.",
+    "What you see": "One icon turns smoothly into the other.",
+    "How to do it": "Move the matching lines into place. If the shapes don’t match, fade between them.",
+    "Check": "Tap twice quickly. Does the final icon match what the button does?"
+  },
+  "aliases": "Shape morph menu icon morph",
+  "category": "motion",
+  "group": "Microinteractions",
+  "family": "Icon changes",
+  "order": 7,
+  "renderer": "m8",
+  "instructions": "Morph the menu strokes into a close icon as the panel opens. Fade the center stroke in 200ms and rotate the outer strokes over 320ms. Reverse on close and synchronize the accessible name and expanded state."
+}

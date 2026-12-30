@@ -1,0 +1,19 @@
+{
+  "key": "t32",
+  "i": 2,
+  "title": "Staggered fan",
+  "section": "Named effects",
+  "info": {
+    "Good for": "A small set of related quick actions.",
+    "Avoid": "Long menus or actions that must appear immediately.",
+    "What you see": "Select Attach to reveal Photo, File and Email. Choose one to preview your selection, then use Change to try another.",
+    "How to do it": "Stack three illustrated tiles behind a dark Attach button. On activation, fan Photo, File and Email into a shallow arc with visible labels. Rotate the plus into a close icon. Animate transforms over 340ms with a 32ms stagger. Fold the tiles back in reverse over 220ms. Let a second tap reverse the motion smoothly. After selection, show the chosen tile above Change and announce the selection. Keep closed options inert, follow the arc in tab order and return focus to the trigger on selection or Escape. Skip transitions for reduced motion.",
+    "Check": "Can you reach each shortcut with Tab and skip all closed actions?"
+  },
+  "category": "motion",
+  "group": "State Transitions",
+  "family": "Action menus",
+  "order": 0,
+  "renderer": "t32",
+  "instructions": "Fan the existing action shortcuts from their trigger over 340ms with a 32ms stagger. Close in 220ms, reverse cleanly and support Escape, focus return and dismissal outside the group."
+}

@@ -1,0 +1,19 @@
+{
+  "key": "t30",
+  "i": 2,
+  "title": "Squash and stretch",
+  "section": "Named effects",
+  "info": {
+    "Good for": "A playful toggle switch.",
+    "Avoid": "Precision sliders or a second bounce on an overshoot toggle.",
+    "What you see": "The thumb stretches in transit and rounds out on landing.",
+    "How to do it": "Update the switch immediately. Translate a wrapper between logical endpoints in 220ms. Scale only the inner thumb from (1,1) through (1.28,0.78) at peak speed and (0.94,1.06) on contact back to (1,1). Keep its area nearly constant and the track and hit target fixed. On reversal, start from the current shape and soften the stretch. Skip deformation and travel with reduced motion.",
+    "Check": "Reverse quickly with Space and test RTL. Does the thumb settle inside the track?"
+  },
+  "category": "motion",
+  "group": "Microinteractions",
+  "family": "Toggle motion",
+  "order": 0,
+  "renderer": "t30",
+  "instructions": "Update the switch immediately. Translate the thumb wrapper between logical endpoints over 220ms. Scale only the inner thumb through (1.28, 0.78) at peak speed and (0.94, 1.06) on contact before settling at (1, 1). Keep the track fixed and reverse from the current shape."
+}

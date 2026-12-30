@@ -1,0 +1,26 @@
+{
+  "key": "c36",
+  "i": 1,
+  "title": "Icon button",
+  "section": "Buttons & Actions",
+  "aliases": "",
+  "info": {
+    "Good for": "Repeated actions with a familiar symbol.",
+    "UX principle": "Fitts's law — Make the whole square a touch target.",
+    "How to do it": "Show an icon-only bookmark toggle. Use a stable accessible name of Save and aria-pressed. Toggle between outline and checked bookmark.",
+    "Check": "Toggle twice by keyboard and verify the accessible name remains Save.",
+    "Layout": "Use a white square with a #847f99 outline and centered 19px bookmark. When pressed use a violet surface and white checked bookmark."
+  },
+  "category": "components",
+  "group": "Buttons & Actions",
+  "family": "",
+  "order": 7,
+  "renderer": "c36",
+  "instructionField": "How to do it",
+  "example": "Save a print to a collection.",
+  "control": {
+    "label": "Save",
+    "icon": "bookmark",
+    "tone": "#5835cf"
+  }
+}

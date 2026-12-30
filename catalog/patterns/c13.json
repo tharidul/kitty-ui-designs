@@ -1,0 +1,20 @@
+{
+  "key": "c13",
+  "i": 1,
+  "title": "Carousel",
+  "section": "Content, Status & Feedback",
+  "info": {
+    "What it does": "People move sideways through a set of items.",
+    "Good for": "Photo galleries or rows of recommended items.",
+    "Avoid": "Hiding important text or the main action on another slide.",
+    "Try this": "Let each item settle into place after a swipe.",
+    "Check": "Can you move both ways without swiping? Keep the main actions visible.",
+    "Layout": "Keep both arrow targets at least 44px wide. Crop each print to the same frame and reserve a separate line for the caption and position."
+  },
+  "category": "components",
+  "group": "Cards & Content",
+  "family": "",
+  "order": 2,
+  "renderer": "c13",
+  "instructions": "Show one landscape print between labeled previous and next arrows. Below it show the title and position, starting with “Lavender Hills · 1 of 3”, then Orange Sky and Glacier Lake. Wrap in both directions and support swiping and arrow keys. Fade each new picture in from 14px to the appropriate side over 230ms. Keep focus on the controls and announce the new caption."
+}

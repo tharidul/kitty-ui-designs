@@ -1,0 +1,19 @@
+{
+  "key": "m18",
+  "i": 4,
+  "title": "Overshoot toggle",
+  "section": "Tactile Feedback & Physics",
+  "info": {
+    "Good for": "A switch, tab or button that changes state.",
+    "Avoid": "Error messages or quiet changes in brightness.",
+    "What you see": "The switch slides just past its stop, then settles back once.",
+    "How to do it": "Move the thumb an extra pixel or two. Keep the track and label still.",
+    "Check": "Does it stop exactly where it belongs?"
+  },
+  "category": "motion",
+  "group": "Microinteractions",
+  "family": "Toggle motion",
+  "order": 1,
+  "renderer": "m18",
+  "instructions": "Slide the switch thumb to its new endpoint over 320ms with a restrained 2px overshoot. Settle precisely inside the track, mirror for RTL and update checked state immediately."
+}

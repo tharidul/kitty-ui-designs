@@ -1,0 +1,19 @@
+{
+  "key": "t22",
+  "i": 2,
+  "title": "Hue rotation",
+  "section": "Color & type",
+  "info": {
+    "Good for": "A short wordmark or a playful plan preview.",
+    "Avoid": "Warnings, prices or other text whose color carries meaning.",
+    "What you see": "The letters cycle through a rainbow of colors.",
+    "How to do it": "Move the colors inside the letters. Leave the background and nearby text alone.",
+    "Check": "Is the word readable throughout the cycle and when motion is off?"
+  },
+  "category": "motion",
+  "group": "Visual Effects",
+  "family": "Color & light",
+  "order": 0,
+  "renderer": "t22",
+  "instructions": "Animate the hue of the existing gradient fill through one smooth cycle without shifting the glyphs. Limit the effect to the intended accent and keep a solid high-contrast fallback."
+}

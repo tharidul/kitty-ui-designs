@@ -1,0 +1,17 @@
+{
+  "key": "p4",
+  "i": 5,
+  "title": "Hover media query",
+  "section": "Touch, Tap & Hover Ergonomics",
+  "info": {
+    "Problem": "A button still looks highlighted after a tap.",
+    "How to fix it": "Use hover effects only when the device supports them. Make the same action work by tap and keyboard.",
+    "Check": "Tap twice, then switch to a mouse. Does the button return to its normal look?"
+  },
+  "category": "polish",
+  "group": "Touch & Scrolling",
+  "family": "",
+  "order": 1,
+  "renderer": "p4",
+  "instructions": "Gate pointer-specific hover effects with a hover media query. Make every action available by touch and keyboard, with independent pressed and focus-visible feedback."
+}

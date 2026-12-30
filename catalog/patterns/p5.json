@@ -1,0 +1,17 @@
+{
+  "key": "p5",
+  "i": 5,
+  "title": "OTP autofill",
+  "section": "Inputs & Virtual Keyboards",
+  "info": {
+    "Problem": "People have to remember a code from a text message and type it by hand.",
+    "How to fix it": "Let them paste the whole code. Use autocomplete=\"one-time-code\" to offer autofill. Ask for a number pad only for digits. Keep the usual code checks.",
+    "Check": "Paste a code that starts with zero. Try autofill on a phone that supports it."
+  },
+  "category": "polish",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 4,
+  "renderer": "p5",
+  "instructions": "Add autocomplete=\"one-time-code\" to the existing verification field. Support full-code paste, leading zeros and manual entry. Match the keyboard to the actual code format and preserve the verification flow."
+}

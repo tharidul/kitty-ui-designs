@@ -1,0 +1,19 @@
+{
+  "key": "t13",
+  "i": 2,
+  "title": "Text reveal",
+  "section": "Loading, Text & Numbers",
+  "info": {
+    "Good for": "A short welcome message or a heading on an empty page.",
+    "Avoid": "Long articles and instructions.",
+    "What you see": "Two lines rise into view. The second follows the first.",
+    "How to do it": "Reveal the heading in order. For two lines, start the second 100–150 ms after the first.",
+    "Check": "Can you read the whole heading with animations turned off?"
+  },
+  "category": "motion",
+  "group": "Text & Numbers",
+  "family": "Text animation",
+  "order": 5,
+  "renderer": "t13",
+  "instructions": "Reveal each line of the heading upward through its own clipped wrapper over 420ms, staggering starts by 120ms. Preserve the semantic heading and recalculate line breaks when width or fonts change."
+}

@@ -1,0 +1,19 @@
+{
+  "key": "t34",
+  "i": 2,
+  "title": "Odometer",
+  "section": "Named effects",
+  "info": {
+    "Good for": "Adjusting a daily reading goal.",
+    "Avoid": "Rapid live feeds or identifiers.",
+    "What you see": "Only the digits that change roll up or down.",
+    "How to do it": "Use a labeled range input and align tabular digits by place value. Roll changed digits up on increase and down on decrease inside clipped columns over 160ms. Reuse the digit columns. During fast dragging, skip rolls and show the latest value immediately. Expose the value once through the slider.",
+    "Check": "Try 19 to 20 and back, then drag quickly. Does the value stay current?"
+  },
+  "category": "motion",
+  "group": "Text & Numbers",
+  "family": "Number changes",
+  "order": 1,
+  "renderer": "t34",
+  "instructions": "Align tabular digits by place value. Roll only changed digits in the direction of change over 160ms. Retarget quickly, preserve separators and expose a single formatted value."
+}

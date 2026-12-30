@@ -1,0 +1,21 @@
+{
+  "key": "c52",
+  "i": 1,
+  "title": "Tabs",
+  "section": "Navigation",
+  "aliases": "",
+  "info": {
+    "Good for": "Switching between related panels.",
+    "UX principle": "Law of proximity — Place the selected tab directly above its content.",
+    "How to do it": "Build Overview, Files and Notes tabs for one project. Underline the selected tab and show only its associated panel. Use linked tab and tabpanel roles with roving focus.",
+    "Check": "Support arrows, Home and End without losing focus.",
+    "Layout": "Give Overview, Files and Notes equal room above the panel. Use a 2px active underline and keep the strip stationary as panels change."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "",
+  "order": 12,
+  "renderer": "c52",
+  "instructionField": "How to do it",
+  "panel": true
+}

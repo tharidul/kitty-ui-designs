@@ -1,0 +1,19 @@
+{
+  "key": "s1",
+  "i": 7,
+  "title": "Soft Glassmorphism",
+  "section": "Visual style",
+  "aliases": "visual style theme Layer 53% white panels over large periwinkle and cyan shapes. Use 16px backdrop blur, a white hairline, 22px corners and a diffuse violet shadow.",
+  "info": {
+    "What you see": "Layer 53% white panels over large periwinkle and cyan shapes. Use 16px backdrop blur, a white hairline, 22px corners and a diffuse violet shadow.",
+    "How to do it": "Pair rounded sans headings with #211d41 body text and #5138bd controls.",
+    "Check": "Move a bright shape behind the text and check legibility.",
+    "Try this": "Select Visual design and watch the progress change from 1 of 3 to 2 of 3."
+  },
+  "category": "themes",
+  "group": "Glassmorphism",
+  "family": "Glass themes",
+  "order": 0,
+  "renderer": "s1",
+  "instructions": "Layer 53% white panels over large periwinkle and cyan shapes. Use 16px backdrop blur, a white hairline, 22px corners and a diffuse violet shadow. Pair rounded sans headings with #211d41 body text and #5138bd controls."
+}

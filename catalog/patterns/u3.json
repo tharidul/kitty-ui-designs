@@ -1,0 +1,18 @@
+{
+  "key": "u3",
+  "i": 0,
+  "title": "Von Restorff effect",
+  "section": "Visual Hierarchy & Grouping",
+  "info": {
+    "Main idea": "One distinctive item in a group is easier to notice and remember.",
+    "When it helps": "You want to recommend a plan without making the choice for someone.",
+    "Example": "Pro has a star. Choose Free and notice which plan is still recommended.",
+    "Check": "Can people distinguish emphasis from selection without color?"
+  },
+  "category": "ux",
+  "group": "Cognitive psychology",
+  "family": "",
+  "order": 2,
+  "renderer": "u3",
+  "instructions": "Identify the one item that genuinely deserves emphasis. Give it a distinct cue and a clear label. Keep recommendations separate from the user’s actual selection and preserve access to alternatives. In the plan example, keep the star on Pro. Use equal 44px-tall options with 8px gaps. Reserve space below the buttons for a short, rounded 3px selection underline. Show it immediately on first choice, then glide it between options over 220ms, retargeting from its current position. Update the selection and status immediately, use one rounded outline for keyboard focus only and skip motion when reduced motion is requested."
+}

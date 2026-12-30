@@ -1,0 +1,19 @@
+{
+  "key": "t8",
+  "i": 2,
+  "title": "Avatar group hover",
+  "section": "Cards, Media & Surfaces",
+  "info": {
+    "Good for": "A row of overlapping profile pictures.",
+    "Avoid": "One person or a grid with space between pictures.",
+    "What you see": "The active avatar lifts and its immediate neighbors rise a little.",
+    "How to do it": "Lift the active avatar 10px and its immediate neighbors 4px on hover or keyboard focus.",
+    "Check": "Can you see whose picture is active when using a mouse or keyboard?"
+  },
+  "category": "motion",
+  "group": "Gestures & Physics",
+  "family": "Group hover",
+  "order": 2,
+  "renderer": "t8",
+  "instructions": "On hover or keyboard focus, lift the active avatar 10px and spread adjacent avatars by 4px over 200ms. Raise its stacking order, retain the name and restore the group on exit or blur."
+}

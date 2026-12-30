@@ -1,0 +1,18 @@
+{
+  "key": "u16",
+  "i": 0,
+  "title": "Uniform connectedness",
+  "section": "Visual Hierarchy & Grouping",
+  "info": {
+    "Main idea": "A line between items makes them look connected.",
+    "When it helps": "Separate status icons make the order of events hard to follow.",
+    "Example": "Select Delivered and follow the line from Ordered through Shipped.",
+    "Check": "Can people distinguish current, completed and upcoming states without color?"
+  },
+  "category": "ux",
+  "group": "Cognitive psychology",
+  "family": "",
+  "order": 7,
+  "renderer": "u16",
+  "instructions": "Connect genuinely related stages or items with a continuous visual cue. Pair the connection with clear labels and expose order and status semantically."
+}

@@ -1,0 +1,19 @@
+{
+  "key": "m6",
+  "i": 4,
+  "title": "Mask transition",
+  "section": "Page & Section Transitions",
+  "info": {
+    "Good for": "Opening a project or revealing a new photo.",
+    "Avoid": "A short hint or a form that people open often.",
+    "What you see": "A circle grows to reveal the new picture.",
+    "How to do it": "Start near the button and grow the circle until it reaches the farthest corner.",
+    "Check": "Resize during the reveal and verify keyboard activation and complete coverage."
+  },
+  "category": "motion",
+  "group": "Entrance & Exit",
+  "family": "Page transitions",
+  "order": 3,
+  "renderer": "m6",
+  "instructions": "Reveal the incoming layer with an expanding mask from the activation point over 620ms. Use the center for keyboard activation and measure the farthest corner to ensure full coverage."
+}

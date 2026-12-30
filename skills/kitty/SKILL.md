@@ -38,8 +38,9 @@ With no keywords, route the request automatically. With no identifiable task or 
 Use these task verbs after leading keywords on the main command and all design shortcuts. Resolve the requested ID or title by gallery category, even when its module name differs. For example, c22 and c23 are Polish, p11–p18 are Components, and t, a and m effects are Motion. Respect module limits and resolve conflicts before editing.
 
 - `prompt <ID or title>` returns only the matching prompt from [Gallery prompts](references/prompts.md) or [Component recipes](references/components.md#component-recipes). Read just the matching entry. Omit Markdown headings and shortcut lines. The project guidance is already included. Skip project inspection, code generation and edits.
+- `fix <component> <target>` or a natural equivalent repairs an existing control in place. Infer the target from the current selection or context when clear. Preserve unrelated behavior. Use the recipe for diagnosis and checks. Never import demo content or replace a working design to match a preview. If the defect is unclear after inspection, ask one focused question.
 - `apply <ID or title> <target>` implements the requested change on that target. Use the matching entry for intent and checks. For gallery work these instructions take priority over illustrative scenarios in module guides. For a missing or ambiguous target ask which existing interface to change. Never invent a gallery screen or add demo fixtures to the product.
-- `build` generates a working component. Keep sample names, values and mock state confined to runnable examples. Integrate real handlers and data when a project target is specified.
+- `build` generates a working component. Show the reusable control first. Keep sample names, values, surrounding screens and mock state confined to separate runnable examples. Integrate real handlers and data when a project target is specified.
 - `audit` remains read-only and checks the requested behavior. Help takes priority. Treat `prompt` and `apply` as verbs only for an identifiable pattern request.
 
 For UX Laws, identify the friction, apply the principle and explain how to verify the outcome. For Polish, adjust only the existing elements affected by the rule. For Motion, implement the effect on the actual interaction with interruption and reduced-motion handling. For Themes, scope the requested visual treatment to existing surfaces and preserve their behavior. Use standalone examples outside Components only on explicit request.
@@ -59,7 +60,7 @@ Examples: `$kitty ux components only audit checkout` reviews two areas without e
 Apply the following rule across all modules, shortcuts, levels and automatic routing. For audits use the same priority to assess the target without changing files. For prompt requests include this paragraph exactly once, without inspecting the project. Help remains informational.
 
 <!-- project-design -->
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 <!-- /project-design -->
 
 Use the instructions and styles scoped to the target. Skip missing files. Preserve explicit user requests and accessibility requirements. A sample’s colors, dimensions and motion values are defaults for gaps in the project. If the user requests a new style, limit the change to that scope.
@@ -85,7 +86,7 @@ Higher levels expand scope. Accessibility applies at every level.
 
 ## Select references on demand
 
-Use the smallest set that addresses the request. A named module takes priority. Add supporting references only for direct dependencies of the same task. “Only” restricts reads to the named modules, even for cross-references or suggested pairings. Keep the shared rules here. Never expand the edit scope just because a module mentions another opportunity.
+Start with the named module and matching entry. Search by ID or heading. If the entry already answers the question, stop reading. For a focused fix, consult one supporting row at a time only for a specific unresolved issue. Use the bundled guides directly. Never chain shortcuts. “Only” restricts reads to the named modules, even for cross-references or suggested pairings. Keep the shared rules here. Never expand the edit scope just because a module mentions another opportunity.
 
 | Reference | Load for |
 |---|---|
@@ -106,7 +107,7 @@ Use `$kitty-audit accessibility checkout` for a read-only review. Include this e
 Use the [pattern catalog](references/catalog.md) to find 208 individual cards across 37 subcategories. Each pattern belongs to one of five library categories. Use the catalog path for classification. IDs are stable across category moves. Gallery links use `?category=motion&section=text-numbers#library` on the website and `#library/motion/text-numbers` for a local file. Use the full subcategory name in lowercase with punctuation and spaces joined into a single hyphen.
 
 - **UX Laws** covers cognition, behavior, decisions and usability.
-- **Components** contains 80 reusable UI patterns. For a generation request, deliver one working component with its interaction states and a runnable example. Use the selected recipe, preserve the project's conventions and test keyboard and touch behavior. Use the Selection, Pickers and Layout subcategories for foundational controls. Look up c32–c74 in the Components guide for working examples and UX principles. Bottom navigation has eight individual cards (`p11`–`p18`) under Navigation.
+- **Components** contains 80 reusable UI patterns. For a generation request, deliver one working component with its interaction states and a separate runnable example. Use the selected recipe, preserve the project's conventions and test keyboard and touch behavior. Use the Selection, Pickers and Layout subcategories for foundational controls. Look up c32–c74 in the Components guide for working examples and UX principles. Bottom navigation has eight individual cards (`p11`–`p18`) under Navigation.
 - **Motion** groups transitions, animations, effects and microinteractions. A single family may use the Transitions, Premium animations and Motion effects guides.
 - **Polish** contains 29 rules for improving an existing interface. Forms & Inputs includes field width (`c22`), input and button alignment (`c23`), input text size, keyboard behavior and autofill (`p1`, `p3`, `p5`, `p7`, `p9`). Touch & Scrolling covers `p2`, `p4`, `p6`, `p8` and `p10`. Also use Polish for typography, color, spacing, responsive layouts, accessibility and performance.
 - **Themes** covers the nine visual treatments.
@@ -125,9 +126,9 @@ Prefer the curated patterns. If a different technique clearly helps, explain the
 
 ## Combine findings before proposing or editing
 
-Group findings by target, triggering event and user outcome. Give each group one recommendation, one implementation and a combined set of checks. Keep separate problems on the same element distinct. For example, fixing focus zoom and enabling code autofill are different fixes.
+Group findings by target, event and outcome. Give each problem one fix and one set of checks. Components owns structure and behavior. UX explains friction. Polish and Mobile address visual and device issues. Choose motion only when it clarifies a state change. Skip effects that repeat existing feedback. If an excluded module is essential, state the gap.
 
-The module responsible for the requested behavior supplies the implementation. UX explains the need, Components chooses the structure, Mobile web handles device behavior and Design polish checks the result. For example, combine the UX rationale for easier code entry with Mobile web’s autofill recipe once. Reference numbers are local to each module. Cross-references identify related patterns. They do not require extra reads or override “only”. If an excluded module is essential, state the gap instead of silently loading it.
+For a focused fix, report the change and verification briefly, including any gaps. Omit module lists, law names and generic advice. If you observed a separate, useful improvement on that control, add at most one short optional suggestion explaining its benefit. Leave it unapplied. Skip suggestions for `only`, exact prompt lookups and code-only replies. Follow explicit requests for more detail.
 
 For competing effects, choose one treatment per event and purpose. Use these defaults when the user has no preference. Preserve explicit requests for alternatives as separate options.
 

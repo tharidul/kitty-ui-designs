@@ -1,0 +1,21 @@
+{
+  "key": "c5",
+  "i": 1,
+  "title": "Mega menu",
+  "section": "Navigation & Structure",
+  "info": {
+    "What it does": "A large menu groups related links under headings.",
+    "Good for": "Stores or sites with many sections and categories.",
+    "Avoid": "Small sites with only a few links.",
+    "Try this": "Fade the menu in and let it come into focus.",
+    "Check": "Can you reach every group by keyboard and return to the menu button with Escape?",
+    "Layout": "Use a panel up to 790px wide with three aligned link columns and a distinct feature area. Collapse columns into two columns on narrow screens. On short wide screens, keep four compact columns when they fit."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "Navigation menus",
+  "order": 8,
+  "renderer": "c5",
+  "instructions": "Open a wide floating navigation panel beneath Shop collections. Lay out Home, Accessories and Paper as three columns with three destinations each. Add an illustrated New arrivals link in a fourth column. Reflow into two columns on phones and keep every destination reachable. Support keyboard navigation, Escape and outside dismissal. On selection notify the caller and restore focus.",
+  "example": "Browse collections and select a product."
+}

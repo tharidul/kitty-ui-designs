@@ -1,0 +1,18 @@
+{
+  "key": "c28",
+  "i": 1,
+  "title": "Currency converter",
+  "section": "Product interfaces",
+  "info": {
+    "Main idea": "Keep both currencies and the rate beside the amount.",
+    "Example": "Two-way currency estimate",
+    "Check": "Handle zero, missing amounts and invalid input. Identify sample rates clearly.",
+    "Layout": "Align each currency selector with its amount. Place Swap between the rows with its own hit area and keep long totals inside the card."
+  },
+  "category": "components",
+  "group": "Commerce",
+  "family": "",
+  "order": 0,
+  "renderer": "c28",
+  "instructions": "Stack a labeled editable amount and a read-only converted total. Offer USD, EUR and GBP selectors and a Swap button. Recalculate on input, selection or swap. Show the rate and use fixed sample values in the demo. Preserve precision until display and never initiate a transfer. Handle zero, missing amounts and invalid input. Identify sample rates clearly."
+}

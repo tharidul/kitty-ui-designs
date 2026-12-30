@@ -1,0 +1,19 @@
+{
+  "key": "t29",
+  "i": 2,
+  "title": "Arc motion",
+  "section": "Named effects",
+  "info": {
+    "Good for": "Adding a product to a cart.",
+    "Avoid": "Moving the real control away from focus.",
+    "What you see": "A small copy arcs from the product into the bag.",
+    "How to do it": "Update the bag count immediately. Measure the product and bag centers, then move a decorative copy along a quadratic curve with a raised midpoint over 420ms. Shrink it on arrival. Reuse one copy for repeated adds and remove it when the flight ends. Skip the flight with reduced motion.",
+    "Check": "Try repeated adds at narrow widths. Does the count match?"
+  },
+  "category": "motion",
+  "group": "Gestures & Physics",
+  "family": "",
+  "order": 5,
+  "renderer": "t29",
+  "instructions": "On a successful add, update the destination count immediately. Measure both centers and animate a decorative copy along an arc between them over 420ms. Clean up on interruption or resize."
+}

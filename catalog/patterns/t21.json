@@ -1,0 +1,19 @@
+{
+  "key": "t21",
+  "i": 2,
+  "title": "Physics drag and drop",
+  "section": "Photo library",
+  "info": {
+    "Good for": "Moving a picture into an album or rearranging cards.",
+    "Avoid": "Tilting text you need to read while dragging.",
+    "What you see": "The faster you drag the photo, the more it leans.",
+    "How to do it": "Measure speed, limit the tilt and let the picture straighten when you stop.",
+    "Check": "Test slow drags, quick flicks, cancellation and keyboard placement."
+  },
+  "category": "motion",
+  "group": "Gestures & Physics",
+  "family": "Drag and reorder",
+  "order": 0,
+  "renderer": "t21",
+  "instructions": "Follow the pointer while dragging, tilting up to 8 degrees with velocity. Highlight eligible targets, settle into a valid destination and spring back after cancellation. Provide equivalent keyboard and tap actions."
+}

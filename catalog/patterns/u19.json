@@ -1,0 +1,18 @@
+{
+  "key": "u19",
+  "i": 0,
+  "title": "Default effect",
+  "section": "Navigation, Memory & Speed",
+  "info": {
+    "Main idea": "People often keep a preselected option.",
+    "When it helps": "The safest shipping choice requires an extra step.",
+    "Example": "Switch from free delivery to Express and compare the totals.",
+    "Check": "Change and restore the choice. Verify that costs and consequences stay visible and accurate."
+  },
+  "category": "ux",
+  "group": "Decision making",
+  "family": "",
+  "order": 2,
+  "renderer": "u19",
+  "instructions": "Review preselected choices and use a safe, reversible default only when appropriate. Respect saved preferences, disclose consequences and require explicit consent for optional commitments."
+}

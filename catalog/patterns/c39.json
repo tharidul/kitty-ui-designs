@@ -1,0 +1,22 @@
+{
+  "key": "c39",
+  "i": 1,
+  "title": "Text input",
+  "section": "Forms & Inputs",
+  "aliases": "basic text field",
+  "info": {
+    "Good for": "Editing a visible name.",
+    "UX principle": "Law of proximity — Keep the limit and correction beside the name being edited.",
+    "How to do it": "Use a labeled Display name input with a 24-character limit, a live remaining count and inline blank-value validation on blur.",
+    "Check": "Keep the label visible and associate the counter and error with the field.",
+    "Layout": "Place the 24-character counter under the name field. Replace it with an error in the same space for an empty value."
+  },
+  "category": "components",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 1,
+  "renderer": "c39",
+  "instructionField": "How to do it",
+  "panel": true,
+  "example": "Save a display name."
+}

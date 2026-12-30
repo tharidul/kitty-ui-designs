@@ -1,0 +1,18 @@
+{
+  "key": "u11",
+  "i": 0,
+  "title": "Law of similarity",
+  "section": "Visual Hierarchy & Grouping",
+  "info": {
+    "Main idea": "Matching controls suggest similar behavior or importance.",
+    "When it helps": "Different button styles make equally important actions seem unrelated.",
+    "Example": "Edit the article title, preview it with Share, then select Save.",
+    "Check": "Can people predict which controls behave alike across the flow?"
+  },
+  "category": "ux",
+  "group": "Cognitive psychology",
+  "family": "",
+  "order": 5,
+  "renderer": "u11",
+  "instructions": "Give elements with the same role consistent shape, weight, spacing and interaction cues. Distinguish controls that behave differently, especially destructive actions."
+}

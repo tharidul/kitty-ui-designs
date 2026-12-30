@@ -1,0 +1,19 @@
+{
+  "key": "t1",
+  "i": 2,
+  "title": "3D tilt",
+  "section": "Cards, Media & Surfaces",
+  "info": {
+    "Good for": "A featured product, plan or membership card.",
+    "Avoid": "Cards with lots of text, busy screens or touch-only devices.",
+    "What you see": "The card tilts and a soft reflection follows the pointer.",
+    "How to do it": "Tilt the card a little toward the pointer. Let clicks pass through the reflection.",
+    "Check": "Does the card return to level when the pointer leaves? Turn off tilt on touchscreens."
+  },
+  "category": "motion",
+  "group": "Gestures & Physics",
+  "family": "",
+  "order": 6,
+  "renderer": "t1",
+  "instructions": "Map pointer position within the target to a subtle perspective tilt. Move a noninteractive highlight with the pointer, keep the hit area fixed and ease back to level on exit or cancel."
+}

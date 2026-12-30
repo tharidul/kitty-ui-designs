@@ -1,0 +1,17 @@
+{
+  "key": "p8",
+  "i": 5,
+  "title": "No double-tap zoom",
+  "section": "Touch, Tap & Hover Ergonomics",
+  "info": {
+    "Problem": "Some browsers may zoom when you tap a button twice quickly. Double-tap the + button in Before to see a simulated zoom, then try After.",
+    "How to fix it": "Use touch-action: manipulation on the buttons people tap repeatedly.",
+    "Check": "Tap several times. Does each tap count once? Can you still zoom with two fingers?"
+  },
+  "category": "polish",
+  "group": "Touch & Scrolling",
+  "family": "",
+  "order": 2,
+  "renderer": "p8",
+  "instructions": "Apply touch-action: manipulation only to controls intended for rapid repeated taps. Preserve pinch zoom and scrolling. Keep activation on the normal click path and avoid duplicate touch handlers."
+}

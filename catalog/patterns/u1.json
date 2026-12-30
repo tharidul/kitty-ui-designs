@@ -1,0 +1,18 @@
+{
+  "key": "u1",
+  "i": 0,
+  "title": "Aesthetic-usability effect",
+  "section": "Visual Hierarchy & Grouping",
+  "info": {
+    "Main idea": "A well-designed interface can feel easier to use.",
+    "When it helps": "A product card works, but the price and action blend together.",
+    "Example": "Compare the same $32 tote in both layouts. Try Add to bag.",
+    "Check": "Can people identify the primary action and recognize its result without relying on decoration?"
+  },
+  "category": "ux",
+  "group": "Cognitive psychology",
+  "family": "",
+  "order": 0,
+  "renderer": "u1",
+  "instructions": "Improve the hierarchy of the existing task with consistent type, spacing and recognizable controls. Make the primary action and its outcome easy to distinguish. Address any functional obstacle the visual treatment might conceal."
+}

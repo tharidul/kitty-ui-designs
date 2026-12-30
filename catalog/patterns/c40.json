@@ -1,0 +1,21 @@
+{
+  "key": "c40",
+  "i": 1,
+  "title": "Password input",
+  "section": "Forms & Inputs",
+  "aliases": "",
+  "info": {
+    "Good for": "Reviewing a password before submission.",
+    "UX principle": "Jakob's law — Place the familiar reveal button at the end of the password field.",
+    "How to do it": "Create a masked demo field with an eye button that reveals or hides the value without moving the caret. Show whether the example reaches eight characters. Use only dummy input and never store or transmit it.",
+    "Check": "Show a clear toggle name and preserve the value.",
+    "Layout": "Reserve 44px inside the password outline for the visibility button. Apply one focus ring to the group and keep text clear of the icon."
+  },
+  "category": "components",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 2,
+  "renderer": "c40",
+  "instructionField": "How to do it",
+  "panel": true
+}

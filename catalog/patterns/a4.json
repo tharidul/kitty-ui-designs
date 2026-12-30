@@ -1,0 +1,19 @@
+{
+  "key": "a4",
+  "i": 3,
+  "title": "Magnetic slider",
+  "section": "Controls, Toolbars & Lists",
+  "info": {
+    "Good for": "Picking one of a few levels, such as quality from 1 to 5.",
+    "Avoid": "An exact time or color value.",
+    "What you see": "The slider snaps to the nearest mark when you let go.",
+    "How to do it": "Let the handle follow your finger freely. Move it to the closest step on release.",
+    "Check": "Can you change the value with arrow keys and hear it with a screen reader?"
+  },
+  "category": "motion",
+  "group": "Gestures & Physics",
+  "family": "",
+  "order": 4,
+  "renderer": "a4",
+  "instructions": "As the slider approaches a permitted stop, ease the thumb toward it with a short magnetic pull. Keep the displayed value, accessible value and actual selection synchronized. Support precise keyboard steps."
+}

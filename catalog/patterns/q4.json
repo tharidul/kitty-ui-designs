@@ -1,0 +1,17 @@
+{
+  "key": "q4",
+  "i": 6,
+  "title": "All shades the same hue",
+  "section": "Color, Gradients & Shadows",
+  "info": {
+    "Problem": "Warm and cool grays can look out of place together.",
+    "How to fix it": "Choose lighter and darker shades from one family of grays. Keep special colors for warnings and other messages.",
+    "Check": "Can you read the text in both light and dark modes?"
+  },
+  "category": "polish",
+  "group": "Colors & Contrast",
+  "family": "",
+  "order": 0,
+  "renderer": "q4",
+  "instructions": "Review the existing tonal scale for accidental hue shifts. Derive related shades from a common hue, adjusting lightness and chroma for contrast. Keep distinct semantic colors and brand exceptions."
+}

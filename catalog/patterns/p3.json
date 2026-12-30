@@ -1,0 +1,17 @@
+{
+  "key": "p3",
+  "i": 5,
+  "title": "Numeric inputmode",
+  "section": "Inputs & Virtual Keyboards",
+  "info": {
+    "Problem": "A field for digits opens a full letter keyboard.",
+    "How to fix it": "Use inputmode=\"numeric\" for digits, \"decimal\" for fractions and \"tel\" for phone numbers. Keep a text keyboard if people need letters or a minus sign.",
+    "Check": "Try a code starting with zero and a decimal written the way your users write it."
+  },
+  "category": "polish",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 3,
+  "renderer": "p3",
+  "instructions": "Set inputmode to numeric for digit strings or decimal for fractional amounts. Preserve codes as text and use the project’s locale-aware parsing and validation. Keyboard hints must not exclude valid input."
+}

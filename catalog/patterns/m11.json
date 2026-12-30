@@ -1,0 +1,20 @@
+{
+  "key": "m11",
+  "i": 4,
+  "title": "Burst",
+  "section": "Tactile Feedback & Physics",
+  "info": {
+    "Good for": "A small reward for a tap, like an upvote.",
+    "Avoid": "Deleting an item or saving an ordinary form.",
+    "What you see": "The thumb lifts as violet sparks shoot upward and taper away.",
+    "How to do it": "Lift the thumb 3px with a slight tilt and settle over 265ms. Expand a faint ring. Send seven tapered violet strokes upward in a narrow fan, followed by four pinpoints. Vary the stroke lengths and finish within 480ms. Cancel on unvote and keep votes and pressed state in sync.",
+    "Check": "Do the sparks disappear without blocking the next tap?"
+  },
+  "aliases": "bursts burst animations celebration reactions",
+  "category": "motion",
+  "group": "Celebrations & Reactions",
+  "family": "Reaction bursts",
+  "order": 1,
+  "renderer": "m11",
+  "instructions": "On upvote, lift and tilt the thumb 3px and settle in 265ms. Send seven tapered strokes upward in a narrow fan followed by four pinpoints and a faint ring. Finish within 480ms. Cancel on reversal and keep the count and pressed state synchronized."
+}

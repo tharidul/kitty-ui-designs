@@ -1,0 +1,18 @@
+{
+  "key": "c27",
+  "i": 1,
+  "title": "Device status",
+  "section": "Product interfaces",
+  "info": {
+    "Main idea": "Show what a device needs before someone tries to start it.",
+    "Example": "Coffee machine controls",
+    "Check": "Prevent repeated starts and explain how to recover when supplies run out.",
+    "Layout": "Use a dark surface with high-contrast labels and aligned values above two equal-width meters. Leave clear space between the second meter and Brew."
+  },
+  "category": "components",
+  "group": "Feedback & Status",
+  "family": "",
+  "order": 4,
+  "renderer": "c27",
+  "instructions": "Show a coffee machine with water in ml and beans in grams, two labeled meters and a Brew button. Simulate a cup using 150 ml and 15 g. Show brewing, completion and refill states. Use local fixtures and never contact a real device. Prevent repeated starts and explain how to recover when supplies run out."
+}

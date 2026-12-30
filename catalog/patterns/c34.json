@@ -1,0 +1,26 @@
+{
+  "key": "c34",
+  "i": 1,
+  "title": "Ghost button",
+  "section": "Buttons & Actions",
+  "aliases": "",
+  "info": {
+    "Good for": "Revealing optional information without competing with the main content.",
+    "UX principle": "Progressive disclosure — Reveal supporting information only on request.",
+    "How to do it": "Use a transparent disclosure button with a trailing chevron. On activation toggle aria-expanded, rotate the chevron and switch between Show details and Hide details. Let the caller supply the controlled region.",
+    "Check": "Check expanded state, label and icon direction together.",
+    "Layout": "Use a transparent surface with no border and a pale lavender hover state."
+  },
+  "category": "components",
+  "group": "Buttons & Actions",
+  "family": "",
+  "order": 5,
+  "renderer": "c34",
+  "instructionField": "How to do it",
+  "example": "Expand an order breakdown below the total.",
+  "control": {
+    "label": "Show details",
+    "icon": "chevron-down",
+    "tone": "#5232bf"
+  }
+}

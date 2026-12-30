@@ -1,0 +1,17 @@
+{
+  "key": "p1",
+  "i": 5,
+  "title": "16px inputs",
+  "section": "Inputs & Virtual Keyboards",
+  "info": {
+    "Problem": "On an iPhone, Safari may zoom in when you tap a field with small text.",
+    "How to fix it": "Use text at least 16px tall in form fields on phones. Desktop fields can keep their own size.",
+    "Check": "Tap a field on an iPhone. Can you read and edit it without an unexpected jump?"
+  },
+  "category": "polish",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 2,
+  "renderer": "p1",
+  "instructions": "Check text-entry controls on small screens. Use a computed font size of at least 16 CSS pixels for mobile inputs, textareas and selects where focus zoom is a problem. Keep user zoom enabled."
+}

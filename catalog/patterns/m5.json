@@ -1,0 +1,20 @@
+{
+  "key": "m5",
+  "i": 4,
+  "title": "Particles",
+  "section": "Interactive Surfaces, Depth & Backgrounds",
+  "info": {
+    "Good for": "A playful background or drawing area.",
+    "Avoid": "Busy text pages or devices low on battery.",
+    "What you see": "Warm and cool stars glimmer in two arcs around the button.",
+    "How to do it": "Set a midnight backdrop behind a rounded Scatter stars button with a gold sparkle icon. Sweep two arcs of four-point glints and fine specks outside the label. Stagger the stars over 280ms and vary their size, rotation and peak brightness. Fade by 1.3 seconds. Remove offscreen effects and replace the previous burst on replay.",
+    "Check": "Pause when the effect is out of view. Check that the phone stays responsive."
+  },
+  "aliases": "bursts burst animations celebration reactions",
+  "category": "motion",
+  "group": "Visual Effects",
+  "family": "",
+  "order": 2,
+  "renderer": "m5",
+  "instructions": "Send two arcs of four-point glints and fine specks around the activated control. Stagger the luminous stars over 280ms, vary rotation and brightness and fade by 1.3 seconds. Keep the label clear and replace previous particles on replay."
+}

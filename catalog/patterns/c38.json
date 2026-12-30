@@ -1,0 +1,26 @@
+{
+  "key": "c38",
+  "i": 1,
+  "title": "Split button",
+  "section": "Buttons & Actions",
+  "aliases": "",
+  "info": {
+    "Good for": "Pairing a frequent action with less common alternatives.",
+    "UX principle": "Hick's law — Keep related choices next to the default action.",
+    "How to do it": "Join an Export PNG action to an Export format menu button. Offer PNG, JPG and SVG as mutually exclusive choices. Selection updates the action label. Invoke export only from the main button.",
+    "Check": "Check arrow keys, Escape, focus return and the selected format.",
+    "Layout": "Use two dark segments with white text, a download icon before Export, a square arrow segment and a 1px divider. Round only the outside corners. Cap total width at 206px. Keep menu rows at least 44px high. In short viewports open beside the trigger when space allows. Keep the full list reachable."
+  },
+  "category": "components",
+  "group": "Buttons & Actions",
+  "family": "",
+  "order": 9,
+  "renderer": "c38",
+  "instructionField": "How to do it",
+  "example": "Choose a format and simulate exporting artwork.",
+  "control": {
+    "label": "Export PNG",
+    "icon": "chevron-down",
+    "tone": "#31294c"
+  }
+}

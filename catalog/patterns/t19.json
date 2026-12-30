@@ -1,0 +1,19 @@
+{
+  "key": "t19",
+  "i": 2,
+  "title": "Learn more hover",
+  "section": "Buttons, Menus & Interactive Controls",
+  "info": {
+    "Good for": "A Learn more link or a button that opens extra details.",
+    "Avoid": "Buttons with no text or actions like Delete.",
+    "What you see": "A small angle opens into an arrow.",
+    "How to do it": "On hover or keyboard focus, move the arrowhead forward and draw a short line behind it.",
+    "Check": "Does the link stay the same width? Can you use it by touch?"
+  },
+  "category": "motion",
+  "group": "Microinteractions",
+  "family": "Button hover",
+  "order": 5,
+  "renderer": "t19",
+  "instructions": "Nudge the trailing arrow forward in the reading direction over 250ms on hover or keyboard focus. Keep the text and hit area fixed and reset on exit or blur."
+}

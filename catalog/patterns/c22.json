@@ -1,0 +1,17 @@
+{
+  "key": "c22",
+  "i": 1,
+  "title": "Field width",
+  "section": "Form fields",
+  "info": {
+    "Main idea": "The width of a field can hint at how much to type.",
+    "Example": "Delivery address fields",
+    "Check": "Keep room for long values, local formats and zoom."
+  },
+  "category": "polish",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 0,
+  "renderer": "c22",
+  "instructions": "Match each field’s width to its expected input length. Let long values use the available space and keep predictable short inputs compact. Account for localization, zoom and responsive stacking without imposing new character limits."
+}

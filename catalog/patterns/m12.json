@@ -1,0 +1,19 @@
+{
+  "key": "m12",
+  "i": 4,
+  "title": "Shape transition",
+  "section": "Page & Section Transitions",
+  "info": {
+    "Good for": "A big change between scenes or sections.",
+    "Avoid": "Quick switches between tabs.",
+    "What you see": "Strips of color cover the old view and reveal the new one.",
+    "How to do it": "Start each strip just after the one beside it, then clear the strips in order.",
+    "Check": "Switch again halfway through. Can you still navigate and see errors?"
+  },
+  "category": "motion",
+  "group": "Entrance & Exit",
+  "family": "Page transitions",
+  "order": 4,
+  "renderer": "m12",
+  "instructions": "During the transition, cover the outgoing view with six staggered shapes, starting 38ms apart and clearing over 620ms to reveal the destination. Keep the effect decorative and allow navigation to interrupt it."
+}

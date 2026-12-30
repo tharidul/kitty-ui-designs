@@ -1,0 +1,19 @@
+{
+  "key": "t7",
+  "i": 2,
+  "title": "Success check",
+  "section": "Forms, Validation & Feedback",
+  "info": {
+    "Good for": "Confirming a payment or a successful sign-in.",
+    "Avoid": "Small edits where a simple icon change is enough.",
+    "What you see": "A checkmark grows into focus.",
+    "How to do it": "Bring the checkmark up to full size with a soft glow.",
+    "Check": "Show the success message right away, even while the checkmark moves."
+  },
+  "category": "motion",
+  "group": "State Transitions",
+  "family": "Validation feedback",
+  "order": 3,
+  "renderer": "t7",
+  "instructions": "After confirmed success, draw the check and scale it from 20% through 130% to rest in 340ms. Keep the control’s bounds stable and leave failures in their own recovery state."
+}

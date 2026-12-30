@@ -1,0 +1,19 @@
+{
+  "key": "t35",
+  "i": 2,
+  "title": "Icon to search bar",
+  "section": "Named effects",
+  "info": {
+    "Good for": "Compact toolbar search.",
+    "Avoid": "A page where search is the primary task.",
+    "What you see": "The magnifier stays anchored as a search field opens beside it.",
+    "How to do it": "Expand a rounded field from the search icon using a clipped reveal. Mirror the reveal for RTL and focus the labeled input immediately. Filter local results as the query changes. Let Escape and the close button collapse the field and return focus. Preserve the query for reopening.",
+    "Check": "Can you type immediately and reach the close control on mobile?"
+  },
+  "category": "motion",
+  "group": "State Transitions",
+  "family": "",
+  "order": 5,
+  "renderer": "t35",
+  "instructions": "Reveal the search field from its icon using a clipped expansion that mirrors in RTL. Focus the input immediately. Keep the focus ring around the whole field, reserve room for icons and return focus to the trigger on close."
+}

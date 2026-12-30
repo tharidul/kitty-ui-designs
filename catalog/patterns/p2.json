@@ -1,0 +1,17 @@
+{
+  "key": "p2",
+  "i": 5,
+  "title": "No tap highlight",
+  "section": "Touch, Tap & Hover Ergonomics",
+  "info": {
+    "Problem": "A button flashes twice because the browser and the app both highlight the tap.",
+    "How to fix it": "Turn off the browser’s tap highlight only if the button already gives clear feedback.",
+    "Check": "Press and hold, then use Tab. Can you see which button is active both ways?"
+  },
+  "category": "polish",
+  "group": "Touch & Scrolling",
+  "family": "",
+  "order": 0,
+  "renderer": "p2",
+  "instructions": "Replace an intrusive browser tap flash only on controls with an immediate custom pressed state. Scope the override to those controls. Retain visible keyboard focus, high-contrast states and normal text selection."
+}

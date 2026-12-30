@@ -1,0 +1,19 @@
+{
+  "key": "s7",
+  "i": 7,
+  "title": "Immersive Glass",
+  "section": "Visual style",
+  "aliases": "visual style theme Frame full-bleed imagery with 65% plum #170e22 surfaces, 8px blur, a translucent white rim, 22px corners and a dark shadow.",
+  "info": {
+    "What you see": "Frame full-bleed imagery with 65% plum #170e22 surfaces, 8px blur, a translucent white rim, 22px corners and a dark shadow.",
+    "How to do it": "Use crisp white sans type and amber #ffda9c controls with dark marks. Preserve the subject when cropping.",
+    "Check": "Test bright and dark crops and supply a dark fallback when imagery fails.",
+    "Try this": "Select Visual design and watch the progress change from 1 of 3 to 2 of 3."
+  },
+  "category": "themes",
+  "group": "Glassmorphism",
+  "family": "Glass themes",
+  "order": 1,
+  "renderer": "s7",
+  "instructions": "Frame full-bleed imagery with 65% plum #170e22 surfaces, 8px blur, a translucent white rim, 22px corners and a dark shadow. Use crisp white sans type and amber #ffda9c controls with dark marks. Preserve the subject when cropping."
+}

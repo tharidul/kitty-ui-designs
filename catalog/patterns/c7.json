@@ -1,0 +1,20 @@
+{
+  "key": "c7",
+  "i": 1,
+  "title": "Tooltip",
+  "section": "Overlays & Panels",
+  "info": {
+    "What it does": "A short label appears when you point to a control or reach it with Tab.",
+    "Good for": "Explaining an icon, like a microphone for voice search.",
+    "Avoid": "Buttons inside the hint or instructions people need on a touchscreen.",
+    "Try this": "Fade the label in over 100–150 ms. For nearby tools, move one label between them.",
+    "Check": "Can you see the hint with Tab? Keep essential instructions visible without it.",
+    "Layout": "Center the short dark label above the round control with a small gap. Keep the label inside the viewport and clear of the pointer."
+  },
+  "category": "components",
+  "group": "Overlays & Dialogs",
+  "family": "Contextual help",
+  "order": 4,
+  "renderer": "c7",
+  "instructions": "Use a round bookmark icon button. On hover or keyboard focus fade in a small dark “Save article” tooltip above it over 120ms. Activating toggles the bookmark and changes the hint to Saved. Keep an accessible button name and pressed state, allow Escape to hide the hint and make the action clear on touch."
+}

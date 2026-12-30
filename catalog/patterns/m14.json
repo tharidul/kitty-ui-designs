@@ -1,0 +1,19 @@
+{
+  "key": "m14",
+  "i": 4,
+  "title": "Motion trail",
+  "section": "Tactile Feedback & Physics",
+  "info": {
+    "Good for": "A quick swipe or an item moving into a shopping bag.",
+    "Avoid": "Slow changes and screens with little movement.",
+    "What you see": "A few faint copies follow the moving item.",
+    "How to do it": "Place two to four copies along its path and fade them away.",
+    "Check": "Only the original should take clicks, receive keyboard focus or be read aloud."
+  },
+  "category": "motion",
+  "group": "Visual Effects",
+  "family": "",
+  "order": 5,
+  "renderer": "m14",
+  "instructions": "On activation, move the existing icon into position over 420ms and fade a short trail of increasingly faint copies by 620ms. Clip travel to its bounds and keep copies noninteractive."
+}

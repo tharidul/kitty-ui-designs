@@ -1,0 +1,21 @@
+{
+  "key": "c67",
+  "i": 1,
+  "title": "Product card",
+  "section": "Cards & Content",
+  "aliases": "",
+  "info": {
+    "Good for": "Adding one item from a catalog.",
+    "UX principle": "Law of common region — Keep the product, price and purchase controls together as quantity changes.",
+    "How to do it": "Show a landscape print, name, price and Add to bag button. Replace it with quantity controls and a live line total. Removing the last unit restores Add to bag.",
+    "Check": "Keep totals consistent and preserve keyboard focus.",
+    "Layout": "Use an 84px landscape frame above Sunset and its $24 price. Separate the purchase action from the product details."
+  },
+  "category": "components",
+  "group": "Cards & Content",
+  "family": "",
+  "order": 4,
+  "renderer": "c67",
+  "instructionField": "How to do it",
+  "panel": true
+}

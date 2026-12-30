@@ -1,0 +1,21 @@
+{
+  "key": "p18",
+  "i": 5,
+  "title": "Dark + expanding label",
+  "section": "Bottom navigation",
+  "aliases": "bottom nav tab bar navbar mobile navigation",
+  "info": {
+    "Good for": "Compact navigation with familiar icons.",
+    "Avoid": "Ambiguous icons or long names without a fallback.",
+    "What you see": "A white capsule expands to reveal the selected label on a dark bar.",
+    "How to do it": "Keep accessible names on every item. Reveal the current label beside its icon. Stack labels below icons when space is tight. Keep focus visible and respect reduced motion.",
+    "Check": "Try every destination with a keyboard and check the longest label at narrow widths.",
+    "Layout": "Use a near-black capsule and an 88px white current pill. Reveal the active label over 160ms. Below 284px use a compact layout and preserve accessible names."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "Bottom navigation",
+  "order": 7,
+  "renderer": "p18",
+  "instructions": "Build mobile bottom navigation. A white capsule expands to reveal the selected label on a dark bar. Keep accessible names on every item. Reveal the current label beside its icon. Stack labels below icons when space is tight. Keep focus visible and respect reduced motion."
+}

@@ -1,0 +1,19 @@
+{
+  "key": "m2",
+  "i": 4,
+  "title": "Pop-in",
+  "section": "Tactile Feedback & Physics",
+  "info": {
+    "Good for": "A new card, small label or notification.",
+    "Avoid": "A panel that fills the screen.",
+    "What you see": "The item starts small and bounces into place.",
+    "How to do it": "Start at about 85% of full size. Grow a little past full size and settle back.",
+    "Check": "Try it several times. Does the label stay readable?"
+  },
+  "category": "motion",
+  "group": "Entrance & Exit",
+  "family": "Content entrances",
+  "order": 6,
+  "renderer": "m2",
+  "instructions": "When a new item arrives, scale it from 86% through 108% to rest over 350ms. Reserve its final bounds and avoid replaying on unrelated updates."
+}

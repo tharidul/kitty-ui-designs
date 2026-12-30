@@ -1,0 +1,20 @@
+{
+  "key": "c6",
+  "i": 1,
+  "title": "Popover",
+  "section": "Overlays & Panels",
+  "info": {
+    "What it does": "A small panel opens beside the button you press.",
+    "Good for": "Picking a date, setting a reminder or previewing an item.",
+    "Avoid": "A short label for an icon. Use a tooltip instead.",
+    "Try this": "Let the panel grow from the button as it opens.",
+    "Check": "Try clicking outside and pressing Escape. Make sure the panel fits near screen edges.",
+    "Layout": "Leave 8px between trigger and panel. Use at least 44px per option and flip the panel when space below is limited."
+  },
+  "category": "components",
+  "group": "Overlays & Dialogs",
+  "family": "Contextual help",
+  "order": 3,
+  "renderer": "c6",
+  "instructions": "Place a clock icon and chevron beside Remind me. Open a compact anchored list below it with In 10 minutes, This evening and Tomorrow. Slide in gently over 190ms. On selection set the reminder, show the chosen time on the trigger and close. Allow Escape and outside dismissal without changing the choice. Keep the list in view."
+}

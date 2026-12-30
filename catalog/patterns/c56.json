@@ -1,0 +1,21 @@
+{
+  "key": "c56",
+  "i": 1,
+  "title": "Progress bar",
+  "section": "Feedback & Status",
+  "aliases": "",
+  "info": {
+    "Good for": "Showing measurable task completion.",
+    "UX principle": "Goal-gradient effect — Show the number of completed prints so the remaining work is easy to estimate.",
+    "How to do it": "Create a labeled progress element for exporting four prints. Advance a local simulation in steps, show the count and support pause, resume and replay.",
+    "Check": "Keep the visible count and accessible progress value in sync.",
+    "Layout": "Place the completed print count below the controls. Place the bar between the count and Pause, Resume or Replay and keep the track width stable."
+  },
+  "category": "components",
+  "group": "Feedback & Status",
+  "family": "",
+  "order": 6,
+  "renderer": "c56",
+  "instructionField": "How to do it",
+  "panel": true
+}

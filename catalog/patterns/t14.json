@@ -1,0 +1,19 @@
+{
+  "key": "t14",
+  "i": 2,
+  "title": "Shimmer text",
+  "section": "Loading, Text & Numbers",
+  "info": {
+    "Good for": "A message like “Searching files…” while you wait.",
+    "Avoid": "Text that describes a finished task.",
+    "What you see": "A soft band of light travels across the words.",
+    "How to do it": "Move the light from left to right over about two seconds.",
+    "Check": "Stop when the task ends. Can you read the words in high contrast mode?"
+  },
+  "category": "motion",
+  "group": "Text & Numbers",
+  "family": "Text animation",
+  "order": 6,
+  "renderer": "t14",
+  "instructions": "While work is pending, sweep a low-contrast diagonal highlight across the status text. Keep the underlying text readable and stop on completion, cancellation or error."
+}

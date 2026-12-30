@@ -1,0 +1,17 @@
+{
+  "key": "q11",
+  "i": 6,
+  "title": "Keep the focus ring",
+  "section": "Accessibility, Metadata & Performance",
+  "info": {
+    "Problem": "Keyboard users lose their place when the outline around a button disappears.",
+    "How to fix it": "Keep the browser’s outline or give it a color that stands out against the background.",
+    "Check": "Press Tab through the page. Can you see the full outline, even in high contrast mode?"
+  },
+  "category": "polish",
+  "group": "Accessibility",
+  "family": "",
+  "order": 0,
+  "renderer": "q11",
+  "instructions": "Restore a clear focus-visible outline on interactive elements. Use a contrasting ring with enough offset and prevent clipping by containers, sticky headers or overlays."
+}

@@ -1,0 +1,19 @@
+{
+  "key": "s3",
+  "i": 7,
+  "title": "Warm Pastel Glass",
+  "section": "Visual style",
+  "aliases": "visual style theme Blend peach, cream and coral behind 60% ivory glass. Use 16px blur, 30px corners, a fine cream rim and a soft rose shadow.",
+  "info": {
+    "What you see": "Blend peach, cream and coral behind 60% ivory glass. Use 16px blur, 30px corners, a fine cream rim and a soft rose shadow.",
+    "How to do it": "Use friendly rounded type, #532936 text, round controls and berry #a23549 accents.",
+    "Check": "Check that muted text stays readable over coral.",
+    "Try this": "Select Visual design and watch the progress change from 1 of 3 to 2 of 3."
+  },
+  "category": "themes",
+  "group": "Soft & Pastel",
+  "family": "",
+  "order": 0,
+  "renderer": "s3",
+  "instructions": "Blend peach, cream and coral behind 60% ivory glass. Use 16px blur, 30px corners, a fine cream rim and a soft rose shadow. Use friendly rounded type, #532936 text, round controls and berry #a23549 accents."
+}

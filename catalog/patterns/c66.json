@@ -1,0 +1,21 @@
+{
+  "key": "c66",
+  "i": 1,
+  "title": "File upload",
+  "section": "Pickers",
+  "aliases": "dropzone file picker",
+  "info": {
+    "Good for": "Choosing a local file before upload.",
+    "UX principle": "Progressive disclosure — Show file details and removal only after a valid selection.",
+    "How to do it": "Build an accessible file chooser for one PNG or JPEG up to 5 MB. Allow drop or browse, show name and size, and offer Remove. Keep the preview local and send nothing.",
+    "Check": "Reject unsupported or oversized files and allow reselection.",
+    "Layout": "Give the dashed drop area a clear inset. Show the local file name and size above Remove with a 12px gap. Wrap long names."
+  },
+  "category": "components",
+  "group": "Pickers",
+  "family": "",
+  "order": 4,
+  "renderer": "c66",
+  "instructionField": "How to do it",
+  "panel": true
+}

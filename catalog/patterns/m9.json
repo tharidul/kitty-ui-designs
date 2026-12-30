@@ -1,0 +1,19 @@
+{
+  "key": "m9",
+  "i": 4,
+  "title": "Parallax",
+  "section": "Interactive Surfaces, Depth & Backgrounds",
+  "info": {
+    "Good for": "Landscapes, large banners and illustrated stories.",
+    "Avoid": "Forms, tables and tools people use on the go.",
+    "What you see": "The background moves more slowly than objects in front.",
+    "How to do it": "Move each layer a short distance at a different speed. Keep the text still.",
+    "Check": "Does the page scroll smoothly? Keep the scene still when people choose less motion."
+  },
+  "category": "motion",
+  "group": "Visual Effects",
+  "family": "",
+  "order": 3,
+  "renderer": "m9",
+  "instructions": "Move existing background layers at different shallow depths in response to the intended scroll or pointer input. Keep foreground text and controls stationary, clamp travel to avoid exposed edges and stop updates offscreen."
+}

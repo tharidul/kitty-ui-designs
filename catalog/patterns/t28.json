@@ -1,0 +1,19 @@
+{
+  "key": "t28",
+  "i": 2,
+  "title": "Edge glow",
+  "section": "Named effects",
+  "info": {
+    "Good for": "Loading a preview.",
+    "Avoid": "Idle pages or urgent alerts.",
+    "What you see": "A band of light travels around the frame.",
+    "How to do it": "Trace a rounded border with a soft gradient while work is pending. Keep a visible status inside the frame. Pause the glow offscreen. Stop it on completion, failure or cancellation. Keep the status visible with reduced motion. Simulate loading only in the demo.",
+    "Check": "Does the status stay readable without the glow?"
+  },
+  "category": "motion",
+  "group": "Loading & Progress",
+  "family": "Loading indicators",
+  "order": 1,
+  "renderer": "t28",
+  "instructions": "While a task is pending, trace the target border with a soft gradient that follows the corner radius. Keep the status and keyboard outline visible and stop the trace on every terminal state."
+}

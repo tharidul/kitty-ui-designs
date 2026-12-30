@@ -1,0 +1,19 @@
+{
+  "key": "t10",
+  "i": 2,
+  "title": "Error state shake",
+  "section": "Forms, Validation & Feedback",
+  "info": {
+    "Good for": "A field with an error, such as a wrong invite code.",
+    "Avoid": "Errors that affect the whole page.",
+    "What you see": "The field shakes from side to side, then settles.",
+    "How to do it": "Move the field a little less each time for about 400 ms. Explain the error beside it.",
+    "Check": "Can you correct the value right away? Can a screen reader tell which field has the error?"
+  },
+  "category": "motion",
+  "group": "State Transitions",
+  "family": "Validation feedback",
+  "order": 4,
+  "renderer": "t10",
+  "instructions": "On a failed submission, give the invalid control a single horizontal shake starting at 8px and settling over 400ms. Associate a persistent error message with the field and avoid shaking on each keystroke."
+}

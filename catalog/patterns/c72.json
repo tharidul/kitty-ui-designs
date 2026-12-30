@@ -1,0 +1,21 @@
+{
+  "key": "c72",
+  "i": 1,
+  "title": "Toolbar",
+  "section": "Layout",
+  "aliases": "",
+  "info": {
+    "Good for": "Formatting a short text sample.",
+    "UX principle": "Law of similarity — Give all formatting controls the same shape and selected treatment.",
+    "How to do it": "Group Bold, Italic and Underline buttons in a named toolbar. Toggle the corresponding formatting on sample text with independent pressed states.",
+    "Check": "Support arrow navigation and visible keyboard focus.",
+    "Layout": "Keep Bold, Italic and Underline in one row with distinct pressed states. Separate the sample text from the toolbar by 12px."
+  },
+  "category": "components",
+  "group": "Layout",
+  "family": "",
+  "order": 1,
+  "renderer": "c72",
+  "instructionField": "How to do it",
+  "panel": true
+}

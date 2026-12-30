@@ -1,0 +1,21 @@
+{
+  "key": "c43",
+  "i": 1,
+  "title": "Verification code input",
+  "section": "Forms & Inputs",
+  "aliases": "OTP passcode",
+  "info": {
+    "Good for": "Entering a one-time code.",
+    "UX principle": "Law of common region — Keep all six digits inside one boundary so users can paste the whole code.",
+    "How to do it": "Use one labeled six-digit text input with numeric keyboard hints, one-time-code autofill and spaced digits. Include a visible sample code starting with zero and local Verify feedback.",
+    "Check": "Handle a full paste, non-digits, incomplete codes and leading zeros.",
+    "Layout": "Display 004821 as the example. Use a single centered field with 21px digits and up to 0.4em tracking. Put errors between the field and Verify."
+  },
+  "category": "components",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 5,
+  "renderer": "c43",
+  "instructionField": "How to do it",
+  "panel": true
+}

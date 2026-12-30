@@ -1,0 +1,18 @@
+{
+  "key": "u4",
+  "i": 0,
+  "title": "Zeigarnik effect",
+  "section": "Motivation & Emotional Finish",
+  "info": {
+    "Main idea": "An unfinished task can stay on your mind longer than a completed one.",
+    "When it helps": "Someone returns to shop setup and needs to know what is left.",
+    "Example": "Add your first product. Watch the count move from two to three.",
+    "Check": "Check that canceling or returning later leaves progress accurate."
+  },
+  "category": "ux",
+  "group": "User behavior",
+  "family": "",
+  "order": 0,
+  "renderer": "u4",
+  "instructions": "Show unfinished work with accurate progress and a clear way to resume at the next incomplete step. Preserve completed work and allow dismissal without pressure."
+}

@@ -1,0 +1,17 @@
+{
+  "key": "p7",
+  "i": 5,
+  "title": "Email input type",
+  "section": "Inputs & Virtual Keyboards",
+  "info": {
+    "Problem": "The keyboard starts email addresses with a capital letter or hides the @ key.",
+    "How to fix it": "Use type=\"email\" and turn off automatic capitals and spelling corrections for this field.",
+    "Check": "Can you find @, paste an address and fix an invalid entry?"
+  },
+  "category": "polish",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 5,
+  "renderer": "p7",
+  "instructions": "Use type=\"email\" for email addresses, with the appropriate autocomplete purpose. Keep visible labels, paste support, entered values and accessible validation feedback."
+}

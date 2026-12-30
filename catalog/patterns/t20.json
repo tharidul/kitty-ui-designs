@@ -1,0 +1,19 @@
+{
+  "key": "t20",
+  "i": 2,
+  "title": "Checkbox check",
+  "section": "Buttons, Menus & Interactive Controls",
+  "info": {
+    "Good for": "A to-do list or a form where people select options before saving.",
+    "Avoid": "Settings that take effect right away. A switch makes that clearer.",
+    "What you see": "A checkmark appears inside the box.",
+    "How to do it": "Show the change right away. You can draw the check over 220 ms as the box presses in slightly.",
+    "Check": "Press Space. Does the checked state change immediately?"
+  },
+  "category": "motion",
+  "group": "Microinteractions",
+  "family": "Checkbox motion",
+  "order": 2,
+  "renderer": "t20",
+  "instructions": "On checkbox change, draw the check stroke over 220ms and reverse it on deselection. Retain the native input, label and visible focus. Keep decorative strokes out of the accessibility tree."
+}

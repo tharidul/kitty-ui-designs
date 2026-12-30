@@ -1,0 +1,19 @@
+{
+  "key": "t15",
+  "i": 2,
+  "title": "Organic shimmer",
+  "section": "Loading, Text & Numbers",
+  "info": {
+    "Good for": "A preview while a photo or profile loads.",
+    "Avoid": "A table with many rows loading at once.",
+    "What you see": "A soft light travels around the edge of the loading shape.",
+    "How to do it": "Move a gentle highlight along the edge of the loading shape.",
+    "Check": "Stop the glow before showing the content. Check that scrolling stays smooth."
+  },
+  "category": "motion",
+  "group": "Loading & Progress",
+  "family": "Loading indicators",
+  "order": 2,
+  "renderer": "t15",
+  "instructions": "During loading, move broad, soft highlights across the placeholder at slightly different speeds. Crossfade to the real content over 260ms when ready and provide stable error and retry states."
+}

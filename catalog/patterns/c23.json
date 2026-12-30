@@ -1,0 +1,17 @@
+{
+  "key": "c23",
+  "i": 1,
+  "title": "Input and button alignment",
+  "section": "Form fields",
+  "info": {
+    "Main idea": "Matching heights make the field and its action feel connected.",
+    "Example": "Promo code row",
+    "Check": "Keep the row aligned when feedback wraps and stack it if space runs out."
+  },
+  "category": "polish",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 1,
+  "renderer": "c23",
+  "instructions": "Align the input and adjacent action by their control boxes. Keep the label above and feedback below the field. Match control heights and use a consistent gap. Stack the action when the row becomes crowded."
+}

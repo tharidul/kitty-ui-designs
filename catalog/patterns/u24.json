@@ -1,0 +1,18 @@
+{
+  "key": "u24",
+  "i": 0,
+  "title": "Jakob's law",
+  "section": "Decision making & memory",
+  "info": {
+    "Main idea": "People bring expectations from other products to a new one.",
+    "When it helps": "Unfamiliar names make ordinary store actions hard to find.",
+    "Example": "Choose Saved to find a print, then open Bag to see the tote.",
+    "Check": "Can someone predict the next action and return without learning a custom convention?"
+  },
+  "category": "ux",
+  "group": "Usability laws",
+  "family": "",
+  "order": 3,
+  "renderer": "u24",
+  "instructions": "Match familiar platform and product conventions for control placement, names, icons and navigation. Keep current location and expected outcomes clear across screens."
+}

@@ -1,0 +1,21 @@
+{
+  "key": "c63",
+  "i": 1,
+  "title": "Time picker",
+  "section": "Pickers",
+  "aliases": "",
+  "info": {
+    "Good for": "Choosing a daily reminder.",
+    "UX principle": "Jakob's law — Use the platform clock and its local time conventions.",
+    "How to do it": "Create a labeled native time control with a live local time summary and a shortcut to add 15 minutes.",
+    "Check": "Handle midnight rollover and blank input.",
+    "Layout": "Start at 09:30. Put the formatted time below the 15-minute shortcut and handle rollover through midnight."
+  },
+  "category": "components",
+  "group": "Pickers",
+  "family": "",
+  "order": 1,
+  "renderer": "c63",
+  "instructionField": "How to do it",
+  "panel": true
+}

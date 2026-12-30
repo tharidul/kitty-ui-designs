@@ -1,0 +1,21 @@
+{
+  "key": "c47",
+  "i": 1,
+  "title": "Radio group",
+  "section": "Selection",
+  "aliases": "radio buttons",
+  "info": {
+    "Good for": "Choosing one shipping method.",
+    "UX principle": "Law of common region — Keep both delivery methods under a single legend to signal one decision.",
+    "How to do it": "Use a fieldset with two full-width labeled radio rows. Let Standard and Express update the displayed delivery price.",
+    "Check": "Keep exactly one choice selected and allow arrow keys.",
+    "Layout": "Align each delivery radio with its label and trailing price. Keep Standard and Express in separate rows with Free and $5 right-aligned."
+  },
+  "category": "components",
+  "group": "Selection",
+  "family": "",
+  "order": 3,
+  "renderer": "c47",
+  "instructionField": "How to do it",
+  "panel": true
+}

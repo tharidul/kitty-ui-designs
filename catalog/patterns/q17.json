@@ -1,0 +1,17 @@
+{
+  "key": "q17",
+  "i": 6,
+  "title": "Hang the quote marks",
+  "section": "Typography & Readability",
+  "info": {
+    "Problem": "An opening quote pushes the first letter out of line with the text below.",
+    "How to fix it": "Let the opening quote sit just outside the text edge so the letters line up.",
+    "Check": "Try another language and a browser that can’t move the quote. Is the full quote still visible?"
+  },
+  "category": "polish",
+  "group": "Typography",
+  "family": "",
+  "order": 2,
+  "renderer": "q17",
+  "instructions": "Align the body of a quotation with surrounding text by hanging opening punctuation into available margin. Use logical edges, respect writing direction and leave punctuation inline when space or browser support is limited."
+}

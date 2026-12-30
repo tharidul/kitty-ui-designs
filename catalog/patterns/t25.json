@@ -1,0 +1,19 @@
+{
+  "key": "t25",
+  "i": 2,
+  "title": "Diagonal badge pop",
+  "section": "Notifications",
+  "info": {
+    "Good for": "The first unread message on a bell icon.",
+    "Avoid": "Making the whole bell jump every time a message arrives.",
+    "What you see": "A count slides in from the top corner and pops into place.",
+    "How to do it": "Move only the number. Keep the bell and the space around it still.",
+    "Check": "Does the count stay clear with two digits or a screen reader?"
+  },
+  "category": "motion",
+  "group": "Microinteractions",
+  "family": "",
+  "order": 10,
+  "renderer": "t25",
+  "instructions": "On a count change, bring the badge in diagonally from a 5px offset and 80% scale, settling at the logical top corner. Keep its anchor stable as the number grows."
+}

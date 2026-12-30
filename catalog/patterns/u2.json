@@ -1,0 +1,18 @@
+{
+  "key": "u2",
+  "i": 0,
+  "title": "Law of proximity",
+  "section": "Visual Hierarchy & Grouping",
+  "info": {
+    "Main idea": "People read nearby items as a group.",
+    "When it helps": "A long form makes it hard to tell where one section ends.",
+    "Example": "Compare the space between Street and City with the gap above Delivery address.",
+    "Check": "Check that each label and error still belongs clearly to its field on a narrow screen."
+  },
+  "category": "ux",
+  "group": "Cognitive psychology",
+  "family": "",
+  "order": 1,
+  "renderer": "u2",
+  "instructions": "Tighten spacing within related groups and increase separation between unrelated groups. Keep labels, controls and their feedback together in reading order."
+}

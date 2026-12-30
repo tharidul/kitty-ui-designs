@@ -1,0 +1,19 @@
+{
+  "key": "s4",
+  "i": 7,
+  "title": "Dark Glassmorphism",
+  "section": "Visual style",
+  "aliases": "visual style theme Place 72% midnight #111326 over indigo and teal pools of light. Use 16px blur, a translucent white edge, 22px corners and a deep black shadow.",
+  "info": {
+    "What you see": "Place 72% midnight #111326 over indigo and teal pools of light. Use 16px blur, a translucent white edge, 22px corners and a deep black shadow.",
+    "How to do it": "Use medium-weight sans type, near-white text and mint #9ff3de controls with dark marks.",
+    "Check": "Check focus and selected states over the brightest glow.",
+    "Try this": "Select Visual design and watch the progress change from 1 of 3 to 2 of 3."
+  },
+  "category": "themes",
+  "group": "Dark",
+  "family": "",
+  "order": 0,
+  "renderer": "s4",
+  "instructions": "Place 72% midnight #111326 over indigo and teal pools of light. Use 16px blur, a translucent white edge, 22px corners and a deep black shadow. Use medium-weight sans type, near-white text and mint #9ff3de controls with dark marks."
+}

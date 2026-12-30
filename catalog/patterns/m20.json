@@ -1,0 +1,19 @@
+{
+  "key": "m20",
+  "i": 4,
+  "title": "Impact shake",
+  "section": "Tactile Feedback & Physics",
+  "info": {
+    "Good for": "A bold confirmation, such as a PAID stamp.",
+    "Avoid": "Routine saves and quiet notifications.",
+    "What you see": "The stamp lands with a short shake.",
+    "How to do it": "Start the stamp at 160% and settle it with a short shake that gets smaller.",
+    "Check": "Keep the rest of the page still. Skip the shake when people choose less motion."
+  },
+  "category": "motion",
+  "group": "Gestures & Physics",
+  "family": "",
+  "order": 7,
+  "renderer": "m20",
+  "instructions": "On a confirmed impact event, settle the status mark from 160% scale with a short local shake that decays from 7px to zero over 430ms. Keep surrounding content still and never use motion as the only confirmation."
+}

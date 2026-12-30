@@ -1,0 +1,18 @@
+{
+  "key": "u12",
+  "i": 0,
+  "title": "Recognition over recall",
+  "section": "Navigation, Memory & Speed",
+  "info": {
+    "Main idea": "Recognizing a familiar item is often easier than remembering its exact name.",
+    "When it helps": "Someone wants to reopen a file but has forgotten its name.",
+    "Example": "Choose June report from the recent files or type part of the name.",
+    "Check": "Check keyboard selection, no matches and recovery without recalling an exact value."
+  },
+  "category": "ux",
+  "group": "Cognitive psychology",
+  "family": "",
+  "order": 6,
+  "renderer": "u12",
+  "instructions": "Expose relevant choices, current values or safe recent items where people would otherwise need to remember them. Keep search and manual entry available and respect privacy."
+}

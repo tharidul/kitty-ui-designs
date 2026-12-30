@@ -1,0 +1,19 @@
+{
+  "key": "t27",
+  "i": 2,
+  "title": "Dot field reveal",
+  "section": "Image loading",
+  "info": {
+    "Good for": "A photo that takes a moment to load.",
+    "Avoid": "Making people wait for an image that is already ready.",
+    "What you see": "Tiny dots fade at different times before the photo appears.",
+    "How to do it": "Reserve space for the photo. Stop the dots when the picture is ready and fade it in.",
+    "Check": "Try a slow load, a cached image and a failed load. Can you retry?"
+  },
+  "category": "motion",
+  "group": "Loading & Progress",
+  "family": "Loading reveals",
+  "order": 4,
+  "renderer": "t27",
+  "instructions": "While imagery loads, animate a field of small dots within its reserved bounds. Reveal the decoded image through the dots, then remove the effect. Skip it for cached images and show a usable failure state."
+}

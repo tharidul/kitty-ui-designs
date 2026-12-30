@@ -1,0 +1,17 @@
+{
+  "key": "p6",
+  "i": 5,
+  "title": "Overscroll contain",
+  "section": "Scrolling & Containers",
+  "info": {
+    "Problem": "When you reach the end of a panel, the page behind it starts moving.",
+    "How to fix it": "Use overscroll-behavior: contain to keep scrolling inside the panel. If the panel blocks the page, also stop the page behind it from scrolling.",
+    "Check": "Scroll to both ends and close the panel. Is the page where you left it?"
+  },
+  "category": "polish",
+  "group": "Touch & Scrolling",
+  "family": "",
+  "order": 3,
+  "renderer": "p6",
+  "instructions": "Apply overscroll-behavior: contain to the existing nested scroll area that leaks scrolling into the page. Preserve keyboard scrolling, dismissal and the parent’s scroll position."
+}

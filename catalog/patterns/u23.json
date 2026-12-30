@@ -1,0 +1,18 @@
+{
+  "key": "u23",
+  "i": 0,
+  "title": "Miller's law",
+  "section": "Decision making & memory",
+  "info": {
+    "Main idea": "Grouping information into familiar chunks can make it easier to hold in memory.",
+    "When it helps": "Someone needs to read a long pickup code aloud.",
+    "Example": "Read the digits in two groups, then copy the code.",
+    "Check": "Check that grouping preserves all characters, including leading zeros, during paste and copy."
+  },
+  "category": "ux",
+  "group": "Cognitive psychology",
+  "family": "",
+  "order": 9,
+  "renderer": "u23",
+  "instructions": "Break long sequences into meaningful, familiar chunks. Preserve the original value for copying, submission and assistive technology. Choose group sizes appropriate to the content."
+}

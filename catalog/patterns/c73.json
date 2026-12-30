@@ -1,0 +1,22 @@
+{
+  "key": "c73",
+  "i": 1,
+  "title": "Button group",
+  "section": "Layout",
+  "aliases": "",
+  "info": {
+    "Good for": "Grouping related commands.",
+    "UX principle": "Law of common region — Join the controls in one track so the shared zoom target is clear.",
+    "How to do it": "Group Zoom out, Reset and Zoom in. Change by 25% within 75–150%, reset to 100% and announce the current value.",
+    "Check": "Label each action and disable unavailable steps.",
+    "Layout": "Keep the controls in one track with a stable center reset width. Put the percentage directly below."
+  },
+  "category": "components",
+  "group": "Layout",
+  "family": "",
+  "order": 2,
+  "renderer": "c73",
+  "instructionField": "How to do it",
+  "panel": true,
+  "example": "Adjust the size of a print."
+}

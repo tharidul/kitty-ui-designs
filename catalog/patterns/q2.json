@@ -1,0 +1,17 @@
+{
+  "key": "q2",
+  "i": 6,
+  "title": "Meta tags + preview image",
+  "section": "Accessibility, Metadata & Performance",
+  "info": {
+    "Problem": "A shared link shows a generic title or no preview picture.",
+    "How to fix it": "Set a clear page title, a short description and a picture for link previews.",
+    "Check": "Inspect the rendered metadata for duplicates and verify the title, description and image against the actual page."
+  },
+  "category": "polish",
+  "group": "Performance & Polish",
+  "family": "",
+  "order": 2,
+  "renderer": "q2",
+  "instructions": "Review the existing page title, description, canonical URL and social preview metadata. Use accurate page content and an approved share image with an absolute URL and alternate text. Preserve indexing and privacy settings. Flag missing assets instead of inventing them."
+}

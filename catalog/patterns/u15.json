@@ -1,0 +1,18 @@
+{
+  "key": "u15",
+  "i": 0,
+  "title": "Parkinson's law",
+  "section": "Time management",
+  "info": {
+    "Main idea": "Work can expand to fill the time available.",
+    "When it helps": "A quick review turns into an open-ended editing session.",
+    "Example": "Choose a review length and start the timer. You can stop whenever you like.",
+    "Check": "Verify that disabling or exceeding the limit preserves progress."
+  },
+  "category": "ux",
+  "group": "User behavior",
+  "family": "",
+  "order": 3,
+  "renderer": "u15",
+  "instructions": "Where a task benefits from a time boundary, offer an optional estimate or user-controlled timebox. Allow extension, pause and exit without losing work. Avoid forced deadlines."
+}

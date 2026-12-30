@@ -5,6 +5,7 @@ import json
 import re
 import tempfile
 import unittest
+from unittest.mock import patch
 from xml.etree import ElementTree
 from zipfile import ZipFile
 
@@ -65,7 +66,7 @@ class PackTest(unittest.TestCase):
 
     def test_pattern_prompts(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
-        records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
+        records = catalog.load()[0]
         self.assertEqual(len(records), 208)
         self.assertEqual(len({record["title"] for record in records}), len(records))
         guide = (release.SOURCE / "kitty/references/transitions.md").read_text(encoding="utf8")
@@ -96,11 +97,10 @@ class PackTest(unittest.TestCase):
         self.assertEqual(core.count(rule), 1)
         self.assertEqual(catalog.component_recipes().count(rule), 80)
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
-        self.assertEqual(html.count("promptDefaults.projectDesign"), 1)
-        self.assertIn('return patternInstructions(d) + "\\n\\n" + promptDefaults.projectDesign;', html)
-        self.assertEqual(html.count("patternInstructions(d)"), 2)
+        self.assertNotIn("function patternInstructions", html)
+        self.assertEqual(html, catalog.web_catalog())
         for d in catalog.load()[0]:
-            self.assertNotIn(rule, d["prompt"])
+            self.assertEqual(catalog.prompt_text(d).count(rule), 1)
 
     def test_application_prompts(self):
         records, tree, _ = catalog.load()
@@ -132,7 +132,7 @@ class PackTest(unittest.TestCase):
 
     def test_gallery_matches_kitty_and_readme(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
-        records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
+        records = catalog.load()[0]
         readme = (release.ROOT / "README.md").read_text(encoding="utf8")
         refs = release.SOURCE / "kitty/references"
         categories = [
@@ -260,6 +260,19 @@ class PackTest(unittest.TestCase):
                     self.assertIn(" ".join(checks), prompt)
         self.assertIn("build|prompt|audit", release.HINTS["kitty-components"])
 
+    def test_component_shortcut_references(self):
+        shortcut = (release.SOURCE / "kitty-components/SKILL.md").read_text(encoding="utf8")
+        self.assertIn("fix|build|prompt|audit", release.HINTS["kitty-components"])
+        records = {r["key"]: r for r in catalog.load()[0]}
+        self.assertEqual(records["c32"]["title"], "Primary button")
+        for key in re.findall(r"\b[ucatm]\d+\b", shortcut):
+            with self.subTest(key=key):
+                title = records[key]["title"]
+                guide = catalog.INDEX.with_name(catalog.GUIDES[key[0]] + ".md")
+                target = (f"### {title} (`{key}`)" if key.startswith("c")
+                          else f"| {key[1:]} | **{title}** |")
+                self.assertIn(target, guide.read_text(encoding="utf8"))
+
     def test_foundation_components(self):
         records, tree, _ = catalog.load()
         titles = {d["title"] for d in records if d["i"] == 0}
@@ -281,7 +294,7 @@ class PackTest(unittest.TestCase):
 
     def test_mobile_navigation(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
-        records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
+        records = catalog.load()[0]
         nav = [r for r in records if r["section"] == "Bottom navigation"]
         self.assertEqual([r["key"] for r in nav], [f"p{i}" for i in range(11, 19)])
         self.assertTrue(all(r["i"] == 5 for r in nav))
@@ -291,7 +304,7 @@ class PackTest(unittest.TestCase):
 
     def test_themes(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
-        records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
+        records = catalog.load()[0]
         themes = {r["key"]: r["title"] for r in records if r["i"] == 7}
         guide = (release.SOURCE / "kitty/references/themes.md").read_text(encoding="utf8")
         entries = re.findall(r"^\| (\d+) \| \*\*(.+?)\*\*", guide, re.M)
@@ -314,7 +327,7 @@ class PackTest(unittest.TestCase):
 
     def test_comparison_coverage(self):
         html = (release.ROOT / "index.html").read_text(encoding="utf8")
-        records, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
+        records = catalog.load()[0]
         by_key = {r["key"]: r for r in records}
         comparisons = html.split("const originals = {", 1)[1].split("};", 1)[0]
         keys = re.findall(r"^  ([ucp]\d+):", comparisons, re.M)
@@ -322,7 +335,7 @@ class PackTest(unittest.TestCase):
         self.assertFalse(set(keys).intersection(interactive))
         keys.extend(interactive)
         products = json.loads(html.split("const productDemos = new Set(", 1)[1].split(");", 1)[0])
-        components = {key for slug, _, _, ids in catalog.groups(catalog.read("tree"))
+        components = {key for slug, _, _, ids in catalog.groups(catalog.load()[1])
                       if slug == "components" for key in ids}
         self.assertTrue(set(products) <= components)
         self.assertTrue(components.isdisjoint(keys))
@@ -368,6 +381,33 @@ class PackTest(unittest.TestCase):
             self.assertIn(f'id="case-{key}"', page)
             self.assertIn(f"$kitty-audit accessibility {key}", page)
 
+    def test_generated_outputs(self):
+        self.assertEqual(catalog.stale_files(), [])
+        html = (release.ROOT / "index.html").read_text()
+        cards, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
+        by_key = {item["key"]: item for item in cards}
+        self.assertEqual(len(by_key), 208)
+        for record in catalog.load()[0]:
+            self.assertEqual(by_key[record["key"]]["prompt"], catalog.prompt_text(record))
+        with patch.object(catalog, "outputs", return_value=[(catalog.INDEX, "stale")]):
+            self.assertEqual(catalog.stale_files(), ["skills/kitty/references/catalog.md"])
+            with self.assertRaisesRegex(ValueError, "stale"):
+                release.package("1.0.0", release.ROOT)
+
+    def test_component_boundaries(self):
+        records, tree, _ = catalog.load()
+        sections = tree["components"]["sections"]
+        self.assertEqual(sections["Buttons & Actions"], [f"c{n}" for n in range(32, 39)])
+        self.assertIn("c25", sections["Cards & Content"])
+        self.assertTrue({"c11", "c15"} <= set(sections["Selection"]))
+        for record in records:
+            if "control" not in record:
+                continue
+            prompt = catalog.prompt_text(record)
+            self.assertIn(record["control"]["label"], prompt)
+            self.assertNotIn(record["example"], prompt)
+            self.assertNotRegex(prompt, r"Coastal walks|white panel|newsletter|order total")
+
     def test_archive(self):
         with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()):
             output = Path(tmp)
@@ -377,6 +417,8 @@ class PackTest(unittest.TestCase):
                 expected = {(Path("skills") / name / f).as_posix()
                             for name in release.NAMES for f in release.skill_files(name)}
                 self.assertIn("accessibility.html", names)
+                self.assertEqual(len([p for p in names if p.startswith("catalog/patterns/")]), 208)
+                self.assertTrue({"catalog/rules.json", "tests/gallery.cjs", "tests/interactions.cjs", "MAINTENANCE.md"} <= names)
                 self.assertEqual(len(expected), 44)
                 self.assertEqual({p for p in names if p.startswith("skills/")}, expected)
                 self.assertNotIn("scripts/install.py", names)

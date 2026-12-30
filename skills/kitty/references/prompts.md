@@ -14,7 +14,7 @@ Improve the hierarchy of the existing task with consistent type, spacing and rec
 
 Can people identify the primary action and recognize its result without relying on decoration?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u2
 
@@ -26,7 +26,7 @@ Tighten spacing within related groups and increase separation between unrelated 
 
 Check that each label and error still belongs clearly to its field on a narrow screen.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u3
 
@@ -34,11 +34,11 @@ Von Restorff effect
 
 Apply this principle to the existing flow. Identify where people may struggle, make the smallest useful change and explain how to check whether it helps. Preserve the user’s choices.
 
-Identify the one item that genuinely deserves emphasis. Give it a distinct cue and a clear label. Keep recommendations separate from the user’s actual selection and preserve access to alternatives.
+Identify the one item that genuinely deserves emphasis. Give it a distinct cue and a clear label. Keep recommendations separate from the user’s actual selection and preserve access to alternatives. In the plan example, keep the star on Pro. Use equal 44px-tall options with 8px gaps. Reserve space below the buttons for a short, rounded 3px selection underline. Show it immediately on first choice, then glide it between options over 220ms, retargeting from its current position. Update the selection and status immediately, use one rounded outline for keyboard focus only and skip motion when reduced motion is requested.
 
 Can people distinguish emphasis from selection without color?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u6
 
@@ -50,7 +50,7 @@ Simplify the visual structure around the primary information. Remove decorative 
 
 Can someone interpret the result accurately without guessing what the shapes represent?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u9
 
@@ -62,7 +62,7 @@ Group controls with the content they affect using a shared boundary or backgroun
 
 Can people tell which items each action affects?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u11
 
@@ -74,7 +74,7 @@ Give elements with the same role consistent shape, weight, spacing and interacti
 
 Can people predict which controls behave alike across the flow?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u12
 
@@ -86,7 +86,7 @@ Expose relevant choices, current values or safe recent items where people would 
 
 Check keyboard selection, no matches and recovery without recalling an exact value.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u16
 
@@ -98,7 +98,7 @@ Connect genuinely related stages or items with a continuous visual cue. Pair the
 
 Can people distinguish current, completed and upcoming states without color?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u18
 
@@ -110,7 +110,7 @@ Reduce mental comparisons by placing related labels, units and values together. 
 
 Can people compare values directly without memorizing a legend?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u23
 
@@ -122,7 +122,7 @@ Break long sequences into meaningful, familiar chunks. Preserve the original val
 
 Check that grouping preserves all characters, including leading zeros, during paste and copy.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u4
 
@@ -134,7 +134,7 @@ Show unfinished work with accurate progress and a clear way to resume at the nex
 
 Check that canceling or returning later leaves progress accurate.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u7
 
@@ -146,7 +146,7 @@ Put the most useful starting point first and a meaningful final action at the en
 
 Check that keyboard navigation follows the visible sequence at each breakpoint.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u10
 
@@ -158,7 +158,7 @@ Show progress toward a real goal using verified completion data. State what rema
 
 Check that the count, remaining work and completion state agree after changes.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u15
 
@@ -170,7 +170,7 @@ Where a task benefits from a time boundary, offer an optional estimate or user-c
 
 Verify that disabling or exceeding the limit preserves progress.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u17
 
@@ -182,7 +182,7 @@ Make the first useful action immediately available. Replace unnecessary introduc
 
 Can someone complete the first task without a tour or prior training?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u20
 
@@ -194,7 +194,7 @@ Identify the most difficult moment and the end of the flow. Reduce friction at t
 
 Check that success, pending and failure states communicate what happened and what to do next.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u13
 
@@ -206,7 +206,7 @@ Use available evidence to give frequent, high-value actions direct access. Keep 
 
 Can people reach common tasks faster while still finding every secondary action?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u14
 
@@ -218,7 +218,7 @@ Remove duplicate choices, redundant labels and unnecessary steps that serve no d
 
 Verify that all legitimate outcomes remain reachable with fewer decisions.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u19
 
@@ -230,7 +230,7 @@ Review preselected choices and use a safe, reversible default only when appropri
 
 Change and restore the choice. Verify that costs and consequences stay visible and accurate.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u21
 
@@ -242,7 +242,7 @@ Reduce competing decisions by grouping related options and prioritizing the comm
 
 Verify that a less common option can still be found, chosen and recognized afterward.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u5
 
@@ -254,7 +254,7 @@ Move avoidable effort into the system using reliable information already availab
 
 Test a missing or incorrect suggestion and verify that a manual choice wins.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u8
 
@@ -266,7 +266,7 @@ Keep essential controls visible and move optional details behind a descriptive d
 
 Reopen the disclosure and verify that values, focus and validation remain usable.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u22
 
@@ -278,7 +278,7 @@ Enlarge small or distant targets, including their clickable labels. Place freque
 
 Test touch and keyboard activation near target edges at narrow widths.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### u24
 
@@ -290,7 +290,7 @@ Match familiar platform and product conventions for control placement, names, ic
 
 Can someone predict the next action and return without learning a custom convention?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ## Motion
 
@@ -304,7 +304,7 @@ Update the switch immediately. Translate the thumb wrapper between logical endpo
 
 Reverse quickly with Space and test RTL. Does the thumb settle inside the track?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m18
 
@@ -316,7 +316,7 @@ Slide the switch thumb to its new endpoint over 320ms with a restrained 2px over
 
 Does it stop exactly where it belongs?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t20
 
@@ -328,7 +328,7 @@ On checkbox change, draw the check stroke over 220ms and reverse it on deselecti
 
 Press Space. Does the checked state change immediately?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t36
 
@@ -340,7 +340,7 @@ On selection, fill the decorative ring from the center and draw the check. Rever
 
 Test Space, focus visibility and rapid changes. Is the state clear without color?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### a3
 
@@ -352,7 +352,7 @@ On hover or focus, rotate a soft conic highlight behind an opaque surface, leavi
 
 Keep the keyboard outline easy to see. Stop the effect when the button is out of view.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t19
 
@@ -364,7 +364,7 @@ Nudge the trailing arrow forward in the reading direction over 250ms on hover or
 
 Does the link stay the same width? Can you use it by touch?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t6
 
@@ -376,7 +376,7 @@ Swap the current control icon when its action changes. Shrink the outgoing glyph
 
 Tap twice quickly. Do the icon and screen reader label still match the action?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m8
 
@@ -388,7 +388,7 @@ Morph the menu strokes into a close icon as the panel opens. Fade the center str
 
 Tap twice quickly. Does the final icon match what the button does?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t11
 
@@ -400,7 +400,7 @@ When Clear is activated, empty the field immediately and restore input focus. Di
 
 Can you start typing again immediately? Never make a copy of private text.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### a7
 
@@ -412,7 +412,7 @@ Reuse one tooltip across related controls. Measure the active trigger, slide the
 
 Tab across the tools. Does the label follow and stay fully on screen?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t25
 
@@ -424,7 +424,7 @@ On a count change, bring the badge in diagonally from a 5px offset and 80% scale
 
 Does the count stay clear with two digits or a screen reader?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t32
 
@@ -436,7 +436,7 @@ Fan the existing action shortcuts from their trigger over 340ms with a 32ms stag
 
 Can you reach each shortcut with Tab and skip all closed actions?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t5
 
@@ -448,7 +448,7 @@ On opening the quick-action group, rotate the plus and stretch a rounded connect
 
 When the menu closes, can you Tab past it without landing on hidden choices?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t16
 
@@ -460,7 +460,7 @@ Expand the menu from its trigger, moving from 78% scale and 4px offset to its an
 
 Open it with the keyboard near a screen edge. Can you reach every choice?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t7
 
@@ -472,7 +472,7 @@ After confirmed success, draw the check and scale it from 20% through 130% to re
 
 Show the success message right away, even while the checkmark moves.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t10
 
@@ -484,7 +484,7 @@ On a failed submission, give the invalid control a single horizontal shake start
 
 Can you correct the value right away? Can a screen reader tell which field has the error?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t35
 
@@ -496,7 +496,7 @@ Reveal the search field from its icon using a clipped expansion that mirrors in 
 
 Can you type immediately and reach the close control on mobile?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t26
 
@@ -508,7 +508,7 @@ On expansion or collapse, measure the current and target content heights and eas
 
 Try closing halfway through and check that nothing jumps or gets cut off.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m15
 
@@ -520,7 +520,7 @@ Rotate the two faces around the vertical axis over 350ms using perspective and h
 
 Can you flip it with the keyboard? Only the visible side should be readable or clickable.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t24
 
@@ -532,7 +532,7 @@ Stack incoming banners with small depth offsets. Animate the remaining items int
 
 Can you dismiss a message and still reach the ones behind it?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### a2
 
@@ -544,7 +544,7 @@ When navigating between related panels, slide the incoming view 40px with up to 
 
 Does Back move in the opposite direction? Can Tab skip the hidden panel?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m1
 
@@ -556,7 +556,7 @@ Zoom toward the selected region as the destination replaces the current view ove
 
 Is the full destination visible and usable with motion turned off?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m3
 
@@ -568,7 +568,7 @@ On a change of visual state, reveal the next layer behind a softly undulating ma
 
 Change selection rapidly and confirm that the last requested state is displayed.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m6
 
@@ -580,7 +580,7 @@ Reveal the incoming layer with an expanding mask from the activation point over 
 
 Resize during the reveal and verify keyboard activation and complete coverage.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m12
 
@@ -592,7 +592,7 @@ During the transition, cover the outgoing view with six staggered shapes, starti
 
 Switch again halfway through. Can you still navigate and see errors?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### a6
 
@@ -604,7 +604,7 @@ Reveal newly available text in small groups from 12px below over 300ms with a 32
 
 Can you select the text? A screen reader should read the answer as a whole.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m2
 
@@ -616,7 +616,7 @@ When a new item arrives, scale it from 86% through 108% to rest over 350ms. Rese
 
 Try it several times. Does the label stay readable?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t33
 
@@ -628,7 +628,7 @@ Measure the surface and launcher at activation. Taper and shrink a noninteractiv
 
 Check the landing point after resize and verify that minimized content cannot receive focus.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### a10
 
@@ -640,7 +640,7 @@ On confirmed removal, break a decorative copy into a six-by-four grid. Let fragm
 
 Keep Undo easy to reach. Remove all the pieces when they finish falling.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### a5
 
@@ -652,7 +652,7 @@ Open the modal from 95% scale and a 12px offset in 280ms. Exit in 150ms with the
 
 Close it right away. Does the dim background disappear and focus return to the opening button?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t17
 
@@ -664,7 +664,7 @@ When feedback arrives, slide the toast in 15px over 350ms and exit in 180ms. Avo
 
 Give people time to read it. A screen reader should announce it once.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### a1
 
@@ -676,7 +676,7 @@ On zoom, expand from the image’s measured bounds over 350ms with a slight bend
 
 Does the photo keep its shape and return to the same spot when closed?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### a8
 
@@ -688,7 +688,7 @@ Animate a three-by-three matrix of dots in staggered waves between 18% and full 
 
 Include a short message like “Loading”. Stop the dots when the task ends.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t28
 
@@ -700,7 +700,7 @@ While a task is pending, trace the target border with a soft gradient that follo
 
 Does the status stay readable without the glow?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t15
 
@@ -712,7 +712,7 @@ During loading, move broad, soft highlights across the placeholder at slightly d
 
 Stop the glow before showing the content. Check that scrolling stays smooth.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t12
 
@@ -724,7 +724,7 @@ During loading, match skeleton dimensions to the final content. Once ready, fade
 
 Try a slow connection. Does the rest of the page stay in place?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t27
 
@@ -736,7 +736,7 @@ While imagery loads, animate a field of small dots within its reserved bounds. R
 
 Try a slow load, a cached image and a failed load. Can you retry?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t23
 
@@ -748,7 +748,7 @@ As public task updates arrive, follow the newest entry only while the reader is 
 
 Can you pause, resume and read every update without losing your place?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t2
 
@@ -760,7 +760,7 @@ When a numeric value appears, reveal digits from 12px below over 300ms with a 35
 
 Does the number stay in place? Can a screen reader read the final value?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t34
 
@@ -772,7 +772,7 @@ Align tabular digits by place value. Roll only changed digits in the direction o
 
 Try 19 to 20 and back, then drag quickly. Does the value stay current?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m4
 
@@ -784,7 +784,7 @@ Animate from the current numeric value to the new value with a short ease-out. K
 
 Can a screen reader announce the final amount once, including any decimal places?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t3
 
@@ -796,7 +796,7 @@ When a control’s state changes, fade the outgoing label up 4px toward 94% scal
 
 Keep the width steady. Screen readers should hear only the current label.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t31
 
@@ -808,7 +808,7 @@ When a label changes, retain shared words, measure their old and new positions a
 
 Is the active name correct even during a rapid reversal?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t13
 
@@ -820,7 +820,7 @@ Reveal each line of the heading upward through its own clipped wrapper over 420m
 
 Can you read the whole heading with animations turned off?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t14
 
@@ -832,7 +832,7 @@ While work is pending, sweep a low-contrast diagonal highlight across the status
 
 Stop when the task ends. Can you read the words in high contrast mode?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m7
 
@@ -844,7 +844,7 @@ Reveal the changed phrase with a small per-letter rise and rotation over 420ms a
 
 Does the text wrap naturally? Can a screen reader read it as one phrase?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m13
 
@@ -856,7 +856,7 @@ Reveal the text at about 55ms per grapheme. Let the reader skip to the full text
 
 Can people select the full text? Make sure a screen reader doesn’t repeat each update.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t21
 
@@ -868,7 +868,7 @@ Follow the pointer while dragging, tilting up to 8 degrees with velocity. Highli
 
 Test slow drags, quick flicks, cancellation and keyboard placement.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### a9
 
@@ -880,7 +880,7 @@ During reorder, reserve the dragged row’s measured height and animate neighbor
 
 Test keyboard moves, cancellation and whether the order follows the project’s persistence rules.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t8
 
@@ -892,7 +892,7 @@ On hover or keyboard focus, lift the active avatar 10px and spread adjacent avat
 
 Can you see whose picture is active when using a mouse or keyboard?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t9
 
@@ -904,7 +904,7 @@ Fan the rear cards from a resting tilt of about 10 degrees toward opposite 22-de
 
 Can you still read the labels? Does the stack close when you move away?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### a4
 
@@ -916,7 +916,7 @@ As the slider approaches a permitted stop, ease the thumb toward it with a short
 
 Can you change the value with arrow keys and hear it with a screen reader?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t29
 
@@ -928,7 +928,7 @@ On a successful add, update the destination count immediately. Measure both cent
 
 Try repeated adds at narrow widths. Does the count match?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t1
 
@@ -940,7 +940,7 @@ Map pointer position within the target to a subtle perspective tilt. Move a noni
 
 Does the card return to level when the pointer leaves? Turn off tilt on touchscreens.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m20
 
@@ -952,7 +952,7 @@ On a confirmed impact event, settle the status mark from 160% scale with a short
 
 Keep the rest of the page still. Skip the shake when people choose less motion.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t18
 
@@ -964,7 +964,7 @@ On favorite, fill the heart immediately and spring it from 82% through 129% to r
 
 Tap quickly and try a failed save. Does the heart show what was actually saved?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m11
 
@@ -976,7 +976,7 @@ On upvote, lift and tilt the thumb 3px and settle in 265ms. Send seven tapered s
 
 Do the sparks disappear without blocking the next tap?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t4
 
@@ -988,7 +988,7 @@ On confirmed completion of a meaningful action, spring the success mark and laun
 
 Can you still click through the confetti? Do all the pieces disappear?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### t22
 
@@ -1000,7 +1000,7 @@ Animate the hue of the existing gradient fill through one smooth cycle without s
 
 Is the word readable throughout the cycle and when motion is off?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m19
 
@@ -1012,7 +1012,7 @@ Move one narrow, soft highlight across the existing surface on hover, focus or a
 
 Can you read the label throughout? Stop the shine when it’s no longer needed.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m5
 
@@ -1024,7 +1024,7 @@ Send two arcs of four-point glints and fine specks around the activated control.
 
 Pause when the effect is out of view. Check that the phone stays responsive.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m9
 
@@ -1036,7 +1036,7 @@ Move existing background layers at different shallow depths in response to the i
 
 Does the page scroll smoothly? Keep the scene still when people choose less motion.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m10
 
@@ -1048,7 +1048,7 @@ On deliberate activation, briefly offset clipped color copies of the text by a f
 
 Can you still read the word while it moves?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m14
 
@@ -1060,7 +1060,7 @@ On activation, move the existing icon into position over 420ms and fade a short 
 
 Only the original should take clicks, receive keyboard focus or be read aloud.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m16
 
@@ -1072,7 +1072,7 @@ On pointer movement, apply a localized, low-amplitude displacement to the image 
 
 Stop when the pointer leaves. Does the rest of the page stay smooth?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### m17
 
@@ -1084,7 +1084,7 @@ Reveal the chart stroke using its measured path length and animate the dash offs
 
 Keep the numbers readable. Show the whole line when motion is off.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ## Polish
 
@@ -1098,7 +1098,7 @@ Where codes mix letters and digits, enable slashed zeros with font-variant-numer
 
 Can you tell 0 and O apart? Copy the code and check that the characters stay the same.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q13
 
@@ -1110,7 +1110,7 @@ Identify small labels and captions that lose definition. Increase their weight o
 
 Read a caption at normal size and zoomed in. Is every word clear?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q17
 
@@ -1122,7 +1122,7 @@ Align the body of a quotation with surrounding text by hanging opening punctuati
 
 Try another language and a browser that can’t move the quote. Is the full quote still visible?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q4
 
@@ -1134,7 +1134,7 @@ Review the existing tonal scale for accidental hue shifts. Derive related shades
 
 Can you read the text in both light and dark modes?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q6
 
@@ -1146,7 +1146,7 @@ Smooth abrupt gradient transitions with intermediate stops. For text over imager
 
 Can you read the caption over both bright and dark photos?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q8
 
@@ -1158,7 +1158,7 @@ Apply opacity to the shared wrapper of overlapping graphic elements so their int
 
 Pause halfway through. Are the overlapping parts the same shade as the rest?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q9
 
@@ -1170,7 +1170,7 @@ Extend selection highlights into the surrounding gutter without shifting icons, 
 
 Switch between rows. Do the icons line up and the keyboard outlines stay visible?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q16
 
@@ -1182,7 +1182,7 @@ Replace muddy shadows on colored surfaces with a subtle tint derived from the ba
 
 Does the card still stand out in light and dark modes?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q1
 
@@ -1194,7 +1194,7 @@ Find unnecessary alignment lines in the existing layout. Align related headings,
 
 Compare the edges on mobile and desktop with longer labels and larger text.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q5
 
@@ -1206,7 +1206,7 @@ Keep short button labels on one line when space allows. Give the action room bef
 
 Try a narrow phone, larger text and a longer translation. Can you see the whole label?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### c22
 
@@ -1218,7 +1218,7 @@ Match each field’s width to its expected input length. Let long values use the
 
 Keep room for long values, local formats and zoom.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### c23
 
@@ -1230,7 +1230,7 @@ Align the input and adjacent action by their control boxes. Keep the label above
 
 Keep the row aligned when feedback wraps and stack it if space runs out.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### p1
 
@@ -1242,7 +1242,7 @@ Check text-entry controls on small screens. Use a computed font size of at least
 
 Tap a field on an iPhone. Can you read and edit it without an unexpected jump?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### p3
 
@@ -1254,7 +1254,7 @@ Set inputmode to numeric for digit strings or decimal for fractional amounts. Pr
 
 Try a code starting with zero and a decimal written the way your users write it.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### p5
 
@@ -1266,7 +1266,7 @@ Add autocomplete="one-time-code" to the existing verification field. Support ful
 
 Paste a code that starts with zero. Try autofill on a phone that supports it.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### p7
 
@@ -1278,7 +1278,7 @@ Use type="email" for email addresses, with the appropriate autocomplete purpose.
 
 Can you find @, paste an address and fix an invalid entry?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### p9
 
@@ -1290,7 +1290,7 @@ Match enterkeyhint to the actual next action. Connect the keyboard action to the
 
 Press the key once. Does the promised action happen exactly once?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### p2
 
@@ -1302,7 +1302,7 @@ Replace an intrusive browser tap flash only on controls with an immediate custom
 
 Press and hold, then use Tab. Can you see which button is active both ways?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### p4
 
@@ -1314,7 +1314,7 @@ Gate pointer-specific hover effects with a hover media query. Make every action 
 
 Tap twice, then switch to a mouse. Does the button return to its normal look?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### p8
 
@@ -1326,7 +1326,7 @@ Apply touch-action: manipulation only to controls intended for rapid repeated ta
 
 Tap several times. Does each tap count once? Can you still zoom with two fingers?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### p6
 
@@ -1338,7 +1338,7 @@ Apply overscroll-behavior: contain to the existing nested scroll area that leaks
 
 Scroll to both ends and close the panel. Is the page where you left it?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### p10
 
@@ -1350,7 +1350,7 @@ Add horizontal proximity snapping to the existing carousel. Match scroll padding
 
 Can you read the first and last cards and still scroll the page up and down?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q12
 
@@ -1362,7 +1362,7 @@ Find the element widening the page. Fix rigid widths, grid minimums, long string
 
 Test long links and narrow viewports. Verify the page fits and any intentional scroller still works.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q15
 
@@ -1374,7 +1374,7 @@ Use min-height: 100svh with a suitable fallback for sections that must fit with 
 
 Scroll until the address bar hides, then turn the phone sideways. Can you still reach the main button?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q11
 
@@ -1386,7 +1386,7 @@ Restore a clear focus-visible outline on interactive elements. Use a contrasting
 
 Press Tab through the page. Can you see the full outline, even in high contrast mode?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q14
 
@@ -1398,7 +1398,7 @@ Express urgency and the next step in concise text. Pair it with existing visual 
 
 Hide the icon and color. Is it still clear what happened and what to do?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q3
 
@@ -1410,7 +1410,7 @@ Profile the slow animation before changing it. Remove repeated layout reads, min
 
 Try the animation on the device people use. Does it skip or make nearby items move?
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q10
 
@@ -1422,7 +1422,7 @@ Identify one-off visual values and duplicate controls. Replace them with existin
 
 Verify focus, selection, disabled and error states remain distinguishable without color alone.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### q2
 
@@ -1434,7 +1434,7 @@ Review the existing page title, description, canonical URL and social preview me
 
 Inspect the rendered metadata for duplicates and verify the title, description and image against the actual page.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ## Themes
 
@@ -1448,7 +1448,7 @@ Use white planes on #f6f6f4, 1px ink borders, 5px corners and square controls. O
 
 Check that weight, outlines and marks distinguish states in greyscale.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### s9
 
@@ -1460,7 +1460,7 @@ Set opaque white panels on cool #f1f3f6 with 28px corners, faint grey edges and 
 
 Check that unselected outlines remain clear on white and that selected actions have a visible mark.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### s2
 
@@ -1472,7 +1472,7 @@ Use pale blue-grey planes, 72% white surfaces, 24px blur, 16px corners, thin whi
 
 Check that adjacent surfaces stay distinct when blur is off.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### s1
 
@@ -1484,7 +1484,7 @@ Layer 53% white panels over large periwinkle and cyan shapes. Use 16px backdrop 
 
 Move a bright shape behind the text and check legibility.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### s7
 
@@ -1496,7 +1496,7 @@ Frame full-bleed imagery with 65% plum #170e22 surfaces, 8px blur, a translucent
 
 Test bright and dark crops and supply a dark fallback when imagery fails.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### s4
 
@@ -1508,7 +1508,7 @@ Place 72% midnight #111326 over indigo and teal pools of light. Use 16px blur, a
 
 Check focus and selected states over the brightest glow.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### s3
 
@@ -1520,7 +1520,7 @@ Blend peach, cream and coral behind 60% ivory glass. Use 16px blur, 30px corners
 
 Check that muted text stays readable over coral.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### s6
 
@@ -1532,7 +1532,7 @@ Blend mint, violet and pink across the backdrop and progress fills. Keep panels 
 
 Keep text on solid surfaces and check the full gradient at narrow widths.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.
 
 ### s8
 
@@ -1544,4 +1544,4 @@ Match panels to a #e4e9ef canvas. Use 22px corners, no blur, transparent borders
 
 Disable shadows and confirm that every control and selected state remains identifiable.
 
-Before implementing, check for applicable project instructions such as AGENTS.md. Follow those first, then the documented design system in DESIGN.md, theme configuration and design tokens, then existing components and global styles such as globals.css or global.css. Reuse matching components and follow the project’s typography, colors, spacing, corner radii and interaction conventions. Use example styling only where the project has no convention.
+Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.

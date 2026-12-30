@@ -47,9 +47,6 @@
 
 ### Buttons & Actions
 
-- Profile actions (`c25`)
-- Segmented control (`c11`)
-- Chips (`c15`)
 - Primary button (`c32`)
 - Secondary button (`c33`)
 - Ghost button (`c34`)
@@ -80,6 +77,8 @@
 - Multiselect (`c49`)
 - Combobox (`c50`)
 - Slider (`c51`)
+- Segmented control (`c11`)
+- Chips (`c15`)
 
 ### Navigation
 
@@ -145,6 +144,7 @@
 - Pricing card (`c68`)
 - Notification card (`c69`)
 - Statistics card (`c70`)
+- Profile actions (`c25`)
 
 ### Layout
 

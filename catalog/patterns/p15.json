@@ -1,0 +1,21 @@
+{
+  "key": "p15",
+  "i": 5,
+  "title": "Glassmorphism",
+  "section": "Bottom navigation",
+  "aliases": "bottom nav tab bar navbar mobile navigation",
+  "info": {
+    "Good for": "Colorful screens with readable foregrounds.",
+    "Avoid": "Busy backgrounds that obscure labels.",
+    "What you see": "A translucent capsule lets soft background color through.",
+    "How to do it": "Use a light tinted surface, a thin highlight and localized backdrop blur. Provide an opaque fallback for unsupported blur or reduced transparency.",
+    "Check": "Check contrast against both light and dark content with blur off.",
+    "Layout": "Use a translucent light pill with a 12px backdrop blur and fine rim. Provide a solid fallback and test label contrast over every background."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "Bottom navigation",
+  "order": 4,
+  "renderer": "p15",
+  "instructions": "Build mobile bottom navigation. A translucent capsule lets soft background color through. Use a light tinted surface, a thin highlight and localized backdrop blur. Provide an opaque fallback for unsupported blur or reduced transparency."
+}

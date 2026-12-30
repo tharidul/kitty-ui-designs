@@ -1,0 +1,21 @@
+{
+  "key": "c2",
+  "i": 1,
+  "title": "Drawer",
+  "section": "Overlays & Panels",
+  "info": {
+    "What it does": "A panel slides in from the side.",
+    "Good for": "Filters, a shopping bag or extra details you want to see without leaving the page.",
+    "Avoid": "A quick yes or no question. A small dialog works better.",
+    "Try this": "Let the panel close a little faster than it opens.",
+    "Check": "Press Escape. Does focus return to the button that opened it? If the drawer blocks the page, check that the page stays still.",
+    "Layout": "Anchor the drawer to the right edge at full viewport height. Allow the contents to scroll on short screens. Use 44px minimum controls and tighten spacing in landscape."
+  },
+  "category": "components",
+  "group": "Overlays & Dialogs",
+  "family": "Panels & dialogs",
+  "order": 1,
+  "renderer": "c2",
+  "instructions": "Use a single View bag trigger. Center the right arrow and label vertically in a horizontal row with an 8px gap and a minimum height of 44px. Slide a full-height panel in from the right over a dim backdrop in 280ms and out in 150ms. Include a heading, item thumbnail, name, variant, price, close button, Cancel and Save for later. On success show confirmation and Undo. Allow scrolling inside, contain focus, support Escape and backdrop dismissal and return focus when closed.",
+  "example": "Open the shopping bag from its summary."
+}

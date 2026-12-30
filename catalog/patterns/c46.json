@@ -1,0 +1,21 @@
+{
+  "key": "c46",
+  "i": 1,
+  "title": "Checkbox",
+  "section": "Selection",
+  "aliases": "check box",
+  "info": {
+    "Good for": "Independently selecting several preferences.",
+    "UX principle": "Jakob's law — Use square checkboxes to show that several topics can be selected.",
+    "How to do it": "Create a native checkbox group for email updates with News, Releases and Events. Add a Select all control that shows a mixed state for partial selections.",
+    "Check": "Test Space, label clicks and the indeterminate state.",
+    "Layout": "Put the mixed-state master above the individual choices. Align all checkbox marks and make each complete label row tappable."
+  },
+  "category": "components",
+  "group": "Selection",
+  "family": "",
+  "order": 2,
+  "renderer": "c46",
+  "instructionField": "How to do it",
+  "panel": true
+}

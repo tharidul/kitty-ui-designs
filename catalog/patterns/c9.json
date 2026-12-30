@@ -1,0 +1,20 @@
+{
+  "key": "c9",
+  "i": 1,
+  "title": "Accordion with flipping chevron",
+  "section": "Navigation & Structure",
+  "info": {
+    "What it does": "Press a heading to show or hide the details below it.",
+    "Good for": "FAQs, settings and optional form fields.",
+    "Avoid": "Details people need to compare side by side.",
+    "Try this": "Turn the arrow half a turn as the answer opens. Turn it back as the answer closes.",
+    "Check": "Can you open and close it with Enter or Space? Does a screen reader announce the change?",
+    "Layout": "Align the truck, heading and trailing chevron on one row. Indent the answer to the heading and reserve space for the chevron when the title wraps."
+  },
+  "category": "components",
+  "group": "Cards & Content",
+  "family": "",
+  "order": 1,
+  "renderer": "c9",
+  "instructions": "Put a truck icon, Delivery times and a downward chevron in one heading button. Reveal shipping and tracking details below it. Turn the chevron 180 degrees as the panel opens over 220ms. Reverse both together on close, even halfway through. Drive the panel and arrow from one expanded state. Support Enter and Space, keep focus on the heading and keep collapsed content out of the tab order."
+}

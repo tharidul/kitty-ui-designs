@@ -1,0 +1,21 @@
+{
+  "key": "c11",
+  "i": 1,
+  "title": "Segmented control",
+  "section": "Controls & Inputs",
+  "info": {
+    "What it does": "A row of joined buttons lets you pick one view at a time.",
+    "Good for": "Switching between a few views like Day, Week and Month.",
+    "Avoid": "Long lists or filters where several choices can be on at once.",
+    "Try this": "Use the arrow keys to switch periods.",
+    "Check": "Can you use the arrow keys? Only one choice should be active.",
+    "Layout": "Use a 264px track with 12px corners, a 4px inset and equal 44px tall segments. Use a dark fill for the selected segment."
+  },
+  "category": "components",
+  "group": "Selection",
+  "family": "",
+  "order": 111,
+  "renderer": "c11",
+  "instructions": "Group Day, Week and Month in one rounded track with Day selected. Keep one pressed button at a time. Arrow keys move focus and select. Notify the caller when the value changes.",
+  "example": "Switch the reporting period for visits."
+}

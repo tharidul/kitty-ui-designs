@@ -1,0 +1,21 @@
+{
+  "key": "c65",
+  "i": 1,
+  "title": "Date range picker",
+  "section": "Pickers",
+  "aliases": "",
+  "info": {
+    "Good for": "Choosing start and end dates.",
+    "UX principle": "Law of proximity — Keep the two dates together and show their duration immediately below.",
+    "How to do it": "Show two labeled date controls and calculate the number of nights between them. Require an end after the start and report invalid ranges inline.",
+    "Check": "Check missing dates, reversed dates and daylight-saving boundaries.",
+    "Layout": "Stack the start and end date fields with distinct labels. Place the night count or validation message below both fields."
+  },
+  "category": "components",
+  "group": "Pickers",
+  "family": "",
+  "order": 3,
+  "renderer": "c65",
+  "instructionField": "How to do it",
+  "panel": true
+}

@@ -1,0 +1,20 @@
+{
+  "key": "c12",
+  "i": 1,
+  "title": "Toggle switch",
+  "section": "Controls & Inputs",
+  "info": {
+    "What it does": "A switch turns a setting on or off right away.",
+    "Good for": "Notifications, dark mode or autoplay.",
+    "Avoid": "Forms where changes wait for Save. Use a checkbox there.",
+    "Try this": "Slide the round part of the switch gently to the other side.",
+    "Check": "Does the setting change right away while the label stays the same?",
+    "Layout": "Keep the label and switch on opposite sides of one tappable row. Give the thumb equal inset at both ends and a 44px hit area."
+  },
+  "category": "components",
+  "group": "Selection",
+  "family": "",
+  "order": 0,
+  "renderer": "c12",
+  "instructions": "Place a pill switch beside Notifications. Start off in the sample. Clicking the label or pressing Space should slide the thumb across over 250ms and change the track color. Expose the on or off state, save immediately and restore the prior value with an error if saving fails."
+}

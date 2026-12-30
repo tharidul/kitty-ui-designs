@@ -1,0 +1,19 @@
+{
+  "key": "a3",
+  "i": 3,
+  "title": "Rim glow button",
+  "section": "Controls, Toolbars & Lists",
+  "info": {
+    "Good for": "One important button, such as Upgrade.",
+    "Avoid": "Secondary actions, ordinary form buttons or Delete.",
+    "What you see": "A soft light moves around the edge of the button.",
+    "How to do it": "Move the color behind a solid button so only a thin glowing edge shows.",
+    "Check": "Keep the keyboard outline easy to see. Stop the effect when the button is out of view."
+  },
+  "category": "motion",
+  "group": "Microinteractions",
+  "family": "Button hover",
+  "order": 4,
+  "renderer": "a3",
+  "instructions": "On hover or focus, rotate a soft conic highlight behind an opaque surface, leaving only a 2px rim visible. Stop on exit and preserve the existing border radius and focus indicator."
+}

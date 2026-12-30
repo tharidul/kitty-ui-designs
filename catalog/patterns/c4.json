@@ -1,0 +1,21 @@
+{
+  "key": "c4",
+  "i": 1,
+  "title": "Toast notification",
+  "section": "Overlays & Panels",
+  "info": {
+    "What it does": "A short message appears, then goes away on its own.",
+    "Good for": "Quick updates like “Copied” or “Changes saved”.",
+    "Avoid": "Long messages or errors that need someone to act.",
+    "Try this": "Let the message leave faster than it appears.",
+    "Check": "Can a screen reader announce the message while you keep typing? Keep important errors visible.",
+    "Layout": "Float the charcoal toast 24px above the bottom safe area. Use 12px corners and separate the status from the close button."
+  },
+  "category": "components",
+  "group": "Feedback & Status",
+  "family": "",
+  "order": 0,
+  "renderer": "c4",
+  "instructions": "Show a compact floating toast with a check icon, Subscribed, and a labeled close button. Announce the message politely without moving focus. Slide up 15px in 350ms and reverse in 180ms. Dismiss after three seconds, pausing on hover and focus. Replace duplicates.",
+  "example": "Subscribe to a weekly digest."
+}

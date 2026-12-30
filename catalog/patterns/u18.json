@@ -1,0 +1,18 @@
+{
+  "key": "u18",
+  "i": 0,
+  "title": "Cognitive load",
+  "section": "Cognitive Load & Simplification",
+  "info": {
+    "Main idea": "Every detail someone has to hold in mind uses mental effort.",
+    "When it helps": "Reading a chart requires looking back and forth at a legend.",
+    "Example": "Compare how quickly you can find the share of traffic from the web.",
+    "Check": "Can people compare values directly without memorizing a legend?"
+  },
+  "category": "ux",
+  "group": "Cognitive psychology",
+  "family": "",
+  "order": 8,
+  "renderer": "u18",
+  "instructions": "Reduce mental comparisons by placing related labels, units and values together. Use consistent scales and remove unnecessary calculations or context switching."
+}

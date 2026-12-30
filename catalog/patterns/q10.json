@@ -1,0 +1,17 @@
+{
+  "key": "q10",
+  "i": 6,
+  "title": "Use my design system",
+  "section": "Color, Gradients & Shadows",
+  "info": {
+    "Problem": "Bright default colors can look out of place and may be hard to read.",
+    "How to fix it": "Use the app’s usual colors for success and warnings. Add clear words and a matching icon.",
+    "Check": "Verify focus, selection, disabled and error states remain distinguishable without color alone."
+  },
+  "category": "polish",
+  "group": "Performance & Polish",
+  "family": "",
+  "order": 1,
+  "renderer": "q10",
+  "instructions": "Identify one-off visual values and duplicate controls. Replace them with existing tokens, variants and shared components, preserving meaning, state and interaction. Flag gaps in the design system instead of silently changing global styles."
+}

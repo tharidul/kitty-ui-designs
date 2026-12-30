@@ -1,0 +1,18 @@
+{
+  "key": "c31",
+  "i": 1,
+  "title": "Story viewer",
+  "section": "Product interfaces",
+  "info": {
+    "Main idea": "Keep the story in view while people move between posts.",
+    "Example": "Social story strip",
+    "Check": "Support keyboard controls, readable overlays and manual navigation without autoplay.",
+    "Layout": "Use equal thumbnail frames and aligned captions. Keep the author, position and close control legible over the story with a shaded edge."
+  },
+  "category": "components",
+  "group": "Cards & Content",
+  "family": "",
+  "order": 3,
+  "renderer": "c31",
+  "instructions": "Show three illustrated story thumbnails with names. Open the chosen image with its author, a position indicator, previous, next and close controls over a dark fade. Mark viewed stories with text, support Escape and restore focus to the opener. Support keyboard controls, readable overlays and manual navigation without autoplay. Use a large modal viewer with left and right arrow keys."
+}

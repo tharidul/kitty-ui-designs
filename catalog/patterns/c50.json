@@ -1,0 +1,21 @@
+{
+  "key": "c50",
+  "i": 1,
+  "title": "Combobox",
+  "section": "Selection",
+  "aliases": "autocomplete typeahead",
+  "info": {
+    "Good for": "Filtering destinations by typing.",
+    "UX principle": "Hick's law — Narrow the list with each keystroke to reduce the number of cities to scan.",
+    "How to do it": "Build an editable City combobox filtering local suggestions. Keep focus in the field, highlight the active result, support arrows and Enter, and show an empty state.",
+    "Check": "Test pointer choice, Escape, Tab and accessible active option announcements.",
+    "Layout": "Match the suggestion panel to the City input width. Keep the active city in view and display the empty message in the same region."
+  },
+  "category": "components",
+  "group": "Selection",
+  "family": "",
+  "order": 6,
+  "renderer": "c50",
+  "instructionField": "How to do it",
+  "panel": true
+}

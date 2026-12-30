@@ -1,0 +1,19 @@
+{
+  "key": "t5",
+  "i": 2,
+  "title": "Gooey plus reveal",
+  "section": "Buttons, Menus & Interactive Controls",
+  "info": {
+    "Good for": "A plus button that opens a few ways to add something.",
+    "Avoid": "Crowded toolbars or designs with sharp corners.",
+    "What you see": "A rounded shape stretches from the plus button to the new choices.",
+    "How to do it": "Animate the shape behind the buttons so each action stays easy to tap.",
+    "Check": "When the menu closes, can you Tab past it without landing on hidden choices?"
+  },
+  "category": "motion",
+  "group": "State Transitions",
+  "family": "Action menus",
+  "order": 1,
+  "renderer": "t5",
+  "instructions": "On opening the quick-action group, rotate the plus and stretch a rounded connecting layer toward the actions before it separates. Reverse on close. Keep hit areas independent of the effect, dismiss with Escape and return focus."
+}

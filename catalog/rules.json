@@ -1,0 +1,112 @@
+{
+  "categories": {
+    "ux": {
+      "name": "UX Laws",
+      "sections": [
+        "Cognitive psychology",
+        "User behavior",
+        "Decision making",
+        "Usability laws"
+      ]
+    },
+    "components": {
+      "name": "Components",
+      "sections": [
+        "Buttons & Actions",
+        "Forms & Inputs",
+        "Selection",
+        "Navigation",
+        "Feedback & Status",
+        "Overlays & Dialogs",
+        "Data Display",
+        "Pickers",
+        "Cards & Content",
+        "Layout",
+        "Commerce"
+      ]
+    },
+    "motion": {
+      "name": "Motion",
+      "sections": [
+        "Microinteractions",
+        "State Transitions",
+        "Entrance & Exit",
+        "Loading & Progress",
+        "Text & Numbers",
+        "Gestures & Physics",
+        "Celebrations & Reactions",
+        "Visual Effects"
+      ]
+    },
+    "polish": {
+      "name": "Polish",
+      "sections": [
+        "Typography",
+        "Colors & Contrast",
+        "Spacing & Layout",
+        "Forms & Inputs",
+        "Touch & Scrolling",
+        "Responsive Design",
+        "Accessibility",
+        "Performance & Polish"
+      ]
+    },
+    "themes": {
+      "name": "Themes",
+      "sections": [
+        "Minimal",
+        "Glassmorphism",
+        "Dark",
+        "Soft & Pastel",
+        "Gradients",
+        "Neumorphism"
+      ]
+    }
+  },
+  "promptDefaults": {
+    "projectDesign": "Before implementing, check AGENTS.md, DESIGN.md, theme configuration, design tokens, existing components and global styles such as globals.css or global.css. Apply project conventions only where they govern this control. Match the preview exactly for all other details, including spacing, colors, shape and states. Ignore unrelated rules. Ask one short question only if a material conflict remains unclear.",
+    "opening": "Build a reusable “{title}” component. Keep its API independent of the example. Accept content, state and event handlers from the caller. Use the following preview defaults when the project has no applicable rule.",
+    "foundation": "For the separate preview only, use a fluid white panel up to 300px wide with 12–20px responsive padding, 16px corners and a soft shadow. Keep this frame outside the reusable control unless it is itself a card. Use 12px between rows, 8px between adjacent controls and 6px from labels to fields. Use 16px field text, 44px minimum action targets and a clear 2px focus ring. Let content wrap without clipping.",
+    "create": "Use Home, Search, Create, Inbox and Profile. Create opens a menu of actions and preserves the current destination.",
+    "destinations": "Use Home, Search, Saved, Inbox and Profile. Selecting a destination updates both the active control and the visible content.",
+    "check": "Check the interaction. ",
+    "completion": "Return working code for the project’s framework. Keep any usage example separate from the component. For an empty project, provide self-contained HTML, CSS and JavaScript. Support keyboard and touch, visible focus and reduced motion.",
+    "intent": {
+      "ux": "Apply this principle to the existing flow. Identify where people may struggle, make the smallest useful change and explain how to check whether it helps. Preserve the user’s choices.",
+      "polish": "Apply this rule to the existing interface where needed. Preserve its content, functionality and intentional hierarchy. Leave elements that already meet the rule unchanged.",
+      "motion": "Implement this effect on the existing target and its actual trigger. Preserve the action, keyboard access and focus. Handle interruption and reduced motion without delaying the result. Remove temporary effects when finished.",
+      "themes": "Apply this theme consistently to the requested interface through scoped design tokens. Preserve content, layout, behavior and accessible states. Map the following visual targets to the project’s palette and type scale. Check contrast and focus with visual effects disabled."
+    }
+  },
+  "navChecks": [
+    "Use 3–5 primary destinations in a named navigation landmark.",
+    "Mark the current link with aria-current=page and a visible cue beyond color.",
+    "Give every icon a clear name and show short labels wherever the icon could be ambiguous.",
+    "Keep tap targets at least 48 × 48 CSS pixels and show keyboard focus.",
+    "Add env(safe-area-inset-bottom, 0px) below the controls and reserve space so the bar never covers the final item."
+  ],
+  "catalogTags": {
+    "mobile": "c43 c44 c45 c48 c51 c62 c63 c65 c66 c67 c1 c8 c10 c12 c13 c14 c21 c31 t21 t32 t35 a4 a9 q12 q15 u22 p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18",
+    "desktop": "c5 c7 t1 t8 t9 t19 a7 p4 u22 q11 q12 c2 c6 c16 c18 c23",
+    "accessibility": "c40 c46 c47 c48 c49 c50 c52 c55 c56 c58 c59 c72 c74 c3 c4 c7 c9 c12 c14 c20 c21 c31 u12 u18 u22 p1 p2 p4 p5 p8 q9 q11 q12 q13 q14 t7 t10 t23",
+    "recent": "c32 c33 c34 c35 c36 c37 c38 c39 c40 c41 c42 c43 c44 c45 c46 c47 c48 c49 c50 c51 c52 c53 c54 c55 c56 c57 c58 c59 c60 c61 c62 c63 c64 c65 c66 c67 c68 c69 c70 c71 c72 c73 c74 p11 p12 p13 p14 p15 p16 p17 p18 t28 t29 t30 t31 t32 t33 t34 t35 t36",
+    "mobileOnly": "c1 p1 p2 p8 p11 p12 p13 p14 p15 p16 p17 p18",
+    "desktopOnly": "c5 t1 t8 t9 t19 a7",
+    "styles": {
+      "Minimal": "s2 s5 s9 p11 p16",
+      "Glassmorphism": "s1 s2 s3 s4 s7 p15 p17",
+      "Dark": "s4 p18 m5",
+      "Soft & Pastel": "s3 s8 p12 p13",
+      "Gradients": "s6 q6 p15",
+      "Neumorphism": "s8"
+    }
+  },
+  "buttonStyle": {
+    "height": 48,
+    "radius": 12,
+    "fontSize": 15,
+    "padding": 20,
+    "gap": 8,
+    "focus": 3
+  }
+}

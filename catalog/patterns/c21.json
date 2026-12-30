@@ -1,0 +1,18 @@
+{
+  "key": "c21",
+  "i": 1,
+  "title": "Input field states",
+  "section": "Form fields",
+  "info": {
+    "Main idea": "A label that stays visible helps people correct their entry.",
+    "Example": "Receipt email field",
+    "Check": "Preserve the address on errors and explain why a field is locked.",
+    "Layout": "Leave 6px between label and field. Keep the icon inside the shared outline, with one reserved line below for hint or error text."
+  },
+  "category": "components",
+  "group": "Forms & Inputs",
+  "family": "",
+  "order": 0,
+  "renderer": "c21",
+  "instructions": "Place Email above a 48px field with a mail icon, 16px text and a receipt hint. Support empty, focused, filled, error, success and disabled states. Check on blur or submit. For a missing @, say “Add an @ to your email.” Link feedback to the input and announce changes. Offer a saved email option that disables editing until unchecked. Preserve the address on errors and explain why a field is locked."
+}

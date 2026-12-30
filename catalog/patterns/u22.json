@@ -1,0 +1,18 @@
+{
+  "key": "u22",
+  "i": 0,
+  "title": "Fitts's law",
+  "section": "Decision making & memory",
+  "info": {
+    "Main idea": "Larger, closer targets are generally quicker to reach.",
+    "When it helps": "Small quantity buttons are easy to miss.",
+    "Example": "Add a second tote with + and check the subtotal. Remove it with −.",
+    "Check": "Test touch and keyboard activation near target edges at narrow widths."
+  },
+  "category": "ux",
+  "group": "Usability laws",
+  "family": "",
+  "order": 2,
+  "renderer": "u22",
+  "instructions": "Enlarge small or distant targets, including their clickable labels. Place frequent actions within easy reach and separate neighboring or destructive targets to prevent accidental taps."
+}

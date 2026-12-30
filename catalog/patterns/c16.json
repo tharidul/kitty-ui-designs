@@ -1,0 +1,21 @@
+{
+  "key": "c16",
+  "i": 1,
+  "title": "Breadcrumbs",
+  "section": "Navigation & Structure",
+  "info": {
+    "What it does": "A row of links shows where you are and how to go back a level.",
+    "Good for": "Help pages, product categories and folders inside other folders.",
+    "Avoid": "Sites with only one level of pages.",
+    "Try this": "Underline a link when someone points to it or reaches it with Tab.",
+    "Check": "Mark the current page and test that each link leads to the right section.",
+    "Layout": "Place Current location above the trail. Keep each centered chevron with the next label when wrapping. Use bold text for the current page and underline ancestors on hover or keyboard focus. Separate the next action from the trail with a 6px gap and a lightly tinted full-width button at least 44px tall."
+  },
+  "category": "components",
+  "group": "Navigation",
+  "family": "",
+  "order": 10,
+  "renderer": "c16",
+  "instructions": "Show Shop, Bags and Totes with decorative chevrons in a breadcrumb navigation landmark. Make ancestors interactive, identify the current page with aria-current and update the path on navigation. Focus the breadcrumb landmark after navigation. At Shop offer Browse bags, and at Bags offer Browse totes, each with a trailing arrow outside the landmark. At Totes show just the labeled path in the standalone preview.",
+  "example": "Navigate a store hierarchy."
+}

@@ -1,0 +1,19 @@
+{
+  "key": "a6",
+  "i": 3,
+  "title": "Staggered fade-in",
+  "section": "Streaming, Loaders & Destruction",
+  "info": {
+    "Good for": "A chat reply or short answer that arrives a little at a time.",
+    "Avoid": "Long articles or text that’s already on the page.",
+    "What you see": "New words fade in one after another.",
+    "How to do it": "For live text, start words 20–35 ms apart. Show groups together if the answer arrives faster.",
+    "Check": "Can you select the text? A screen reader should read the answer as a whole."
+  },
+  "category": "motion",
+  "group": "Entrance & Exit",
+  "family": "Content entrances",
+  "order": 5,
+  "renderer": "a6",
+  "instructions": "Reveal newly available text in small groups from 12px below over 300ms with a 32ms stagger. Cap total delay for long text and keep one complete semantic copy."
+}
